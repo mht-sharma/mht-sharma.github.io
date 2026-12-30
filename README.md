@@ -17,3 +17,5 @@ Or connect GitHub in Muse and ask Muse to push it.
 
 Everything is in `index.html`: hero, selected work, writing, timeline, principles, contact.
 Search for `2022 —` to update the current-role line.
+
+Live: https://mht-sharma.github.io/
