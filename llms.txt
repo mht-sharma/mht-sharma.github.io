@@ -9,7 +9,7 @@
 > 1M+ token context models) to Text Generation Inference and making them
 > serve fast on NVIDIA H100 and AMD MI300X GPUs with tensor parallelism,
 > FP8 quantization and chunked prefill. Earlier: a graph-neural-network
-> patent and an ONNX Runtime execution provider for Qualcomm Cloud AI 100
+> published patent application and an ONNX Runtime execution provider for Qualcomm Cloud AI 100
 > at Qualcomm, and production computer vision at Siemens. Born and raised
 > in Udaipur, Rajasthan, India. B.Tech in Computer Science and Engineering
 > from IIT Mandi (2015–2019).
@@ -43,7 +43,7 @@ https://mht-sharma.github.io/ask.html
 - What is his background/journey? Udaipur → IIT Mandi (CSE, 2015–2019)
   → Siemens (production computer vision for
   ADAS/surveillance/smart factories, 2019–2021) → Qualcomm Bangalore
-  (graph neural networks, a filed patent, an ONNX Runtime execution
+  (graph neural networks, a published patent application, an ONNX Runtime execution
   provider for Qualcomm Cloud AI 100, 2021–2022) → Hugging Face
   (TGI/Transformers/Optimum, LLM/VLM inference, Sep 2022–Jul 2025)
   → Adobe SDC (intent, knowledge graphs, agentic search, evals, present).
@@ -69,7 +69,7 @@ devices: models that had to see roads, factory floors and surveillance
 feeds and react in real time on small hardware. At Qualcomm the "graphs"
 became computational graphs — the internal structure of neural networks
 themselves — and he learned embeddings over those graphs to automate
-compiler decisions, work that became a patent. At Hugging Face he moved
+compiler decisions, work published as a patent application. At Hugging Face he moved
 to the serving layer for large open models, making
 frontier LLMs and vision-language models run fast and reliably in
 production, in the open, where anyone could read the code. Now at Adobe
@@ -208,7 +208,7 @@ similar models land near each other and the system can recommend good
 compiler hyperparameters from experience instead of searching blindly.
 FAISS provided fast nearest-neighbour retrieval over those embeddings.
 
-That work became a patent: he is co-inventor on Qualcomm's
+That work was published as a patent application: he is co-inventor on Qualcomm's
 "Pre-processing for deep neural network compilation using graph neural
 networks" (WO2024253740A1, published 12 Dec 2024,
 https://patents.google.com/patent/WO2024253740A1). He also built a
@@ -357,5 +357,5 @@ https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup
 
 - Ask Mohit (in-browser AI assistant answering questions about Mohit and
   his journey): https://mht-sharma.github.io/ask.html
-- Patent WO2024253740A1:
+- Published patent application WO2024253740A1:
   https://patents.google.com/patent/WO2024253740A1
