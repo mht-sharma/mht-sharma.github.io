@@ -8,7 +8,8 @@
 html[data-theme=dark]{--paper:#171310;--card:#241d17;--ink:#f0e6d6;--muted:#a99a86;--line:#3a3026;--accent:#e07a45}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:760px;margin:0 auto;padding:28px 24px 80px}
+.wrap{max-width:760px;margin:0 auto;padding:24px 24px 64px}
+.wrap>p:first-child{margin:0 0 28px}
 .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
 h1{font-family:var(--serif);font-size:clamp(34px,6vw,48px);margin:12px 0 8px;font-weight:600}
 .sub{color:var(--muted);max-width:640px}
@@ -17,17 +18,29 @@ h1{font-family:var(--serif);font-size:clamp(34px,6vw,48px);margin:12px 0 8px;fon
 button{font:inherit;cursor:pointer}
 .primary{background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:999px;padding:10px 22px;font-weight:600}
 .primary:disabled{opacity:.55;cursor:default}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 0}
 .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px}
 .chip:hover{border-color:var(--accent)}
-#log{margin:24px 0;display:flex;flex-direction:column;gap:14px}
-.msg{max-width:88%;padding:12px 16px;border-radius:16px;white-space:pre-wrap}
+#log{margin:20px 0 4px;display:flex;flex-direction:column;gap:12px}
+#log:empty{display:none;margin:0}
+.msg{max-width:88%;padding:12px 16px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
 .msg.you{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px}
 .msg.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
-form{display:flex;gap:10px;margin-top:10px}
-input{flex:1;font:inherit;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-#status{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:14px;min-height:20px}
-progress{width:100%;height:8px;accent-color:var(--accent)}
+form{display:flex;gap:10px;margin-top:16px}
+input{flex:1;min-width:0;font:inherit;font-size:16px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#status{font-family:var(--mono);font-size:13px;line-height:1.5;color:var(--muted);margin-top:14px;overflow-wrap:anywhere}
+#status:empty{display:none;margin:0}
+progress{display:block;width:100%;height:8px;margin-top:8px;accent-color:var(--accent)}
+@media(max-width:640px){
+ .wrap{padding:20px 18px 48px}
+ .note{padding:15px 16px;margin:20px 0 18px}
+ .primary{padding:11px 18px}
+ #loadBtn{width:100%}
+ .chip{padding:9px 13px;text-align:left}
+ .msg{max-width:94%}
+ form{gap:8px}
+ form .primary{flex:0 0 auto}
+}
 </style>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head><body>
@@ -35,7 +48,7 @@ progress{width:100%;height:8px;accent-color:var(--accent)}
 <p><a href="index.html">← mohit.sharma</a></p>
 <div class="eyebrow">AI avatar</div>
 <h1>Ask Mohit</h1>
-<p class="sub">A small language model that answers from Mohit’s profile — his Adobe SDC work, Hugging Face 🤗 inference years, Qualcomm patent, Siemens CV. It is not Mohit; for anything real, <a href="mailto:mohit21sharma.ms@gmail.com">email him</a>.</p>
+<p class="sub">A small language model that answers from Mohit’s profile — his Adobe SDC work, Hugging Face inference years, Qualcomm patent, Siemens CV. It is not Mohit; for anything real, <a href="mailto:mohit21sharma.ms@gmail.com">email him</a>.</p>
 
 <div class="note">
 <b>How this works:</b> a small model (Qwen2.5-0.5B, ~0.5 GB) runs entirely in your browser via WebGPU — no server, no API key, nothing you type leaves your device. It downloads only when you click below, and is cached after the first load. Needs a WebGPU browser (recent Chrome/Edge). No WebGPU? The suggested questions below still answer instantly.
