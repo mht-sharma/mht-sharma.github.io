@@ -331,6 +331,26 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  footer .big{font-size:32px;margin-bottom:18px}
  footer .sub{margin-top:16px}
 }
+
+/* Experience timeline + diagram containment (mobile screenshot fix) */
+.exp{padding-left:32px}
+.exp:before{left:7px;top:40px;z-index:0}
+.exp:after{left:1px;top:26px;z-index:1}
+.exp>*{position:relative;z-index:1}
+.patent{width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.patent svg{width:560px;min-width:560px;max-width:none}
+@media(max-width:700px){
+ .exp{padding:18px 0 18px 32px}
+ .exp:before{left:7px;top:38px;bottom:-10px}
+ .exp:after{left:1px;top:20px}
+ .exp .when{font-size:12.5px;line-height:1.45;margin:0;padding:0}
+ figure.careerfig{margin-left:0;margin-right:0;padding:14px 12px 12px;overflow:hidden}
+ figure.careerfig figcaption#kgCap,figure.careerfig figcaption#kgCap b{font-family:var(--sans);font-size:15px;line-height:1.5;letter-spacing:normal;word-spacing:normal;text-align:left}
+ figure.careerfig figcaption#kgCap{padding:12px 2px 2px}
+ .patent{padding:12px}
+ .patent svg{width:540px;min-width:540px}
+ .patent-cap{font-family:var(--sans);font-size:15px;line-height:1.5;letter-spacing:normal;word-spacing:normal}
+}
 </style>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head><body>
