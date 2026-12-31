@@ -370,8 +370,8 @@ section#adobe{padding-top:52px}
 <p class="greeting">Hello — I’m <b>Mohit Sharma</b>, from Udaipur, India.</p>
 <h1 class="display">Search that understands <em>intent</em>.<br>Models that answer <span class="fast">fast</span>.</h1>
 <ul class="intro intro-lines">
-<li><b>Adobe, SDC team</b> — I build intent models, knowledge graphs, agentic search and evals for Search, Discovery &amp; Content AI.</li>
-<li><b>Hugging Face 🤗, before that</b> — added new LLMs and VLMs (1M+ context) to TGI, serving fast on H100s and MI300Xs.</li>
+<li><b>Adobe, SDC team</b> — I build intent models and knowledge graphs for search, the agents that act on them, and the evals that judge the results.</li>
+<li><b>Hugging Face 🤗, before that</b> — I brought new LLMs and VLMs, including 1M+ context models, to TGI and made them serve fast on H100s and MI300Xs.</li>
 <li><b>IIT Mandi</b> — computer science, ’19.</li>
 </ul>
 <div class="pills">
@@ -388,7 +388,7 @@ section#adobe{padding-top:52px}
 <section id="adobe">
 <div class="sec"><span class="no">01</span><h2>Adobe</h2></div>
 <div class="now">
-<p>I’m on the <b>SDC team — Search, Discovery &amp; Content AI</b>. Day to day, I build intent models that turn a short, ambiguous query into a structured goal — what the user wants done, which entities and constraints matter — and knowledge-graph systems that connect content, assets and people so search can find the right things, not just matching keywords. On top of that, I work on agentic search: instead of returning a list of links, an agent retrieves from the graph, calls tools and assembles what was asked for. And I build the evals — representative tasks and checks on the outputs — so we can tell whether a change actually helped before it ships.</p>
+<p>I’m on the <b>SDC team — Search, Discovery &amp; Content AI</b>. My work has three parts. Intent models read a short, ambiguous query and recover the goal behind it: what the user wants done, and which entities and constraints matter. Knowledge graphs connect content, assets and people, so search returns the right things rather than keyword matches. Agentic search then acts on that understanding — an agent retrieves from the graph, calls tools, and assembles the result instead of returning a list of links. I also build the evals that decide whether a change is good enough to ship.</p>
 
 <div class="flowviz" role="img" aria-label="Diagram: a query flows through intent, knowledge graph, agentic search and evals">
 <div class="querybar"><span class="q">›</span><span>“make a deck from the launch brief”</span></div>
@@ -398,9 +398,9 @@ section#adobe{padding-top:52px}
 <div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div><h3>Intent</h3><p>The system works out the goal: create a deck.</p></div>
 <div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="8" r="2.6"/><circle cx="10" cy="18" r="2.6"/><path d="M8.3 7l7 .7M7.4 8.3l1.7 7M16.6 10.2l-4.4 5.4"/></svg></div><h3>Knowledge graph</h3><p>It finds the brief, assets and people connected to it.</p></div>
 <div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="19" cy="19" r="2.4"/><path d="M7.2 10.8L16.8 6.2M7.2 13.2l9.6 4.6"/></svg></div><h3>Agentic search</h3><p>An agent plans the steps and does the work.</p></div>
-<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.5-4.5"/><path d="M3 18h18"/></svg></div><h3>Evals</h3><p>Evals check the result is actually good.</p></div>
+<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.5-4.5"/><path d="M3 18h18"/></svg></div><h3>Evals</h3><p>Evals check the result against the request.</p></div>
 </div>
-<p class="flowcap">One query, through the systems I build: understand the intent, connect the content, let an agent act, then measure whether it helped.</p>
+<p class="flowcap">One query, end to end: read the intent, find the content, let an agent act, check the result.</p>
 </div>
 </div>
 </section>
@@ -409,13 +409,13 @@ section#adobe{padding-top:52px}
 <div class="sec"><span class="no">02</span><h2>Open source contributions</h2></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Text Generation Inference (TGI)</h3>
-<p>Hugging Face’s open-source engine for serving LLMs in production — the main alternative to vLLM. I contributed to TGI, adding support for new models and making them fast enough for production serving.</p>
+<p>Hugging Face’s open-source engine for serving LLMs in production — the main alternative to vLLM. I added support for new models in TGI and tuned them for production serving.</p>
 <ul class="worklist">
-<li><b>Model support for new LLMs and VLMs</b> — brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4, including long-context models (1M+ tokens), for production serving.</li>
-<li><b>Production inference optimisation</b> — tensor parallelism to shard large models across GPUs, and Flash/Paged Attention for efficient KV-cache handling.</li>
-<li><b>FP8 quantization</b> — lower-precision weights and activations so models fit and run faster on the same hardware.</li>
-<li><b>Chunked prefill for VLMs</b> — long multimodal prompts processed in pieces, so image-heavy requests don't stall generation.</li>
-<li><b>Specialised kernel integration</b> — wiring in fast attention and GEMM kernels for NVIDIA and AMD GPUs.</li>
+<li><b>Model support for new LLMs and VLMs</b> — DeepSeek-V3/R1, Gemma 3 and LLaMA 4, including 1M+ token context models.</li>
+<li><b>Production inference optimisation</b> — tensor parallelism across GPUs; Flash and Paged Attention for the KV cache.</li>
+<li><b>FP8 quantization</b> — 8-bit weights and activations, so large models fit and run faster on the same GPUs.</li>
+<li><b>Chunked prefill for VLMs</b> — long image-and-text prompts processed in pieces, so they don't stall generation.</li>
+<li><b>Specialised kernel integration</b> — attention and GEMM kernels tuned for NVIDIA and AMD GPUs.</li>
 <li><b>Hardware</b> — NVIDIA H100; AMD Instinct MI300X and MI250; AMD EPYC CPUs.</li>
 </ul>
 <p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill for a long multimodal prompt, tensor parallelism, FP8 quantization and specialised NVIDIA and AMD kernels">
@@ -427,15 +427,15 @@ section#adobe{padding-top:52px}
 </div>
 </div>
 <div class="live-mech" aria-hidden="true"><span>Tensor parallelism</span><span>FP8 quantization</span><span>Chunked prefill · VLMs</span><span>NVIDIA kernels</span><span>AMD kernels</span></div>
-<p class="live-cap">How a request is served: the prompt is prefilled in chunks, the KV cache is paged in blocks, and the model is sharded across GPUs — with FP8 and specialised kernels doing the heavy lifting on NVIDIA and AMD hardware.</p>
+<p class="live-cap">How a request is served: the prompt is prefilled in chunks, the KV cache is paged in blocks, and the model is sharded across GPUs — FP8 and specialised kernels do the rest, on NVIDIA and AMD hardware.</p>
 </div></div></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Transformers</h3>
-<p>The library most of the world uses to load, run and fine-tune open models — the front door to the Hugging Face ecosystem. I contributed to Transformers, the model definitions and inference paths that new LLMs and VLMs land in first, before they reach serving stacks like TGI.</p>
+<p>The library most people use to load, run and fine-tune open models. I contributed model definitions and inference paths — where new LLMs and VLMs land first, before serving stacks like TGI.</p>
 <p class="num"><a href="https://github.com/huggingface/transformers">Transformers on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Optimum — with ONNX</h3>
-<p>Optimum is Hugging Face's library for making models run fast on real hardware: exporting, quantizing and optimising them for a target device. Inside it sits ONNX — an open format and runtime for running a model efficiently across different chips, instead of tying it to one framework. My work here: model export and runtime optimisation, including AMD hardware enablement, plus 55 public models (fine-tunes and quantized releases) on my profile.</p>
+<p>Optimum exports, quantizes and optimises models for a target device. It builds on ONNX, an open format and runtime that frees a model from any single framework or chip. I worked on export and runtime optimisation, including AMD support, and published 55 models — fine-tunes and quantized releases.</p>
 <p class="num"><a href="https://github.com/huggingface/optimum">Optimum on GitHub <span class="ext" aria-hidden="true">↗︎</span></a> · <a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
 </section>
 
@@ -443,16 +443,16 @@ section#adobe{padding-top:52px}
 <div class="sec"><span class="no">03</span><h2>Writing</h2></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-amd-mi300">Hugging Face on AMD Instinct MI300 GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>Running the open ML stack well on AMD hardware — ROCm kernels, FP8 attention, where the speed actually comes from.</p></div></div>
+<p>The open ML stack on AMD hardware: ROCm kernels, FP8 attention, and where the speed comes from.</p></div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-amd-turin">Introducing the AMD 5th Gen EPYC™ CPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>Making the Hugging Face stack run well on AMD's 5th Gen EPYC CPUs, and where CPU inference actually makes sense.</p></div></div>
+<p>The Hugging Face stack on AMD's 5th Gen EPYC CPUs, and when CPU inference makes sense.</p></div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-and-optimum-amd">AMD + Hugging Face: Large Language Models Out-of-the-Box Acceleration with AMD GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>Transformers and TGI on AMD Instinct GPUs with no code changes — Flash Attention, Paged Attention, ONNX Runtime on ROCm.</p></div></div>
 <div class="row"><div class="tag">Talk</div><div>
 <h3><a href="https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup">Deploying Generative AI Models — Hugging Face × Inferless × Peak XV <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>Technical deep dive on Optimum — harnessing specialised hardware for optimised model training and deployment. Bengaluru, June 2023, 400+ engineers and founders; session recordings on the event page.</p></div></div>
+<p>A technical deep dive on Optimum and specialised hardware. Bengaluru, June 2023; 400+ engineers and founders.</p></div></div>
 </section>
 
 <section id="experience">
@@ -496,10 +496,10 @@ section#adobe{padding-top:52px}
 <line class="edge cross" data-a="kgraph" data-b="gnn" x1="500" y1="38" x2="930" y2="120"/>
 <line class="edge cross" data-a="searchml" data-b="faiss" x1="715" y1="145" x2="700" y2="300"/>
 <line class="edge cross" data-a="kernels" data-b="tensorrt" x1="320" y1="375" x2="340" y2="650"/>
-<g class="node lvl2" data-id="intent" data-caption="Intent systems — working out what the user actually wants." tabindex="0" role="button" aria-label="Intent systems. Intent systems — working out what the user actually wants."><rect x="216" y="31" width="139" height="34" rx="17"/><text x="285" y="53">Intent systems</text></g>
+<g class="node lvl2" data-id="intent" data-caption="Intent systems — recovering the goal behind a query." tabindex="0" role="button" aria-label="Intent systems. Intent systems — recovering the goal behind a query."><rect x="216" y="31" width="139" height="34" rx="17"/><text x="285" y="53">Intent systems</text></g>
 <g class="node lvl2" data-id="kgraph" data-caption="Knowledge graphs — structuring content so systems can act on it." tabindex="0" role="button" aria-label="Knowledge graphs. Knowledge graphs — structuring content so systems can act on it."><rect x="422" y="21" width="155" height="34" rx="17"/><text x="500" y="43">Knowledge graphs</text></g>
 <g class="node lvl2" data-id="agentic" data-caption="Agentic search experiences built on intent and the knowledge graph." tabindex="0" role="button" aria-label="Agentic search. Agentic search experiences built on intent and the knowledge graph."><rect x="646" y="31" width="139" height="34" rx="17"/><text x="715" y="53">Agentic search</text></g>
-<g class="node lvl2" data-id="evals" data-caption="Evals — measuring whether search actually helped." tabindex="0" role="button" aria-label="Evals. Evals — measuring whether search actually helped."><rect x="250" y="128" width="69" height="34" rx="17"/><text x="285" y="150">Evals</text></g>
+<g class="node lvl2" data-id="evals" data-caption="Evals — judging whether a change is good enough to ship." tabindex="0" role="button" aria-label="Evals. Evals — judging whether a change is good enough to ship."><rect x="250" y="128" width="69" height="34" rx="17"/><text x="285" y="150">Evals</text></g>
 <g class="node lvl2" data-id="searchml" data-caption="Search ML — models for ranking, retrieval and understanding." tabindex="0" role="button" aria-label="Search ML. Search ML — models for ranking, retrieval and understanding."><rect x="665" y="128" width="100" height="34" rx="17"/><text x="715" y="150">Search ML</text></g>
 <g class="node lvl2" data-id="content" data-caption="Content systems — structuring content for discovery and search." tabindex="0" role="button" aria-label="Content systems. Content systems — structuring content for discovery and search."><rect x="326" y="231" width="147" height="34" rx="17"/><text x="400" y="253">Content systems</text></g>
 <g class="node lvl2" data-id="tgi" data-caption="Text Generation Inference — Hugging Face&#x27;s serving engine, the vLLM alternative." tabindex="0" role="button" aria-label="TGI. Text Generation Inference — Hugging Face&#x27;s serving engine, the vLLM alternative."><rect x="44" y="103" width="53" height="34" rx="17"/><text x="70" y="125">TGI</text></g>
@@ -527,7 +527,7 @@ section#adobe{padding-top:52px}
 <g class="node lvl2" data-id="ta" data-caption="Teaching assistant for DSA and Deep Learning courses." tabindex="0" role="button" aria-label="TA · DSA/DL. Teaching assistant for DSA and Deep Learning courses."><rect x="512" y="568" width="116" height="34" rx="17"/><text x="570" y="590">TA · DSA/DL</text></g>
 <g class="node org org-adobe" data-id="adobe" data-caption="Adobe SDC — intent, knowledge graphs, agentic search, evals, search ML and content systems." tabindex="0" role="button" aria-label="Adobe. Adobe SDC — intent, knowledge graphs, agentic search, evals, search ML and content systems."><circle cx="500" cy="150" r="54"/><text class="t" x="500" y="148">Adobe</text><text class="s" x="500" y="172">SDC · now</text></g>
 <g class="node org org-hf" data-id="hf" data-caption="Hugging Face — TGI, Transformers and Optimum; new LLMs and VLMs made fast in the open." tabindex="0" role="button" aria-label="Hugging Face. Hugging Face — TGI, Transformers and Optimum; new LLMs and VLMs made fast in the open."><circle cx="185" cy="270" r="54"/><text class="t" x="185" y="264">Hugging</text><text class="t" x="185" y="284">Face</text><text class="s" x="185" y="304">2022–2025</text></g>
-<g class="node org org-qualcomm" data-id="qualcomm" data-caption="Qualcomm — GNN research, a filed patent, and the Cloud AI 100 execution provider." tabindex="0" role="button" aria-label="Qualcomm. Qualcomm — GNN research, a filed patent, and the Cloud AI 100 execution provider."><circle cx="815" cy="270" r="54"/><text class="t" x="815" y="268">Qualcomm</text><text class="s" x="815" y="292">2021–2022</text></g>
+<g class="node org org-qualcomm" data-id="qualcomm" data-caption="Qualcomm — graph neural networks, a patent, and the Cloud AI 100 execution provider." tabindex="0" role="button" aria-label="Qualcomm. Qualcomm — graph neural networks, a patent, and the Cloud AI 100 execution provider."><circle cx="815" cy="270" r="54"/><text class="t" x="815" y="268">Qualcomm</text><text class="s" x="815" y="292">2021–2022</text></g>
 <g class="node org org-siemens" data-id="siemens" data-caption="Siemens — production computer vision: ADAS, surveillance, smart factories." tabindex="0" role="button" aria-label="Siemens. Siemens — production computer vision: ADAS, surveillance, smart factories."><circle cx="260" cy="545" r="50"/><text class="t" x="260" y="543">Siemens</text><text class="s" x="260" y="567">2019–2021</text></g>
 <g class="node org" data-id="iit" data-caption="IIT Mandi — B.Tech CSE, gait thesis, TA, KVPY Scholar." tabindex="0" role="button" aria-label="IIT Mandi. IIT Mandi — B.Tech CSE, gait thesis, TA, KVPY Scholar."><circle cx="740" cy="545" r="50"/><text class="t" x="740" y="543">IIT Mandi</text><text class="s" x="740" y="567">CSE ’19</text></g>
 <g class="node center" data-id="mohit" data-caption="Mohit Sharma — search and intent at Adobe SDC now; LLM inference in the open before that." tabindex="0" role="button" aria-label="Mohit Sharma"><circle cx="500" cy="380" r="58"/><text class="t" x="500" y="376">Mohit</text><text class="t" x="500" y="396">Sharma</text><text class="s" x="500" y="414">ML Engineer</text></g>
@@ -536,13 +536,13 @@ section#adobe{padding-top:52px}
 </figure>
 <div class="exp"><div class="when">Now</div><div>
 <h3>Machine Learning Engineer <span>· Adobe</span></h3>
-<p class="oneline">Intent, knowledge graphs, agentic search and evals for Search, Discovery &amp; Content AI.</p></div></div>
+<p class="oneline">Intent models, knowledge graphs, agentic search and evals.</p></div></div>
 <div class="exp"><div class="when">Sep 2022 — Jul 2025</div><div>
 <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
-<p class="oneline">TGI, Transformers and Optimum — new LLMs and VLMs, made fast for production serving.</p></div></div>
+<p class="oneline">TGI, Transformers and Optimum. New LLMs and VLMs, tuned for production serving.</p></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
-<p class="oneline">GNN research and a filed patent; created the <b>ONNX Runtime execution provider for Qualcomm Cloud AI 100</b> in C++.</p><div class="patent">
+<p class="oneline">Graph neural networks and a patent. I wrote the <b>ONNX Runtime execution provider for Qualcomm Cloud AI 100</b> in C++.</p><div class="patent">
 <svg viewBox="0 0 720 150" role="img" aria-label="Diagram: a computational graph goes through a graph neural network to learned embeddings, which recommend toolchain parameters.">
 <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker></defs>
 <g stroke="var(--teal)" stroke-width="1.6" fill="none"><path d="M52 42 L104 30 L150 66 L104 108 L52 96 Z M52 42 L150 66 M104 30 L104 108"/></g>
@@ -566,23 +566,23 @@ section#adobe{padding-top:52px}
 <div class="exp"><div class="when">2015–2019</div><div>
 <h3>B.Tech CSE <span>· IIT Mandi</span></h3>
 <p class="oneline">Gait-recognition thesis; teaching assistant; KVPY Scholar.</p></div></div>
-<p class="resume-cta"><a class="pill primary" href="resume.html">Full resume — all the details there <span class="ext" aria-hidden="true">→︎</span></a></p>
+<p class="resume-cta"><a class="pill primary" href="resume.html">Full resume <span class="ext" aria-hidden="true">→︎</span></a></p>
 </section>
 
 <section id="principles">
 <div class="sec"><span class="no">05</span><h2>What I think</h2></div>
 <div class="think">
-<div><b>Measure, then optimize</b><p>Intuition picks the wrong bottleneck half the time. Profiles and evals don’t.</p></div>
-<div><b>Structure is understanding</b><p>A graph of what things are and how they relate beats a pile of embeddings when answers must be trusted.</p></div>
-<div><b>Open by default</b><p>The fastest way to make models accessible is to make the fast path public.</p></div>
-<div><b>Speed is a feature</b><p>Latency is user experience, cost and carbon, all wearing one disguise.</p></div>
+<div><b>Measure, then optimize</b><p>Intuition picks the wrong bottleneck half the time. A profile rarely does.</p></div>
+<div><b>Structure is understanding</b><p>Embeddings find similar things. A graph says what things are. Trusted answers need the second.</p></div>
+<div><b>Open by default</b><p>Models become accessible when the fast path is public code, not a private trick.</p></div>
+<div><b>Speed is a feature</b><p>Latency is user experience, cost and carbon in one number.</p></div>
 </div>
 </section>
 
 <section id="ask">
 <div class="sec"><span class="no">06</span><h2>Ask Mohit</h2></div>
 <div class="askbox">
-<p><b>My AI assistant</b> that answers questions about me and my journey.</p>
+<p>An AI assistant that knows my work. Ask it about my career.</p>
 <p>Try asking:</p>
 <ul class="askqs">
 <li><a href="ask.html">What does Mohit do at Adobe?</a></li>
