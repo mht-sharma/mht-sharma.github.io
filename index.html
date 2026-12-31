@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" id="themeColor" content="#faf6ee">
+<meta name="theme-color" id="themeColor" content="#f8f3e8">
 <title>Mohit Sharma — ML Engineer, Adobe SDC · ex-Hugging Face</title>
 <meta name="description" content="Mohit Sharma is a machine learning engineer on Adobe's SDC (Search, Discovery & Content AI) team, working on intent and knowledge graphs, agentic search and evals. Previously LLM/VLM inference at Hugging Face, graph ML at Qualcomm, computer vision at Siemens. IIT Mandi.">
 <meta property="og:title" content="Mohit Sharma — ML Engineer">
 <meta property="og:description" content="Intent and knowledge graphs at Adobe SDC; frontier LLM inference at Hugging Face before that.">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <style>
-:root{--paper:#faf6ee;--paper2:#f0e4f2;--card:#fffdf8;--ink:#2a1533;--muted:#66536e;--line:#dccfda;--accent:#64236e;--accent2:#c47f02;--teal:#0f766e;--on-accent:#ffffff;--serif:Georgia,'Iowan Old Style','Times New Roman',serif;--sans:-apple-system,'Segoe UI',Inter,Roboto,'Helvetica Neue',sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
-html[data-theme=dark]{--paper:#170d1f;--paper2:#21132c;--card:#241631;--ink:#f7eef5;--muted:#c9b3cb;--line:#46304f;--accent:#d99ae6;--accent2:#f4b942;--teal:#45c4b0;--on-accent:#2a0f33}
+:root{--paper:#f8f3e8;--paper2:#e9edda;--card:#fffdf7;--ink:#12241b;--muted:#4f6358;--line:#d3d8c2;--accent:#0b5d3b;--accent2:#8a5a00;--teal:#0e7a5f;--on-accent:#fff8e7;--serif:Georgia,'Iowan Old Style','Times New Roman',serif;--sans:-apple-system,'Segoe UI',Inter,Roboto,'Helvetica Neue',sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+html[data-theme=dark]{--paper:#07150f;--paper2:#0c2017;--card:#10261b;--ink:#f3ecd9;--muted:#b9c4ae;--line:#294636;--accent:#58c98b;--accent2:#d8ad4e;--teal:#45b58c;--on-accent:#04150d}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:820px;margin:0 auto;padding:0 24px 80px}
@@ -51,7 +51,7 @@ figcaption{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-alig
 .kg .org-adobe circle{stroke:var(--accent);stroke-width:2.6}
 .kg .org-hf circle{stroke:var(--accent2);stroke-width:2.6}
 .kg .org-qualcomm circle{stroke:var(--teal);stroke-width:2.6}
-.kg .org-siemens circle{stroke:#8b5cf6;stroke-width:2.6}
+.kg .org-siemens circle{stroke:#b58a2e;stroke-width:2.6}
 .kg.focused .node{opacity:.45}.kg.focused .edge{opacity:.35}
 .kg.focused .node.active,.kg.focused .edge.active{opacity:1}
 .kg .node.active circle{fill:var(--accent2);stroke:var(--accent);stroke-width:3}
@@ -143,31 +143,31 @@ h1.display .fast{color:var(--teal)}
 }
 
 /* live inference visual */
-.live{margin:20px 0 6px;background:#1d0f28;color:#f7eef5;border-radius:18px;padding:20px 22px 18px;border:1px solid #46304f;overflow:hidden}
-.live-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#c9b3cb}
-.live-head .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d99ae6;margin-right:8px;animation:blink 1.6s steps(1) infinite}
-.live-head b{color:#f7eef5}
+.live{margin:20px 0 6px;background:#081a12;color:#f3ecd9;border-radius:18px;padding:20px 22px 18px;border:1px solid #294636;overflow:hidden}
+.live-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#b9c4ae}
+.live-head .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#58c98b;margin-right:8px;animation:blink 1.6s steps(1) infinite}
+.live-head b{color:#f3ecd9}
 .toks{font-family:var(--serif);font-size:21px;line-height:1.55;min-height:66px;margin:14px 0 4px}
 .toks .tk{opacity:0;display:inline-block;transform:translateY(4px);transition:opacity .25s,transform .25s}
 .toks .tk.on{opacity:1;transform:none}
-.toks .cursor{display:inline-block;width:9px;height:20px;background:#f4b942;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.toks .cursor{display:inline-block;width:9px;height:20px;background:#d8ad4e;vertical-align:-3px;animation:blink 1s steps(1) infinite}
 .live-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px}
-.live-grid h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#c9b3cb;margin:0 0 9px;font-weight:400}
+.live-grid h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#b9c4ae;margin:0 0 9px;font-weight:400}
 .kv{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
-.kv i{aspect-ratio:1;border-radius:3px;background:#33203f;transition:background .3s}
-.kv i.full{background:#9b4dca}.kv i.hot{background:#f4b942}.kv i.page{background:#45c4b0}
+.kv i{aspect-ratio:1;border-radius:3px;background:#173325;transition:background .3s}
+.kv i.full{background:#2fa36b}.kv i.hot{background:#d8ad4e}.kv i.page{background:#8fae7a}
 .prefill{display:flex;gap:4px}
-.prefill i{flex:1;height:14px;border-radius:3px;background:#33203f;transition:background .3s}
-.prefill i.on{background:#d99ae6}
-.live-nums{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #46304f;font-family:var(--mono);font-size:12.5px;color:#c9b3cb}
-.live-nums b{display:block;font-size:22px;color:#f7eef5;font-weight:700}
-.live-nums .up{color:#d99ae6}
+.prefill i{flex:1;height:14px;border-radius:3px;background:#173325;transition:background .3s}
+.prefill i.on{background:#58c98b}
+.live-nums{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #294636;font-family:var(--mono);font-size:12.5px;color:#b9c4ae}
+.live-nums b{display:block;font-size:22px;color:#f3ecd9;font-weight:700}
+.live-nums .up{color:#58c98b}
 .worklist{margin:14px 0 4px;padding-left:18px;color:var(--muted);max-width:680px}
 .worklist li{margin:7px 0;line-height:1.55}
 .worklist b{color:var(--ink)}
-.live-mech{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid #46304f}
-.live-mech span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#e3cfe0;border:1px solid #46304f;border-radius:999px;padding:5px 10px}
-.live-cap{margin:12px 0 0;font-size:13px;line-height:1.55;color:#c9b3cb}
+.live-mech{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid #294636}
+.live-mech span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#e6dfca;border:1px solid #294636;border-radius:999px;padding:5px 10px}
+.live-cap{margin:12px 0 0;font-size:13px;line-height:1.55;color:#b9c4ae}
 @media(max-width:700px){.live-grid{grid-template-columns:1fr}.toks{font-size:18px;min-height:84px}}
 @media(prefers-reduced-motion:reduce){.live-head .dot,.toks .cursor{animation:none}.toks .tk{transition:none}}
 
@@ -359,7 +359,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 section#adobe{padding-top:52px}
 @media(max-width:700px){.mlviz{height:158px;margin-top:32px}section#adobe{padding-top:40px}}
 </style>
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';var m=document.getElementById('themeColor');if(m)m.content=document.documentElement.dataset.theme==='dark'?'#170d1f':'#faf6ee'}catch(e){}</script>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';var m=document.getElementById('themeColor');if(m)m.content=document.documentElement.dataset.theme==='dark'?'#07150f':'#f8f3e8'}catch(e){}</script>
 </head><body>
 <nav><div class="navin"><a class="logo" href="#top">mohit.sharma</a>
 <a href="#adobe">Adobe</a><a href="#opensource">Open source</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#principles">What I think</a><a href="#ask">Ask Mohit</a><a href="resume.html"><b>Resume</b></a>
@@ -605,7 +605,7 @@ I studied computer science at IIT Mandi (’19), with a minor in Management.</p>
 </div>
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
-document.getElementById('themeBtn').onclick=function(){var d=document.documentElement;var n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;var m=document.getElementById('themeColor');if(m)m.content=n==='dark'?'#170d1f':'#faf6ee';try{localStorage.setItem('theme',n)}catch(e){}};
+document.getElementById('themeBtn').onclick=function(){var d=document.documentElement;var n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;var m=document.getElementById('themeColor');if(m)m.content=n==='dark'?'#07150f':'#f8f3e8';try{localStorage.setItem('theme',n)}catch(e){}};
 
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var els=document.querySelectorAll('section,figure,.row,.exp,.ncard');
@@ -676,11 +676,11 @@ var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var W=0,H=0,layers=[],edges=[],parts=[],raf=null,visible=false,last=0,spawnAcc=0;
 var cols={};
 function readCols(){var cs=getComputedStyle(document.documentElement);
- cols={accent:cs.getPropertyValue('--accent').trim()||'#64236e',
-       teal:cs.getPropertyValue('--teal').trim()||'#0f766e',
-       accent2:cs.getPropertyValue('--accent2').trim()||'#c47f02',
-       muted:cs.getPropertyValue('--muted').trim()||'#66536e',
-       line:cs.getPropertyValue('--line').trim()||'#dccfda'};}
+ cols={accent:cs.getPropertyValue('--accent').trim()||'#0b5d3b',
+       teal:cs.getPropertyValue('--teal').trim()||'#0e7a5f',
+       accent2:cs.getPropertyValue('--accent2').trim()||'#8a5a00',
+       muted:cs.getPropertyValue('--muted').trim()||'#4f6358',
+       line:cs.getPropertyValue('--line').trim()||'#d3d8c2'};}
 function build(){
  var counts=W<520?[4,6,6,4,3]:[5,7,7,5,3];
  layers=[];edges=[];
