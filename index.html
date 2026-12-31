@@ -203,7 +203,7 @@ footer .sub{margin-top:22px}
 .patent{overflow-x:auto;margin:16px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .patent svg{min-width:560px;width:100%;height:auto;display:block}
 .patent text{font-family:var(--mono);fill:var(--ink)}
-.patent .cap{font-family:var(--mono);font-size:12px;color:var(--muted);margin:10px 0 0}
+.patent-cap{font-family:var(--mono);font-size:12px;line-height:1.65;color:var(--muted);margin:10px 2px 0}
 .exp{grid-template-columns:1fr;gap:2px;position:relative;padding-left:26px}
 .exp:before{content:"";position:absolute;left:5px;top:30px;bottom:-6px;width:1px;background:var(--line)}
 .exp:after{content:"";position:absolute;left:0;top:26px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:2px solid var(--accent)}
@@ -427,9 +427,9 @@ IIT Mandi, CSE ’19.</p>
 <li>Production inference: tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised kernel integration on NVIDIA H100 and AMD MI300X/MI250; Transformers and Optimum (ONNX) contributions; PEFT/LoRA + TRL.</li></ul></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
-<ul><li>GNN research over computational graphs; filed patent on toolchain parameter recommendation.</li>
-<li>Created an <b>ONNX Runtime execution provider for Qualcomm Cloud AI 100</b> in C++ — the backend that lets ONNX models run on Qualcomm's AI accelerator — 2.5× speedup, ~40% lower latency.</li></ul><div class="patent" role="img" aria-label="Diagram: a computational graph goes through a graph neural network to learned embeddings, which recommend toolchain parameters. One patent filed.">
-<svg viewBox="0 0 720 150">
+<ul><li>GNN research over computational graphs; co-inventor on a Qualcomm patent for compiler optimisation.</li>
+<li>Created an <b>ONNX Runtime execution provider for Qualcomm Cloud AI 100</b> in C++ — the backend that lets ONNX models run on Qualcomm's AI accelerator — 2.5× speedup, ~40% lower latency.</li></ul><div class="patent">
+<svg viewBox="0 0 720 150" role="img" aria-label="Diagram: a computational graph goes through a graph neural network to learned embeddings, which recommend toolchain parameters.">
 <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker></defs>
 <g stroke="var(--teal)" stroke-width="1.6" fill="none"><path d="M52 42 L104 30 L150 66 L104 108 L52 96 Z M52 42 L150 66 M104 30 L104 108"/></g>
 <g fill="var(--card)" stroke="var(--teal)" stroke-width="2"><circle cx="52" cy="42" r="9"/><circle cx="104" cy="30" r="9"/><circle cx="150" cy="66" r="9"/><circle cx="104" cy="108" r="9"/><circle cx="52" cy="96" r="9"/></g>
@@ -443,8 +443,8 @@ IIT Mandi, CSE ’19.</p>
 <text x="594" y="62" font-size="14" text-anchor="middle" font-weight="700">toolchain parameters</text>
 <text x="594" y="84" font-size="12" text-anchor="middle">recommended, not hand-tuned</text>
 </svg>
-<p class="cap">Graph ML at Qualcomm — 1 patent filed on toolchain parameter recommendation from learned graph embeddings.</p>
 </div>
+<p class="patent-cap"><a href="https://patents.google.com/patent/WO2024253740A1">“Pre-processing for deep neural network compilation using graph neural networks” <span class="ext" aria-hidden="true">↗︎</span></a> — WO2024253740A1, Qualcomm, published 12 Dec 2024, co-inventor. A GNN embeds a model's computational graph to recommend compiler hyperparameters instead of brute-force tuning.</p>
 </div></div>
 <div class="exp"><div class="when">2019–2021</div><div>
 <h3>Research Engineer <span>· Siemens</span></h3>
