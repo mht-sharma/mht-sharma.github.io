@@ -12,23 +12,23 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23141412'/%3E%3Crect x='18' y='58' width='14' height='24' fill='%23e8b33d'/%3E%3Crect x='38' y='42' width='14' height='40' fill='%23f4f1e8'/%3E%3Crect x='58' y='26' width='14' height='56' fill='%23c8552e'/%3E%3C/svg%3E">
 <style>
 :root{
-  --paper:#f6f3ec; --paper2:#efe9db; --ink:#171713; --muted:#6b675c;
-  --line:#d9d2c0; --accent:#c8552e; --accent2:#e8b33d; --teal:#1f6f5c;
-  --card:#fffdf6; --code:#171713;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+ --paper:#f6f3ec; --paper2:#efe9db; --ink:#171713; --muted:#6b675c;
+ --line:#d9d2c0; --accent:#c8552e; --accent2:#e8b33d; --teal:#1f6f5c;
+ --card:#fffdf6; --code:#171713;
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+ --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
 }
 html[data-theme="dark"]{
-  --paper:#131311; --paper2:#1b1b18; --ink:#f0ecdf; --muted:#a39d8d;
-  --line:#333128; --accent:#e07a4a; --accent2:#e8b33d; --teal:#4fbfa3;
-  --card:#1d1d19; --code:#0c0c0b;
+ --paper:#131311; --paper2:#1b1b18; --ink:#f0ecdf; --muted:#a39d8d;
+ --line:#333128; --accent:#e07a4a; --accent2:#e8b33d; --teal:#4fbfa3;
+ --card:#1d1d19; --code:#0c0c0b;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
-  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
-  transition:background .3s,color .3s}
+ font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+ transition:background .3s,color .3s}
 ::selection{background:var(--accent2);color:#171713}
 a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
 a:hover{color:var(--accent)}
@@ -36,8 +36,8 @@ a:hover{color:var(--accent)}
 
 /* nav */
 nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);
-  background:color-mix(in srgb,var(--paper) 86%,transparent);
-  border-bottom:1px solid var(--line)}
+ background:color-mix(in srgb,var(--paper) 86%,transparent);
+ border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:22px;height:58px}
 .logo{font-family:var(--mono);font-weight:700;font-size:15px;text-decoration:none;letter-spacing:-.02em}
 .logo b{color:var(--accent)}
@@ -46,22 +46,22 @@ nav .links a{text-decoration:none;color:var(--muted)}
 nav .links a:hover{color:var(--ink)}
 nav .links a.resume{color:var(--accent);font-weight:600}
 #themeBtn{border:1px solid var(--line);background:var(--card);color:var(--ink);
-  border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:15px;line-height:1}
+ border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:15px;line-height:1}
 @media(max-width:720px){nav .links a:not(.resume):not(:last-child){display:none}}
 
 /* hero */
 header{padding:84px 0 30px}
 .kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 h1{font-family:var(--serif);font-weight:500;font-size:clamp(52px,9vw,104px);
-  line-height:.98;letter-spacing:-.02em;margin:14px 0 8px}
+ line-height:.98;letter-spacing:-.02em;margin:14px 0 8px}
 h1 em{font-style:italic;color:var(--accent)}
 .role{font-size:clamp(19px,2.6vw,25px);line-height:1.45;max-width:46ch;margin:18px 0 0}
 .role strong{font-weight:650}
 .meta{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:18px}
 .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .socials a{font-family:var(--mono);font-size:13.5px;text-decoration:none;
-  border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--card);
-  transition:border-color .2s,transform .2s}
+ border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--card);
+ transition:border-color .2s,transform .2s}
 .socials a:hover{border-color:var(--accent);transform:translateY(-1px);color:var(--ink)}
 .socials a span{color:var(--accent)}
 .socials a.primary{border-color:var(--accent);color:var(--accent);font-weight:600}
@@ -70,13 +70,13 @@ h1 em{font-style:italic;color:var(--accent)}
 .viz{margin:52px 0 8px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--code)}
 .viz canvas{display:block;width:100%;height:230px}
 .viz .cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  padding:12px 18px;font-family:var(--mono);font-size:12px;color:#b7b0a0;background:var(--code);
-  border-top:1px solid #2b2b26}
+ padding:12px 18px;font-family:var(--mono);font-size:12px;color:#b7b0a0;background:var(--code);
+ border-top:1px solid #2b2b26}
 .viz .cap b{color:var(--accent2);font-weight:600}
 
 /* expertise */
 .expertise{display:grid;grid-template-columns:repeat(3,1fr);margin:64px 0 8px;
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+ border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .expertise div{padding:26px 26px 26px 0}
 .expertise div:nth-child(3n+2),.expertise div:nth-child(3n){border-left:1px solid var(--line);padding-left:26px}
 .expertise div:nth-child(n+4){border-top:1px solid var(--line)}
@@ -84,12 +84,12 @@ h1 em{font-style:italic;color:var(--accent)}
 .expertise h3 i{color:var(--accent);font-style:normal;font-family:var(--mono);font-size:13px;display:block;margin-bottom:6px}
 .expertise p{margin:0;color:var(--muted);font-size:15.5px}
 @media(max-width:860px){.expertise{grid-template-columns:1fr 1fr}
-  .expertise div:nth-child(3n+2),.expertise div:nth-child(3n){border-left:0;padding-left:0}
-  .expertise div:nth-child(2n){border-left:1px solid var(--line);padding-left:26px}
-  .expertise div:nth-child(n+3){border-top:1px solid var(--line)}}
+ .expertise div:nth-child(3n+2),.expertise div:nth-child(3n){border-left:0;padding-left:0}
+ .expertise div:nth-child(2n){border-left:1px solid var(--line);padding-left:26px}
+ .expertise div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:560px){.expertise{grid-template-columns:1fr}
-  .expertise div:nth-child(2n){border-left:0;padding-left:0}
-  .expertise div+div{border-top:1px solid var(--line)}}
+ .expertise div:nth-child(2n){border-left:0;padding-left:0}
+ .expertise div+div{border-top:1px solid var(--line)}}
 
 /* sections */
 section{padding:64px 0 8px}
@@ -107,7 +107,7 @@ section{padding:64px 0 8px}
 .now .main p+p{margin-top:14px;color:var(--muted);font-size:16px}
 .now .side{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--paper2)}
 .now .side h3{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--teal);margin:0 0 14px;font-weight:600}
+ color:var(--teal);margin:0 0 14px;font-weight:600}
 .now .side ul{margin:0;padding-left:18px;color:var(--muted);font-size:15.5px}
 .now .side li+li{margin-top:8px}
 .now .side li b{color:var(--ink);font-weight:600}
@@ -116,7 +116,7 @@ section{padding:64px 0 8px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;
-  transition:transform .2s,border-color .2s}
+ transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-3px);border-color:var(--accent)}
 .card .tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
 .card h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:10px 0 8px;line-height:1.25}
@@ -129,7 +129,7 @@ section{padding:64px 0 8px}
 /* list rows */
 .rows{border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:150px 1fr auto;gap:20px;padding:20px 4px;
-  border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
+ border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
 .row:hover h3{color:var(--accent)}
 .row .when{font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.06em}
 .row h3{font-family:var(--serif);font-weight:500;font-size:21px;margin:0}
@@ -156,10 +156,10 @@ section{padding:64px 0 8px}
 .chip-groups{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px}
 @media(max-width:760px){.chip-groups{grid-template-columns:1fr}}
 .chip-groups h4{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--muted);margin:0 0 12px;font-weight:600}
+ color:var(--muted);margin:0 0 12px;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chips span{font-family:var(--mono);font-size:13px;border:1px solid var(--line);
-  border-radius:999px;padding:7px 14px;background:var(--card)}
+ border-radius:999px;padding:7px 14px;background:var(--card)}
 .chips span.hot{border-color:var(--accent);color:var(--accent)}
 
 /* principles */
@@ -177,8 +177,8 @@ footer .wrap{padding:56px 24px 40px}
 footer .big{font-family:var(--serif);font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 14px;font-weight:500}
 footer .big em{color:var(--accent)}
 .foot-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
-  font-family:var(--mono);font-size:12.5px;color:var(--muted);margin-top:44px;
-  border-top:1px solid var(--line);padding-top:18px}
+ font-family:var(--mono);font-size:12.5px;color:var(--muted);margin-top:44px;
+ border-top:1px solid var(--line);padding-top:18px}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -187,277 +187,277 @@ footer .big em{color:var(--accent)}
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#top">mohit<b>.</b>sharma</a>
-  <div class="links">
-    <a href="#now">Now</a><a href="#work">Work</a><a href="#writing">Writing</a>
-    <a href="#experience">Experience</a><a class="resume" href="resume.html">Resume</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <button id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+ <a class="logo" href="#top">mohit<b>.</b>sharma</a>
+ <div class="links">
+ <a href="#now">Now</a><a href="#work">Work</a><a href="#writing">Writing</a>
+ <a href="#experience">Experience</a><a class="resume" href="resume.html">Resume</a>
+ <a href="#contact">Contact</a>
+ </div>
+ <button id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
 </div></nav>
 
 <div class="wrap" id="top">
 <header>
-  <div class="kicker">🧠 Machine Learning Engineer · Search · Knowledge Graphs · LLM Inference</div>
-  <h1>Mohit<br>Sharma<em>.</em></h1>
-  <p class="role">I build <strong>search, knowledge-graph and content systems</strong> at Adobe 🔍 —
-  and before that, I made <strong>frontier LLMs fast in the open</strong> at Hugging Face 🤗.
-  Systems that understand content, and models that serve it well: both halves are the job.</p>
-  <p class="meta">🔍 Adobe, Search &amp; Knowledge Graphs &nbsp;·&nbsp; 🤗 ex-Hugging Face &nbsp;·&nbsp; Qualcomm &nbsp;·&nbsp; Siemens &nbsp;—&nbsp; 🎓 IIT Mandi, CSE ’19 &nbsp;·&nbsp; 📍 Bengaluru</p>
-  <div class="socials">
-    <a class="primary" href="resume.html">📄 Resume <span>→</span></a>
-    <a href="https://github.com/mht-sharma">GitHub <span>↗</span></a>
-    <a href="https://huggingface.co/mohitsha">🤗 Hugging Face <span>↗</span></a>
-    <a href="https://linkedin.com/in/mohit21sharmams">LinkedIn <span>↗</span></a>
-    <a href="https://x.com/mohit21sharmams">X <span>↗</span></a>
-    <a href="mailto:mohit21sharma.ms@gmail.com">Email <span>↗</span></a>
-  </div>
+ <div class="kicker"> Machine Learning Engineer · Search · Knowledge Graphs · LLM Inference</div>
+ <h1>Mohit<br>Sharma<em>.</em></h1>
+ <p class="role">I build <strong>search, knowledge-graph and content systems</strong> at Adobe —
+ and before that, I made <strong>frontier LLMs fast in the open</strong> at Hugging Face 🤗.
+ Systems that understand content, and models that serve it well: both halves are the job.</p>
+ <p class="meta"> Adobe, Search &amp; Knowledge Graphs &nbsp;·&nbsp; 🤗 ex-Hugging Face &nbsp;·&nbsp; Qualcomm &nbsp;·&nbsp; Siemens &nbsp;—&nbsp; IIT Mandi, CSE ’19 &nbsp;·&nbsp; Bengaluru</p>
+ <div class="socials">
+ <a class="primary" href="resume.html"> Resume <span>→</span></a>
+ <a href="https://github.com/mht-sharma">GitHub <span>↗</span></a>
+ <a href="https://huggingface.co/mohitsha">🤗 Hugging Face <span>↗</span></a>
+ <a href="https://linkedin.com/in/mohit21sharmams">LinkedIn <span>↗</span></a>
+ <a href="https://x.com/mohit21sharmams">X <span>↗</span></a>
+ <a href="mailto:mohit21sharma.ms@gmail.com">Email <span>↗</span></a>
+ </div>
 
-  <div class="viz" aria-hidden="true">
-    <canvas id="tokens"></canvas>
-    <div class="cap"><span><b>understand</b> the content → connect it in a graph → serve the model fast</span>
-    <span>every block is memory someone pays for</span></div>
-  </div>
+ <div class="viz" aria-hidden="true">
+ <canvas id="tokens"></canvas>
+ <div class="cap"><span><b>understand</b> the content → connect it in a graph → serve the model fast</span>
+ <span>every block is memory someone pays for</span></div>
+ </div>
 
-  <div class="expertise" aria-label="Areas of expertise">
-    <div><h3><i>/ 01</i>🔍 Search &amp; Knowledge Graphs</h3>
-      <p>Current work at Adobe: search, knowledge-graph and content systems —
-      structuring content so it can be found, understood and reused at production scale.</p></div>
-    <div><h3><i>/ 02</i>⚡ LLM / VLM Inference &amp; Optimization</h3>
-      <p>Tensor parallelism, FP8, Flash &amp; Paged Attention, prefill chunking —
-      frontier models brought up and sped up 2–3× on the same hardware.</p></div>
-    <div><h3><i>/ 03</i>🕸️ Graph ML</h3>
-      <p>GNNs over computational graphs at Qualcomm, with a filed patent on toolchain
-      parameter recommendation from learned graph embeddings.</p></div>
-    <div><h3><i>/ 04</i>👁️ Computer Vision</h3>
-      <p>Production CV at Siemens — ADAS, surveillance, smart factories; segmentation,
-      detection and anomaly detection on Jetson and GPU servers.</p></div>
-    <div><h3><i>/ 05</i>🤖 Fine-tuning, Retrieval &amp; Agents</h3>
-      <p>PEFT/LoRA and TRL fine-tuning with FSDP, RAG-based agentic retrieval,
-      and how production agent systems should be evaluated and kept honest.</p></div>
-    <div><h3><i>/ 06</i>🌍 Open Source</h3>
-      <p>TGI, Transformers, Optimum and ONNX Runtime contributions, 55 public models,
-      and writing that makes the fast path public.</p></div>
-  </div>
+ <div class="expertise" aria-label="Areas of expertise">
+ <div><h3><i>/ 01</i> Search &amp; Knowledge Graphs</h3>
+ <p>Current work at Adobe: search, knowledge-graph and content systems —
+ structuring content so it can be found, understood and reused at production scale.</p></div>
+ <div><h3><i>/ 02</i> LLM / VLM Inference &amp; Optimization</h3>
+ <p>Tensor parallelism, FP8, Flash &amp; Paged Attention, prefill chunking —
+ frontier models brought up and sped up 2–3× on the same hardware.</p></div>
+ <div><h3><i>/ 03</i> Graph ML</h3>
+ <p>GNNs over computational graphs at Qualcomm, with a filed patent on toolchain
+ parameter recommendation from learned graph embeddings.</p></div>
+ <div><h3><i>/ 04</i> Computer Vision</h3>
+ <p>Production CV at Siemens — ADAS, surveillance, smart factories; segmentation,
+ detection and anomaly detection on Jetson and GPU servers.</p></div>
+ <div><h3><i>/ 05</i> Fine-tuning, Retrieval &amp; Agents</h3>
+ <p>PEFT/LoRA and TRL fine-tuning with FSDP, RAG-based agentic retrieval,
+ and how production agent systems should be evaluated and kept honest.</p></div>
+ <div><h3><i>/ 06</i> Open Source</h3>
+ <p>TGI, Transformers, Optimum and ONNX Runtime contributions, 55 public models,
+ and writing that makes the fast path public.</p></div>
+ </div>
 </header>
 
 <section id="now" class="reveal">
-  <div class="sec-head"><span class="no">01</span><h2>Now — Adobe 🔍</h2><div class="rule"></div></div>
-  <div class="now">
-    <div class="main">
-      <p>I work on <b>search, knowledge graph and content systems</b> at Adobe — the layer
-      that decides what content means, how it connects, and how people find it.</p>
-      <p>It is the other side of the inference work I did at Hugging Face: there, the
-      question was how fast a model can answer; here, it is whether the system understands
-      the content well enough to answer with the right thing at all. Quality, latency and
-      cost still all have to win at the same time.</p>
-    </div>
-    <div class="side">
-      <h3>The through-line</h3>
-      <ul>
-        <li>🔍 <b>Adobe</b> — search, knowledge graphs, content systems</li>
-        <li>🤗 <b>Hugging Face</b> — LLM/VLM inference in the open</li>
-        <li>📱 <b>Qualcomm</b> — graph ML research, runtimes in C++</li>
-        <li>🏭 <b>Siemens</b> — production computer vision</li>
-      </ul>
-    </div>
-  </div>
+ <div class="sec-head"><span class="no">01</span><h2>Now — Adobe </h2><div class="rule"></div></div>
+ <div class="now">
+ <div class="main">
+ <p>I work on <b>search, knowledge graph and content systems</b> at Adobe — the layer
+ that decides what content means, how it connects, and how people find it.</p>
+ <p>It is the other side of the inference work I did at Hugging Face: there, the
+ question was how fast a model can answer; here, it is whether the system understands
+ the content well enough to answer with the right thing at all. Quality, latency and
+ cost still all have to win at the same time.</p>
+ </div>
+ <div class="side">
+ <h3>The through-line</h3>
+ <ul>
+ <li> <b>Adobe</b> — search, knowledge graphs, content systems</li>
+ <li>🤗 <b>Hugging Face</b> — LLM/VLM inference in the open</li>
+ <li> <b>Qualcomm</b> — graph ML research, runtimes in C++</li>
+ <li> <b>Siemens</b> — production computer vision</li>
+ </ul>
+ </div>
+ </div>
 </section>
 
 <section id="work" class="reveal">
-  <div class="sec-head"><span class="no">02</span><h2>Selected work</h2><div class="rule"></div></div>
-  <p class="sec-note">Public and published work only — open source, articles, models and the
-  patent. The full record, role by role, is under <a href="#experience">Experience</a> below.</p>
-  <div class="grid">
-    <article class="card wide">
-      <div class="tag">Open Source · Hugging Face</div>
-      <h3>Text Generation Inference — LLMs &amp; VLMs at production speed</h3>
-      <p>Contributor to TGI, the high-performance inference engine behind open and enterprise
-      deployments. Brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 with tensor parallelism,
-      FP8 quantization and Flash/Paged Attention; added prefill chunking for vision-language
-      models so long multimodal contexts fit in memory.</p>
-      <div class="metric"><b>3×</b> inference speedup · <b>8K+</b> token multimodal contexts</div>
-    </article>
-    <article class="card">
-      <div class="tag">Patent · Qualcomm</div>
-      <h3>Graph neural networks that read compilers</h3>
-      <p>Led R&amp;D on GNNs over computational graphs — contrastive and BERT-style
-      masked-language-model pretraining, FAISS retrieval — resulting in a filed patent on
-      toolchain parameter recommendation from learned graph embeddings.</p>
-      <div class="metric"><b>1</b> patent filed</div>
-    </article>
-    <article class="card">
-      <div class="tag">Public Models · Hugging Face</div>
-      <h3>55 models, kept in public</h3>
-      <p>Gemma function-calling fine-tunes, SmolLM2 DPO, Brevitas-quantized Llama-2 and
-      ONNX-quantized ResNets for Ryzen — experiments published, not just run.</p>
-      <div class="metric"><a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha ↗</a></div>
-    </article>
-    <article class="card">
-      <div class="tag">In Progress · Writing</div>
-      <h3>Visual guides to how modern AI models actually work</h3>
-      <p>A diagram-first series on attention, KV cache, MoE and inference, drawn from
-      primary sources for researchers and builders. Coming soon.</p>
-      <div class="metric">Diagrams as code · primary sources</div>
-    </article>
-    <article class="card">
-      <div class="tag">Open Source · Runtimes</div>
-      <h3>ONNX, Optimum &amp; Transformers support</h3>
-      <p>Model export and runtime work across the Hugging Face stack — ONNX exports,
-      ONNX Runtime pipelines, and AMD hardware enablement written up in public below.</p>
-      <div class="metric"><a href="https://github.com/mht-sharma">github.com/mht-sharma ↗</a></div>
-    </article>
-  </div>
+ <div class="sec-head"><span class="no">02</span><h2>Selected work</h2><div class="rule"></div></div>
+ <p class="sec-note">Public and published work only — open source, articles, models and the
+ patent. The full record, role by role, is under <a href="#experience">Experience</a> below.</p>
+ <div class="grid">
+ <article class="card wide">
+ <div class="tag">Open Source · Hugging Face</div>
+ <h3>Text Generation Inference — LLMs &amp; VLMs at production speed</h3>
+ <p>Contributor to TGI, the high-performance inference engine behind open and enterprise
+ deployments. Brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 with tensor parallelism,
+ FP8 quantization and Flash/Paged Attention; added prefill chunking for vision-language
+ models so long multimodal contexts fit in memory.</p>
+ <div class="metric"><b>3×</b> inference speedup · <b>8K+</b> token multimodal contexts</div>
+ </article>
+ <article class="card">
+ <div class="tag">Patent · Qualcomm</div>
+ <h3>Graph neural networks that read compilers</h3>
+ <p>Led R&amp;D on GNNs over computational graphs — contrastive and BERT-style
+ masked-language-model pretraining, FAISS retrieval — resulting in a filed patent on
+ toolchain parameter recommendation from learned graph embeddings.</p>
+ <div class="metric"><b>1</b> patent filed</div>
+ </article>
+ <article class="card">
+ <div class="tag">Public Models · Hugging Face</div>
+ <h3>55 models, kept in public</h3>
+ <p>Gemma function-calling fine-tunes, SmolLM2 DPO, Brevitas-quantized Llama-2 and
+ ONNX-quantized ResNets for Ryzen — experiments published, not just run.</p>
+ <div class="metric"><a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha ↗</a></div>
+ </article>
+ <article class="card">
+ <div class="tag">In Progress · Writing</div>
+ <h3>Visual guides to how modern AI models actually work</h3>
+ <p>A diagram-first series on attention, KV cache, MoE and inference, drawn from
+ primary sources for researchers and builders. Coming soon.</p>
+ <div class="metric">Diagrams as code · primary sources</div>
+ </article>
+ <article class="card">
+ <div class="tag">Open Source · Runtimes</div>
+ <h3>ONNX, Optimum &amp; Transformers support</h3>
+ <p>Model export and runtime work across the Hugging Face stack — ONNX exports,
+ ONNX Runtime pipelines, and AMD hardware enablement written up in public below.</p>
+ <div class="metric"><a href="https://github.com/mht-sharma">github.com/mht-sharma ↗</a></div>
+ </article>
+ </div>
 </section>
 
 <section id="writing" class="reveal">
-  <div class="sec-head"><span class="no">03</span><h2>Writing &amp; open source</h2><div class="rule"></div></div>
-  <div class="rows">
-    <a class="row" href="https://huggingface.co/mohitsha">
-      <span class="when">ARTICLE</span>
-      <span><h3>Hugging Face on AMD Instinct MI300 GPU</h3>
-      <p>What it takes to run the open ML stack well on AMD hardware — ROCm kernels,
-      FP8 attention, and where the speed actually comes from.</p></span>
-      <span class="arr">↗</span></a>
-    <a class="row" href="https://huggingface.co/mohitsha">
-      <span class="when">ARTICLE</span>
-      <span><h3>Introducing the AMD 5th Gen EPYC™ CPU</h3>
-      <p>CPU inference is not dead; it is just badly measured. Notes from bringing
-      models up on EPYC and Ryzen AI.</p></span>
-      <span class="arr">↗</span></a>
-    <a class="row" href="https://huggingface.co/mohitsha">
-      <span class="when">MODELS</span>
-      <span><h3>55 models: quantized, fine-tuned, function-calling</h3>
-      <p>Gemma function-calling fine-tunes, SmolLM2 DPO, Brevitas-quantized Llama-2,
-      ONNX-quantized ResNets for Ryzen — experiments kept in public.</p></span>
-      <span class="arr">↗</span></a>
-    <a class="row" href="#contact">
-      <span class="when">IN PROGRESS</span>
-      <span><h3>Visual guides to how modern AI models actually work</h3>
-      <p>A new series of diagram-first explainers — attention, KV cache, MoE, inference —
-      drawn from primary sources, for researchers and builders. Coming soon.</p></span>
-      <span class="arr">→</span></a>
-  </div>
+ <div class="sec-head"><span class="no">03</span><h2>Writing &amp; open source</h2><div class="rule"></div></div>
+ <div class="rows">
+ <a class="row" href="https://huggingface.co/mohitsha">
+ <span class="when">ARTICLE</span>
+ <span><h3>Hugging Face on AMD Instinct MI300 GPU</h3>
+ <p>What it takes to run the open ML stack well on AMD hardware — ROCm kernels,
+ FP8 attention, and where the speed actually comes from.</p></span>
+ <span class="arr">↗</span></a>
+ <a class="row" href="https://huggingface.co/mohitsha">
+ <span class="when">ARTICLE</span>
+ <span><h3>Introducing the AMD 5th Gen EPYC™ CPU</h3>
+ <p>CPU inference is not dead; it is just badly measured. Notes from bringing
+ models up on EPYC and Ryzen AI.</p></span>
+ <span class="arr">↗</span></a>
+ <a class="row" href="https://huggingface.co/mohitsha">
+ <span class="when">MODELS</span>
+ <span><h3>55 models: quantized, fine-tuned, function-calling</h3>
+ <p>Gemma function-calling fine-tunes, SmolLM2 DPO, Brevitas-quantized Llama-2,
+ ONNX-quantized ResNets for Ryzen — experiments kept in public.</p></span>
+ <span class="arr">↗</span></a>
+ <a class="row" href="#contact">
+ <span class="when">IN PROGRESS</span>
+ <span><h3>Visual guides to how modern AI models actually work</h3>
+ <p>A new series of diagram-first explainers — attention, KV cache, MoE, inference —
+ drawn from primary sources, for researchers and builders. Coming soon.</p></span>
+ <span class="arr">→</span></a>
+ </div>
 </section>
 
 <section id="experience" class="reveal">
-  <div class="sec-head"><span class="no">04</span><h2>Experience — resume highlights</h2><div class="rule"></div></div>
-  <div class="tl">
-    <div class="item"><div class="when">Now</div><div>
-      <h3>Machine Learning Engineer <span>· Adobe</span></h3>
-      <ul>
-        <li>Search, <b>knowledge graph</b> and <b>content systems</b> at production scale.</li>
-        <li>Structuring and understanding content so search can find the right thing —
-        model quality, latency and cost winning at the same time.</li>
-      </ul></div></div>
-    <div class="item"><div class="when">From Sep 2022</div><div>
-      <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
-      <ul>
-        <li>Contributor to <b>Text Generation Inference (TGI)</b>; brought up DeepSeek-V3/R1,
-        Gemma 3 and LLaMA 4 — tensor parallelism, FP8, Flash/Paged Attention, up to
-        <b>3× inference speedups</b>.</li>
-        <li><b>Prefill chunking</b> for vision-language models, enabling 8K+ token
-        multimodal contexts.</li>
-        <li>Quantization with <b>SmoothQuant, FP8 and INT8</b> for Whisper and LLMs —
-        2–3× faster inference with minimal accuracy loss.</li>
-        <li>Fine-tuning with <b>PEFT/LoRA and TRL</b>, distributed with Accelerate + FSDP;
-        ONNX exports and ONNX Runtime pipelines.</li>
-        <li>Published Hugging Face articles on <b>AMD Instinct MI300</b> and
-        <b>5th Gen EPYC</b>; 55 public models. Personal RAG / agentic retrieval projects
-        with LangChain and open-source LLMs.</li>
-      </ul></div></div>
-    <div class="item"><div class="when">Sep 2021 — Sep 2022</div><div>
-      <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
-      <ul>
-        <li>Led R&amp;D on <b>graph neural networks over computational graphs</b>;
-        filed a patent on toolchain parameter recommendation from learned graph embeddings.</li>
-        <li>Contrastive learning and BERT-style masked-language-model pretraining,
-        with FAISS retrieval.</li>
-        <li>Built a custom <b>ONNX Runtime execution provider in C++</b> for Qualcomm AI
-        hardware — up to <b>2.5× speedup</b>, ~40% lower latency.</li>
-      </ul></div></div>
-    <div class="item"><div class="when">Jul 2019 — Aug 2021</div><div>
-      <h3>Research Engineer <span>· Siemens</span></h3>
-      <ul>
-        <li>End-to-end computer vision for <b>ADAS, surveillance and smart-factory</b>
-        automation.</li>
-        <li>UNet semantic segmentation at <b>&gt;90% mIoU</b>, YOLOv3 detection,
-        autoencoder anomaly detection.</li>
-        <li>DeepStream + TensorRT pipelines on Jetson TX2 and GPU servers; earlier
-        research internship (Dec 2017 — Feb 2018) reached 4× real-time YOLO/TensorRT
-        on Jetson TX2.</li>
-        <li>Awards: <b>2nd place, Siemens Innovathon ML Hackathon</b>; Excellent
-        Implementable Idea, NVIDIA SAMHAR Hackathon; KVPY Scholar (Govt. of India).</li>
-      </ul></div></div>
-    <div class="item"><div class="when">2015 — 2019</div><div>
-      <h3>B.Tech, Computer Science <span>· IIT Mandi</span></h3>
-      <ul>
-        <li>Thesis on Siamese gait recognition with triplet loss in PyTorch.</li>
-        <li>Teaching assistant for Data Structures &amp; Algorithms and Deep Learning.</li>
-      </ul></div></div>
-  </div>
-  <p class="resume-cta"><a href="resume.html">Full resume →</a></p>
-  <div style="height:28px"></div>
-  <div class="chip-groups">
-    <div><h4>Systems &amp; domains</h4><div class="chips">
-      <span class="hot">Search</span><span class="hot">Knowledge Graphs</span>
-      <span class="hot">Content Systems</span><span class="hot">LLM Inference</span>
-      <span>Quantization</span><span>Graph ML / GNNs</span>
-      <span>Computer Vision</span><span>RAG &amp; Agents</span>
-    </div></div>
-    <div><h4>Tools &amp; stack</h4><div class="chips">
-      <span>PyTorch</span><span>Transformers</span><span>TGI / vLLM</span>
-      <span>PEFT · TRL</span><span>ONNX Runtime</span><span>TensorRT</span>
-      <span>Flash Attention</span><span>FAISS</span><span>DeepStream</span>
-      <span>Python</span><span>C++</span><span>Docker</span>
-    </div></div>
-  </div>
+ <div class="sec-head"><span class="no">04</span><h2>Experience — resume highlights</h2><div class="rule"></div></div>
+ <div class="tl">
+ <div class="item"><div class="when">Now</div><div>
+ <h3>Machine Learning Engineer <span>· Adobe</span></h3>
+ <ul>
+ <li>Search, <b>knowledge graph</b> and <b>content systems</b> at production scale.</li>
+ <li>Structuring and understanding content so search can find the right thing —
+ model quality, latency and cost winning at the same time.</li>
+ </ul></div></div>
+ <div class="item"><div class="when">From Sep 2022</div><div>
+ <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
+ <ul>
+ <li>Contributor to <b>Text Generation Inference (TGI)</b>; brought up DeepSeek-V3/R1,
+ Gemma 3 and LLaMA 4 — tensor parallelism, FP8, Flash/Paged Attention, up to
+ <b>3× inference speedups</b>.</li>
+ <li><b>Prefill chunking</b> for vision-language models, enabling 8K+ token
+ multimodal contexts.</li>
+ <li>Quantization with <b>SmoothQuant, FP8 and INT8</b> for Whisper and LLMs —
+ 2–3× faster inference with minimal accuracy loss.</li>
+ <li>Fine-tuning with <b>PEFT/LoRA and TRL</b>, distributed with Accelerate + FSDP;
+ ONNX exports and ONNX Runtime pipelines.</li>
+ <li>Published Hugging Face articles on <b>AMD Instinct MI300</b> and
+ <b>5th Gen EPYC</b>; 55 public models. Personal RAG / agentic retrieval projects
+ with LangChain and open-source LLMs.</li>
+ </ul></div></div>
+ <div class="item"><div class="when">Sep 2021 — Sep 2022</div><div>
+ <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
+ <ul>
+ <li>Led R&amp;D on <b>graph neural networks over computational graphs</b>;
+ filed a patent on toolchain parameter recommendation from learned graph embeddings.</li>
+ <li>Contrastive learning and BERT-style masked-language-model pretraining,
+ with FAISS retrieval.</li>
+ <li>Built a custom <b>ONNX Runtime execution provider in C++</b> for Qualcomm AI
+ hardware — up to <b>2.5× speedup</b>, ~40% lower latency.</li>
+ </ul></div></div>
+ <div class="item"><div class="when">Jul 2019 — Aug 2021</div><div>
+ <h3>Research Engineer <span>· Siemens</span></h3>
+ <ul>
+ <li>End-to-end computer vision for <b>ADAS, surveillance and smart-factory</b>
+ automation.</li>
+ <li>UNet semantic segmentation at <b>&gt;90% mIoU</b>, YOLOv3 detection,
+ autoencoder anomaly detection.</li>
+ <li>DeepStream + TensorRT pipelines on Jetson TX2 and GPU servers; earlier
+ research internship (Dec 2017 — Feb 2018) reached 4× real-time YOLO/TensorRT
+ on Jetson TX2.</li>
+ <li>Awards: <b>2nd place, Siemens Innovathon ML Hackathon</b>; Excellent
+ Implementable Idea, NVIDIA SAMHAR Hackathon; KVPY Scholar (Govt. of India).</li>
+ </ul></div></div>
+ <div class="item"><div class="when">2015 — 2019</div><div>
+ <h3>B.Tech, Computer Science <span>· IIT Mandi</span></h3>
+ <ul>
+ <li>Thesis on Siamese gait recognition with triplet loss in PyTorch.</li>
+ <li>Teaching assistant for Data Structures &amp; Algorithms and Deep Learning.</li>
+ </ul></div></div>
+ </div>
+ <p class="resume-cta"><a href="resume.html">Full resume →</a></p>
+ <div style="height:28px"></div>
+ <div class="chip-groups">
+ <div><h4>Systems &amp; domains</h4><div class="chips">
+ <span class="hot">Search</span><span class="hot">Knowledge Graphs</span>
+ <span class="hot">Content Systems</span><span class="hot">LLM Inference</span>
+ <span>Quantization</span><span>Graph ML / GNNs</span>
+ <span>Computer Vision</span><span>RAG &amp; Agents</span>
+ </div></div>
+ <div><h4>Tools &amp; stack</h4><div class="chips">
+ <span>PyTorch</span><span>Transformers</span><span>TGI / vLLM</span>
+ <span>PEFT · TRL</span><span>ONNX Runtime</span><span>TensorRT</span>
+ <span>Flash Attention</span><span>FAISS</span><span>DeepStream</span>
+ <span>Python</span><span>C++</span><span>Docker</span>
+ </div></div>
+ </div>
 </section>
 
 <section id="about" class="reveal about">
-  <div class="sec-head"><span class="no">05</span><h2>How I think about it</h2><div class="rule"></div></div>
-  <p>A model is only as good as the system around it. Half of that system is understanding:
-  what the content is, how it connects, what a query actually wants. The other half is
-  serving: answering in milliseconds, on hardware someone can afford, for users who never
-  see the machinery. Most of my career has lived in one half or the other — increasingly,
-  in the seam between them.</p>
-  <p>That seam has followed me from Jetson boards in traffic cameras, to graph embeddings
-  inside a compiler toolchain, to frontier LLMs on datacenter GPUs, to search and
-  knowledge-graph systems over real content. The surface changes; the question doesn’t:
-  <em>what is the bottleneck, really — and can we prove it?</em></p>
-  <div style="height:26px"></div>
-  <div class="principles">
-    <p><span class="n">/ 01</span><b>Measure, then optimize</b>
-      Intuition picks the wrong bottleneck half the time. Profiles don’t.</p>
-    <p><span class="n">/ 02</span><b>Structure is understanding</b>
-      A graph of what things are and how they relate beats a pile of embeddings
-      when you need answers you can trust.</p>
-    <p><span class="n">/ 03</span><b>Open by default</b>
-      The fastest way to make models accessible is to make the fast path public —
-      and to draw it so others can check your work.</p>
-    <p><span class="n">/ 04</span><b>Speed is a feature</b>
-      Latency is user experience, cost and carbon, all wearing one disguise.</p>
-  </div>
+ <div class="sec-head"><span class="no">05</span><h2>How I think about it</h2><div class="rule"></div></div>
+ <p>A model is only as good as the system around it. Half of that system is understanding:
+ what the content is, how it connects, what a query actually wants. The other half is
+ serving: answering in milliseconds, on hardware someone can afford, for users who never
+ see the machinery. Most of my career has lived in one half or the other — increasingly,
+ in the seam between them.</p>
+ <p>That seam has followed me from Jetson boards in traffic cameras, to graph embeddings
+ inside a compiler toolchain, to frontier LLMs on datacenter GPUs, to search and
+ knowledge-graph systems over real content. The surface changes; the question doesn’t:
+ <em>what is the bottleneck, really — and can we prove it?</em></p>
+ <div style="height:26px"></div>
+ <div class="principles">
+ <p><span class="n">/ 01</span><b>Measure, then optimize</b>
+ Intuition picks the wrong bottleneck half the time. Profiles don’t.</p>
+ <p><span class="n">/ 02</span><b>Structure is understanding</b>
+ A graph of what things are and how they relate beats a pile of embeddings
+ when you need answers you can trust.</p>
+ <p><span class="n">/ 03</span><b>Open by default</b>
+ The fastest way to make models accessible is to make the fast path public —
+ and to draw it so others can check your work.</p>
+ <p><span class="n">/ 04</span><b>Speed is a feature</b>
+ Latency is user experience, cost and carbon, all wearing one disguise.</p>
+ </div>
 </section>
 </div>
 
 <footer id="contact"><div class="wrap">
-  <p class="big">Building search, knowledge<br>graphs or <em>fast inference?</em></p>
-  <p style="color:var(--muted);max-width:56ch">I’m always glad to talk search and content
-  systems, knowledge graphs, model optimization and open-source ML — or to compare notes
-  on where agents actually work in production.</p>
-  <div class="socials">
-    <a href="mailto:mohit21sharma.ms@gmail.com">mohit21sharma.ms@gmail.com <span>↗</span></a>
-    <a href="resume.html">Resume <span>→</span></a>
-    <a href="https://linkedin.com/in/mohit21sharmams">LinkedIn <span>↗</span></a>
-    <a href="https://github.com/mht-sharma">GitHub <span>↗</span></a>
-    <a href="https://huggingface.co/mohitsha">Hugging Face <span>↗</span></a>
-  </div>
-  <div class="foot-meta">
-    <span>© <span id="yr"></span> Mohit Sharma</span>
-    <span>Hand-built · no trackers · GitHub Pages · <a href="llms.txt">llms.txt</a></span>
-    <span id="clock">India</span>
-  </div>
+ <p class="big">Building search, knowledge<br>graphs or <em>fast inference?</em></p>
+ <p style="color:var(--muted);max-width:56ch">I’m always glad to talk search and content
+ systems, knowledge graphs, model optimization and open-source ML — or to compare notes
+ on where agents actually work in production.</p>
+ <div class="socials">
+ <a href="mailto:mohit21sharma.ms@gmail.com">mohit21sharma.ms@gmail.com <span>↗</span></a>
+ <a href="resume.html">Resume <span>→</span></a>
+ <a href="https://linkedin.com/in/mohit21sharmams">LinkedIn <span>↗</span></a>
+ <a href="https://github.com/mht-sharma">GitHub <span>↗</span></a>
+ <a href="https://huggingface.co/mohitsha">Hugging Face <span>↗</span></a>
+ </div>
+ <div class="foot-meta">
+ <span>© <span id="yr"></span> Mohit Sharma</span>
+ <span>Hand-built · no trackers · GitHub Pages · <a href="llms.txt">llms.txt</a></span>
+ <span id="clock">India</span>
+ </div>
 </div></footer>
 
 <script>
@@ -467,7 +467,7 @@ const saved=localStorage.getItem('theme');
 if(saved)document.documentElement.dataset.theme=saved;
 else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';
 btn.onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';
-  document.documentElement.dataset.theme=t;localStorage.setItem('theme',t);};
+ document.documentElement.dataset.theme=t;localStorage.setItem('theme',t);};
 
 // reveal on scroll
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
@@ -476,7 +476,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 // footer bits
 document.getElementById('yr').textContent=new Date().getFullYear();
 const tick=()=>{document.getElementById('clock').textContent=
-  new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})+' IST · Bengaluru, India';};
+ new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})+' IST · Bengaluru, India';};
 tick();setInterval(tick,30000);
 
 // token / KV-cache visual: blocks stream in, get paged, then decode one by one
@@ -484,24 +484,24 @@ const cv=document.getElementById('tokens'),ctx=cv.getContext('2d');
 let W,H,cols,rows,cell=22,gap=5,t=0;
 const COLORS=['#e8b33d','#c8552e','#4fbfa3','#f0ecdf','#7a86c9'];
 function size(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;
-  W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
-  cols=Math.floor((W-36)/(cell+gap));rows=Math.floor((H-36)/(cell+gap));}
+ W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+ cols=Math.floor((W-36)/(cell+gap));rows=Math.floor((H-36)/(cell+gap));}
 size();addEventListener('resize',size);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function draw(){
-  ctx.clearRect(0,0,W,H);
-  const total=cols*rows, cycle=total+90, pos=t%cycle;
-  for(let i=0;i<total;i++){
-    const x=18+(i%cols)*(cell+gap), y=18+Math.floor(i/cols)*(cell+gap);
-    const age=pos-i;
-    if(age<0){ctx.fillStyle='#26261f';}
-    else if(age<3){ctx.fillStyle='#ffffff';}
-    else{ctx.fillStyle=COLORS[Math.floor(i/cols)%COLORS.length];
-      ctx.globalAlpha=Math.max(.25,1-age/(total*.9));}
-    ctx.beginPath();ctx.roundRect(x,y,cell,cell,5);ctx.fill();ctx.globalAlpha=1;
-  }
-  t+=reduced?0:1.6;
-  if(!reduced)requestAnimationFrame(draw);
+ ctx.clearRect(0,0,W,H);
+ const total=cols*rows, cycle=total+90, pos=t%cycle;
+ for(let i=0;i<total;i++){
+ const x=18+(i%cols)*(cell+gap), y=18+Math.floor(i/cols)*(cell+gap);
+ const age=pos-i;
+ if(age<0){ctx.fillStyle='#26261f';}
+ else if(age<3){ctx.fillStyle='#ffffff';}
+ else{ctx.fillStyle=COLORS[Math.floor(i/cols)%COLORS.length];
+ ctx.globalAlpha=Math.max(.25,1-age/(total*.9));}
+ ctx.beginPath();ctx.roundRect(x,y,cell,cell,5);ctx.fill();ctx.globalAlpha=1;
+ }
+ t+=reduced?0:1.6;
+ if(!reduced)requestAnimationFrame(draw);
 }
 draw();
 </script>
