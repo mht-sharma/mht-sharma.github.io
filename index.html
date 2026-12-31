@@ -248,7 +248,7 @@ figure,.flowviz,.live,.patent,.careerfig{max-width:100%}
  .wrap{padding:0 18px 64px}
  figure{margin-left:0;margin-right:0;padding:16px 12px 10px}
  .navin{flex-wrap:nowrap;overflow:hidden;gap:10px;padding:12px 14px}
- .navin a[href="#now"],.navin a[href="#opensource"],.navin a[href="#experience"]{display:none}
+ .navin a[href="#adobe"],.navin a[href="#opensource"],.navin a[href="#experience"]{display:none}
  .logo{margin-right:auto;font-size:15px}
  .navin a{font-size:13px;white-space:nowrap;flex:0 0 auto}
  #themeBtn{flex:0 0 28px}
@@ -260,20 +260,32 @@ figure,.flowviz,.live,.patent,.careerfig{max-width:100%}
  h1.display{font-size:38px}
 }
 @media(max-width:400px){
- .navin a[href="ask.html"]{display:none}
+ .navin a[href="#ask"]{display:none}
  .wrap{padding:0 16px 56px}
 }
+
+/* Ask Mohit — its own section, separate from Adobe */
+.askbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 28px}
+.askbox p{margin:0 0 14px;color:var(--muted);max-width:660px}
+.askbox p b{color:var(--ink)}
+.askqs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.askqs a{font-family:var(--mono);font-size:12.5px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--paper)}
+.askqs a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.askbtn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;border-radius:999px;padding:14px 28px;font-size:16px}
+.askbtn:hover{text-decoration:none;transform:translateY(-2px)}
+.asknote{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:14px 0 0}
+@media(max-width:700px){.askbox{padding:24px 20px}}
 </style>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head><body>
 <nav><div class="navin"><a class="logo" href="#top">mohit.sharma</a>
-<a href="#now">Now</a><a href="#opensource">Open source</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#principles">What I think</a><a href="ask.html">Ask Mohit</a><a href="resume.html"><b>Resume</b></a>
+<a href="#adobe">Adobe</a><a href="#opensource">Open source</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#principles">What I think</a><a href="#ask">Ask Mohit</a><a href="resume.html"><b>Resume</b></a>
 <button id="themeBtn" aria-label="Toggle dark mode">◐</button></div></nav>
 <div class="wrap" id="top">
 <header>
 <p class="greeting">Hello — I’m <b>Mohit Sharma</b>, a machine learning engineer in Bengaluru.</p>
 <h1 class="display">Search that understands <em>intent</em>.<br>Models that answer <span class="fast">fast</span>.</h1>
-<p class="intro">Now on the <b>SDC team at Adobe</b> — intent, knowledge graphs, agentic search, evals.
+<p class="intro">I work on the <b>SDC team at Adobe</b> — intent, knowledge graphs, agentic search, evals.
 Before that, <b>Hugging Face</b> — frontier LLMs and VLMs, made fast in the open.
 IIT Mandi, CSE ’19.</p>
 <div class="pills">
@@ -287,8 +299,8 @@ IIT Mandi, CSE ’19.</p>
 </div>
 </header>
 
-<section id="now">
-<div class="sec"><span class="no">01</span><h2>Now — Adobe SDC</h2></div>
+<section id="adobe">
+<div class="sec"><span class="no">01</span><h2>Adobe SDC</h2></div>
 <div class="now">
 <p>I’m on the <b>SDC team — Search, Discovery &amp; Content AI</b> — working on <b>intent and knowledge graphs</b>: understanding what a user actually wants, and structuring content so the system can act on it. I build the models for those systems, the agentic search experiences on top, and the evals that prove they help.</p>
 
@@ -432,6 +444,23 @@ IIT Mandi, CSE ’19.</p>
 <div><b>Structure is understanding</b><p>A graph of what things are and how they relate beats a pile of embeddings when answers must be trusted.</p></div>
 <div><b>Open by default</b><p>The fastest way to make models accessible is to make the fast path public.</p></div>
 <div><b>Speed is a feature</b><p>Latency is user experience, cost and carbon, all wearing one disguise.</p></div>
+</div>
+</section>
+
+<section id="ask">
+<div class="sec"><span class="no">06</span><h2>Ask Mohit</h2></div>
+<div class="askbox">
+<p><b>My AI assistant.</b> A small language model that answers questions about my work from my profile — Adobe SDC, Hugging Face inference, the Qualcomm patent, Siemens computer vision. It runs entirely in your browser: no server, nothing you type leaves your device.</p>
+<p>Try asking:</p>
+<ul class="askqs">
+<li><a href="ask.html">What does Mohit do at Adobe?</a></li>
+<li><a href="ask.html">What did he do at Hugging Face?</a></li>
+<li><a href="ask.html">Tell me about the patent</a></li>
+<li><a href="ask.html">What’s his background?</a></li>
+<li><a href="ask.html">How do I contact him?</a></li>
+</ul>
+<a class="askbtn" href="ask.html">Ask my AI assistant <span class="ext" aria-hidden="true">→︎</span></a>
+<p class="asknote">Downloads only when you click, ~0.5 GB, cached after. No WebGPU? The suggested questions still answer instantly. It is not me — for anything real, email me.</p>
 </div>
 </section>
 
