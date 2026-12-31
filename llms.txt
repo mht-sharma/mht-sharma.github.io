@@ -71,8 +71,6 @@ and his resume at https://mht-sharma.github.io/resume.html
   https://huggingface.co/mohitsha)
 - Patent filed (Qualcomm): toolchain parameter recommendation from learned
   graph embeddings.
-- In progress: visual guides to how modern AI models actually work
-  (diagram-first explainers).
 
 ## Links
 

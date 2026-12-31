@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Mohit — AI avatar</title>
+<meta name="description" content="Ask Mohit Sharma's AI avatar about his work: Adobe SDC search, intent and knowledge graphs; Hugging Face inference; Qualcomm graph ML; Siemens computer vision. Runs entirely in your browser.">
+<style>
+:root{--paper:#f7f2e9;--card:#fffaf0;--ink:#211a13;--muted:#6f6252;--line:#ddd0ba;--accent:#b44a1f;--serif:Georgia,'Iowan Old Style',serif;--sans:-apple-system,'Segoe UI',Inter,Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+html[data-theme=dark]{--paper:#171310;--card:#241d17;--ink:#f0e6d6;--muted:#a99a86;--line:#3a3026;--accent:#e07a45}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:28px 24px 80px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--serif);font-size:clamp(34px,6vw,48px);margin:12px 0 8px;font-weight:600}
+.sub{color:var(--muted);max-width:640px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0;font-size:15px;color:var(--muted)}
+.note b{color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.primary{background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:999px;padding:10px 22px;font-weight:600}
+.primary:disabled{opacity:.55;cursor:default}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px}
+.chip:hover{border-color:var(--accent)}
+#log{margin:24px 0;display:flex;flex-direction:column;gap:14px}
+.msg{max-width:88%;padding:12px 16px;border-radius:16px;white-space:pre-wrap}
+.msg.you{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px}
+.msg.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+form{display:flex;gap:10px;margin-top:10px}
+input{flex:1;font:inherit;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#status{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:14px;min-height:20px}
+progress{width:100%;height:8px;accent-color:var(--accent)}
+</style>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head><body>
+<div class="wrap">
+<p><a href="index.html">← mohit.sharma</a></p>
+<div class="eyebrow">AI avatar</div>
+<h1>Ask Mohit</h1>
+<p class="sub">A small language model that answers from Mohit’s profile — his Adobe SDC work, Hugging Face 🤗 inference years, Qualcomm patent, Siemens CV. It is not Mohit; for anything real, <a href="mailto:mohit21sharma.ms@gmail.com">email him</a>.</p>
+
+<div class="note">
+<b>How this works:</b> the model (Qwen2.5-0.5B, ~0.5&nbsp;GB) runs <b>entirely in your browser</b> via WebGPU — no server, no API key, nothing you type leaves your device. It downloads only when you click below, and is cached after the first load. Needs a WebGPU browser (recent Chrome/Edge). No WebGPU? The suggested questions below still answer instantly.
+<p style="margin:14px 0 0"><button class="primary" id="loadBtn">Load the model (~0.5 GB)</button></p>
+<div id="status"></div>
+</div>
+
+<div class="chips" id="chips"></div>
+<div id="log" aria-live="polite"></div>
+<form id="form">
+<input id="input" placeholder="Ask about Mohit's work…" autocomplete="off" aria-label="Your question">
+<button class="primary" type="submit">Ask</button>
+</form>
+</div>
+
+<script>
+var PROFILE = [
+"Mohit Sharma is a machine learning engineer based in Bengaluru, India. IIT Mandi, B.Tech CSE 2019 (thesis: Siamese gait recognition; teaching assistant for DSA and Deep Learning). KVPY Scholar.",
+"Now: Adobe, SDC team (Search, Discovery & Content AI). He works on intent and knowledge graphs: building models for intent/knowledge-graph systems, agentic search experiences on top of them, and evals that measure whether search and agents are actually better.",
+"Before Adobe: Hugging Face (from Sep 2022). Contributor to Text Generation Inference (TGI). Brought up DeepSeek-V3/R1, Gemma 3, LLaMA 4 with tensor parallelism, FP8 quantization, Flash/Paged Attention; up to 3x inference speedups. Prefill chunking for VLMs, 8K+ token multimodal contexts. SmoothQuant/FP8/INT8 quantization 2-3x faster. PEFT/LoRA and TRL fine-tuning with FSDP. ONNX/Optimum/Transformers. 55 public models at huggingface.co/mohitsha. Articles on AMD Instinct MI300 GPU and AMD 5th Gen EPYC CPU.",
+"Qualcomm, Bangalore (Sep 2021-Sep 2022): led R&D on graph neural networks over computational graphs; filed a patent on toolchain parameter recommendation from learned graph embeddings; contrastive + BERT-style pretraining, FAISS; custom ONNX Runtime execution provider in C++, 2.5x speedup, ~40% lower latency.",
+"Siemens (Jul 2019-Aug 2021): production computer vision for ADAS, surveillance, smart factories; UNet segmentation over 90% mIoU, YOLOv3, anomaly detection; DeepStream/TensorRT on Jetson TX2, 4x real-time. Siemens Innovathon 2nd place, NVIDIA SAMHAR award.",
+"Links: portfolio mht-sharma.github.io, resume mht-sharma.github.io/resume.html, GitHub github.com/mht-sharma, Hugging Face huggingface.co/mohitsha, LinkedIn linkedin.com/in/mohit21sharmams, email mohit21sharma.ms@gmail.com."
+].join("\n");
+
+var QA = [
+ {q:"What does Mohit do at Adobe?", a:"He's on Adobe's SDC team — Search, Discovery & Content AI — working on intent and knowledge graphs. That means building models for intent/knowledge-graph systems, agentic search experiences on top of them, and the evals that measure whether they're actually better."},
+ {q:"What did he do at Hugging Face?", a:"From Sep 2022 he worked on LLM/VLM inference in the open: contributor to Text Generation Inference (TGI), brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 with tensor parallelism, FP8 quantization and Flash/Paged Attention — up to 3× inference speedups — plus prefill chunking for 8K+ token multimodal contexts. He has 55 public models at huggingface.co/mohitsha."},
+ {q:"Tell me about the patent", a:"At Qualcomm (2021–2022) he led R&D on graph neural networks over computational graphs and filed a patent on toolchain parameter recommendation from learned graph embeddings. He also built a custom ONNX Runtime execution provider in C++ — 2.5× speedup, ~40% lower latency."},
+ {q:"What's his background?", a:"IIT Mandi CSE '19 (Siamese gait-recognition thesis, KVPY Scholar), then Siemens (production computer vision, ADAS, TensorRT on Jetson), Qualcomm (graph ML, patent), Hugging Face (TGI, frontier LLM inference), now Adobe SDC (intent, knowledge graphs, agentic search, evals). Bengaluru based."},
+ {q:"How do I contact him?", a:"Email mohit21sharma.ms@gmail.com, or find him on GitHub (mht-sharma), Hugging Face (mohitsha) and LinkedIn (mohit21sharmams). Full resume: mht-sharma.github.io/resume.html"}
+];
+
+var log=document.getElementById('log'), statusEl=document.getElementById('status'),
+    input=document.getElementById('input'), loadBtn=document.getElementById('loadBtn'),
+    engine=null, loading=false;
+
+function add(text,who){var d=document.createElement('div');d.className='msg '+who;d.textContent=text;log.appendChild(d);d.scrollIntoView({behavior:'smooth',block:'end'});return d;}
+
+var chips=document.getElementById('chips');
+QA.forEach(function(item){
+  var b=document.createElement('button');b.className='chip';b.textContent=item.q;
+  b.onclick=function(){ask(item.q,item.a)};
+  chips.appendChild(b);
+});
+
+function canned(q){
+  q=q.toLowerCase();
+  if(/adobe|sdc|intent|knowledge graph|agent|eval/.test(q))return QA[0].a;
+  if(/hugging|tgi|inference|quant|llm|vllm|fp8/.test(q))return QA[1].a;
+  if(/patent|qualcomm|gnn|graph neural/.test(q))return QA[2].a;
+  if(/background|education|iit|siemens|career|experience/.test(q))return QA[3].a;
+  if(/contact|email|hire|reach|resume/.test(q))return QA[4].a;
+  return null;
+}
+
+async function ask(q,preset){
+  add(q,'you');
+  if(engine){
+    var bubble=add('…','bot'), out='';
+    try{
+      var stream=await engine.chat.completions.create({
+        messages:[
+          {role:'system',content:"You are the AI avatar of Mohit Sharma, answering questions about him from his profile below. Answer in third person, briefly and accurately. If the profile does not cover it, say so and suggest emailing mohit21sharma.ms@gmail.com. Never invent dates, titles or employers.\n\nPROFILE:\n"+PROFILE},
+          {role:'user',content:q}],
+        temperature:0.4, max_tokens:300, stream:true});
+      for await (var chunk of stream){
+        var delta=chunk.choices&&chunk.choices[0]&&chunk.choices[0].delta&&chunk.choices[0].delta.content;
+        if(delta){out+=delta;bubble.textContent=out;}
+      }
+      if(!out)bubble.textContent=preset||canned(q)||"I don't have that in Mohit's profile — try emailing him at mohit21sharma.ms@gmail.com.";
+    }catch(e){
+      bubble.textContent=preset||canned(q)||"The model hit an error. Try a suggested question, or email Mohit at mohit21sharma.ms@gmail.com.";
+    }
+    return;
+  }
+  var a=preset||canned(q);
+  if(a){add(a,'bot');return;}
+  add("That one needs the model — click “Load the model” above (runs in your browser, ~0.5 GB, WebGPU), or pick a suggested question. You can also email Mohit at mohit21sharma.ms@gmail.com.",'bot');
+}
+
+document.getElementById('form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var q=input.value.trim(); if(!q)return;
+  input.value=''; ask(q);
+});
+
+loadBtn.onclick=async function(){
+  if(engine||loading)return;
+  if(!navigator.gpu){
+    statusEl.textContent='WebGPU is not available in this browser, so the model cannot run here. The suggested questions above still work — or try a recent Chrome/Edge.';
+    return;
+  }
+  loading=true; loadBtn.disabled=true;
+  statusEl.innerHTML='Loading WebLLM…<br><progress id="bar" max="1" value="0"></progress>';
+  try{
+    var webllm=await import('https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.86/+esm');
+    var adapter=await navigator.gpu.requestAdapter();
+    var model=(adapter&&adapter.features.has('shader-f16'))?'Qwen2.5-0.5B-Instruct-q4f16_1-MLC':'Qwen2.5-0.5B-Instruct-q4f32_1-MLC';
+    engine=await webllm.CreateMLCEngine(model,{
+      initProgressCallback:function(r){
+        var bar=document.getElementById('bar');
+        if(bar&&typeof r.progress==='number')bar.value=r.progress;
+        statusEl.firstChild.textContent=(r.text||'Loading model…')+' ';
+      }});
+    statusEl.textContent='Model ready — ask anything about Mohit. It runs on your device.';
+    loadBtn.textContent='Model loaded';
+    add("Hi — I'm Mohit's AI avatar, running entirely in your browser. Ask me about his work at Adobe, Hugging Face, Qualcomm or Siemens.",'bot');
+  }catch(e){
+    loading=false; loadBtn.disabled=false;
+    statusEl.textContent='Could not load the model ('+(e&&e.message?e.message:e)+'). The suggested questions still work.';
+  }
+};
+</script>
+</body></html>
