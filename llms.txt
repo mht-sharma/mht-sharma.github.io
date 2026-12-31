@@ -6,7 +6,8 @@
 > (Text Generation Inference, Transformers, Optimum/ONNX), graph ML and a
 > patent at Qualcomm, and production computer vision at Siemens. Born and
 > raised in Udaipur, Rajasthan; now based in Bengaluru, India. B.Tech in
-> Computer Science and Engineering from IIT Mandi (2015–2019).
+> Computer Science and Engineering, with a minor in Management, from
+> IIT Mandi (2015–2019).
 
 Mohit Sharma's career runs through both halves of production AI: systems
 that understand what a user actually wants and structure content so it can
@@ -29,8 +30,9 @@ https://mht-sharma.github.io/ask.html
   Face, Qualcomm and Siemens. IIT Mandi CSE 2019.
 - Where is he from? Born and lived in Udaipur, Rajasthan, India. He now
   lives and works in Bengaluru, Karnataka, India.
-- What is his degree? B.Tech in Computer Science and Engineering from the
-  Indian Institute of Technology Mandi (IIT Mandi), 2015–2019. His thesis
+- What is his degree? B.Tech in Computer Science and Engineering, with a
+  minor in Management, from the Indian Institute of Technology Mandi
+  (IIT Mandi), 2015–2019. His thesis
   was on Siamese gait recognition using triplet loss in PyTorch. He was a
   teaching assistant for Data Structures & Algorithms and for Deep Learning,
   and is a KVPY Scholar.
@@ -101,7 +103,7 @@ intern). Awards: 2nd place, Siemens Innovathon; Excellent Implementable
 Idea, NVIDIA SAMHAR Hackathon.
 
 ### Education — IIT Mandi, 2015–2019
-B.Tech, Computer Science and Engineering. Thesis: Siamese model for gait
+B.Tech, Computer Science and Engineering, minor in Management. Thesis: Siamese model for gait
 recognition using triplet loss in PyTorch. Teaching assistant for Data
 Structures & Algorithms and Deep Learning. KVPY Scholar.
 
