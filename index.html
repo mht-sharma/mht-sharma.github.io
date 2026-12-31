@@ -386,11 +386,7 @@ section#adobe{padding-top:52px}
 <header>
 <p class="greeting">Hello — I’m <b>Mohit Sharma</b>, from Udaipur, India.</p>
 <h1 class="display">Search that understands <em>intent</em>.<br>Models that answer <span class="fast">fast</span>.</h1>
-<ul class="intro intro-lines">
-<li><b>Adobe, SDC team</b> — I build intent models and knowledge graphs for search, the agents that act on them, and the evals that judge the results.</li>
-<li><b>Hugging Face 🤗, before that</b> — I brought new LLMs and VLMs, including 1M+ context models, to TGI and made them serve fast on H100s and MI300Xs.</li>
-<li><b>IIT Mandi</b> — computer science, ’19.</li>
-</ul>
+<p class="intro">I’m a Machine Learning Engineer on the <b>SDC (Search, Discovery &amp; Content AI) team at Adobe</b>. I build intent models and knowledge graphs, agentic search experiences, and the evals that measure them. Before Adobe, I brought new LLMs and VLMs, including 1M+ context models, to Text Generation Inference at <b>Hugging Face 🤗</b>, co-invented a GNN patent and wrote the ONNX Runtime execution provider for Cloud AI 100 at Qualcomm, and built production computer vision at Siemens. I studied computer science at IIT Mandi (’19).</p>
 <div class="pills">
 <a class="pill primary" href="resume.html">Resume <span class="ext" aria-hidden="true">→︎</span></a>
 <a class="pill" href="ask.html">Ask my AI avatar</a>
@@ -405,14 +401,7 @@ section#adobe{padding-top:52px}
 <section id="adobe">
 <div class="sec"><span class="no">01</span><h2>Adobe</h2></div>
 <div class="now">
-<p>I’m on the <b>SDC team — Search, Discovery &amp; Content AI</b>.</p>
-<p>My work has four parts:</p>
-<ul class="chunklist">
-<li><b>Intent models</b> — read a short, ambiguous query and recover the goal behind it. What the user wants done, and which entities and constraints matter.</li>
-<li><b>Knowledge graphs</b> — connect content, assets and people. Search returns the right things, not just keyword matches.</li>
-<li><b>Agentic search</b> — an agent retrieves from the graph and calls tools. It assembles the result instead of returning a list of links.</li>
-<li><b>Evals</b> — the checks that decide whether a change is good enough to ship.</li>
-</ul>
+<p><b>SDC — Search, Discovery &amp; Content AI.</b> Intent models, knowledge graphs, agentic search, evals.</p>
 
 <div class="flowviz" role="img" aria-label="Diagram: a query flows through intent, knowledge graph, agentic search and evals">
 <div class="querybar"><span class="q">›</span><span>“make a deck from the launch brief”</span></div>
@@ -424,7 +413,7 @@ section#adobe{padding-top:52px}
 <div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="19" cy="19" r="2.4"/><path d="M7.2 10.8L16.8 6.2M7.2 13.2l9.6 4.6"/></svg></div><h3>Agentic search</h3><p>An agent plans the steps and does the work.</p></div>
 <div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.5-4.5"/><path d="M3 18h18"/></svg></div><h3>Evals</h3><p>Evals check the result against the request.</p></div>
 </div>
-<p class="flowcap">One query, end to end: read the intent, find the content, let an agent act, check the result.</p>
+<p class="flowcap">One query, end to end.</p>
 </div>
 </div>
 </section>
@@ -433,15 +422,14 @@ section#adobe{padding-top:52px}
 <div class="sec"><span class="no">02</span><h2>Open source contributions</h2></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Text Generation Inference (TGI)</h3>
-<p>Hugging Face’s open-source engine for serving LLMs in production.</p>
-<p>It is the main alternative to vLLM. I added support for new models and tuned them for production serving.</p>
+<p>Hugging Face’s production LLM serving engine, the main alternative to vLLM.</p>
 <ul class="worklist">
-<li><b>Model support for new LLMs and VLMs</b> — DeepSeek-V3/R1, Gemma 3 and LLaMA 4, including 1M+ token context models.</li>
-<li><b>Production inference optimisation</b> — tensor parallelism across GPUs; Flash and Paged Attention for the KV cache.</li>
-<li><b>FP8 quantization</b> — 8-bit weights and activations, so large models fit and run faster on the same GPUs.</li>
-<li><b>Chunked prefill for VLMs</b> — long image-and-text prompts processed in pieces, so they don't stall generation.</li>
-<li><b>Specialised kernel integration</b> — attention and GEMM kernels tuned for NVIDIA and AMD GPUs.</li>
-<li><b>Hardware</b> — NVIDIA H100; AMD Instinct MI300X and MI250; AMD EPYC CPUs.</li>
+<li>New LLM/VLM support — DeepSeek-V3/R1, Gemma 3, LLaMA 4, 1M+ context models</li>
+<li>Tensor parallelism, Flash Attention, Paged Attention</li>
+<li>FP8 quantization</li>
+<li>Chunked prefill for VLMs</li>
+<li>Specialised NVIDIA and AMD kernels</li>
+<li>NVIDIA H100 · AMD MI300X, MI250, EPYC</li>
 </ul>
 <p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill for a long multimodal prompt, tensor parallelism, FP8 quantization and specialised NVIDIA and AMD kernels">
 <div class="live-head"><span><span class="dot"></span><b>TGI</b> · new LLM/VLM support · production inference</span><span><b id="tps">0</b> tok/s</span></div>
@@ -452,19 +440,15 @@ section#adobe{padding-top:52px}
 </div>
 </div>
 <div class="live-mech" aria-hidden="true"><span>Tensor parallelism</span><span>FP8 quantization</span><span>Chunked prefill · VLMs</span><span>NVIDIA kernels</span><span>AMD kernels</span></div>
-<p class="live-cap">How a request is served: the prompt is prefilled in chunks, and the KV cache is paged in blocks.</p>
-<p class="live-cap">The model is sharded across GPUs. FP8 and specialised kernels do the rest, on NVIDIA and AMD hardware.</p>
+<p class="live-cap">How a request is served in TGI.</p>
 </div></div></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Transformers</h3>
-<p>The library most people use to load, run and fine-tune open models.</p>
-<p>I contributed model definitions and inference paths. New LLMs and VLMs land here first, before serving stacks like TGI.</p>
+<p>Model definitions and inference paths for new LLMs and VLMs.</p>
 <p class="num"><a href="https://github.com/huggingface/transformers">Transformers on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Optimum — with ONNX</h3>
-<p>Optimum exports, quantizes and optimises models for a target device.</p>
-<p>It builds on ONNX — an open format and runtime. A model is freed from any single framework or chip.</p>
-<p>I worked on export and runtime optimisation, including AMD support. I also published 55 models: fine-tunes and quantized releases.</p>
+<p>Export and runtime optimisation with ONNX, including AMD support. 55 public models.</p>
 <p class="num"><a href="https://github.com/huggingface/optimum">Optimum on GitHub <span class="ext" aria-hidden="true">↗︎</span></a> · <a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
 </section>
 
@@ -472,20 +456,16 @@ section#adobe{padding-top:52px}
 <div class="sec"><span class="no">03</span><h2>Writing</h2></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-amd-mi300">Hugging Face on AMD Instinct MI300 GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>The open ML stack on AMD hardware.</p>
-<p>ROCm kernels, FP8 attention, and where the speed comes from.</p></div></div>
+</div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-amd-turin">Introducing the AMD 5th Gen EPYC™ CPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>The Hugging Face stack on AMD's 5th Gen EPYC CPUs.</p>
-<p>And when CPU inference makes sense.</p></div></div>
+</div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-and-optimum-amd">AMD + Hugging Face: Large Language Models Out-of-the-Box Acceleration with AMD GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>Transformers and TGI on AMD Instinct GPUs, with no code changes.</p>
-<p>Flash Attention, Paged Attention, and ONNX Runtime on ROCm.</p></div></div>
+</div></div>
 <div class="row"><div class="tag">Talk</div><div>
 <h3><a href="https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup">Deploying Generative AI Models — Hugging Face × Inferless × Peak XV <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>A technical deep dive on Optimum and specialised hardware.</p>
-<p>Bengaluru, June 2023. 400+ engineers and founders.</p></div></div>
+<p>Jun 2023 · Bengaluru</p></div></div>
 </section>
 
 <section id="experience">
@@ -565,20 +545,17 @@ section#adobe{padding-top:52px}
 <g class="node org" data-id="iit" data-caption="IIT Mandi — B.Tech CSE, gait thesis, TA, KVPY Scholar." tabindex="0" role="button" aria-label="IIT Mandi. IIT Mandi — B.Tech CSE, gait thesis, TA, KVPY Scholar."><circle cx="740" cy="545" r="50"/><text class="t" x="740" y="543">IIT Mandi</text><text class="s" x="740" y="567">CSE ’19</text></g>
 <g class="node center" data-id="mohit" data-caption="Mohit Sharma — search and intent at Adobe SDC now; LLM inference in the open before that." tabindex="0" role="button" aria-label="Mohit Sharma"><circle cx="500" cy="380" r="58"/><text class="t" x="500" y="376">Mohit</text><text class="t" x="500" y="396">Sharma</text><text class="s" x="500" y="414">ML Engineer</text></g>
 </svg></div>
-<figcaption id="kgCap" aria-live="polite"><b>My career, drawn as a knowledge graph.</b> Scroll sideways, tap a node — dashed lines are the through-lines.</figcaption>
+<figcaption id="kgCap" aria-live="polite">My career, drawn as a knowledge graph. Tap a node.</figcaption>
 </figure>
 <div class="exp"><div class="when">Now</div><div>
 <h3>Machine Learning Engineer <span>· Adobe</span></h3>
-<p class="oneline">Intent models and knowledge graphs.</p>
-<p class="oneline">Agentic search and evals.</p></div></div>
+<p class="oneline">Intent, knowledge graphs, agentic search, evals.</p></div></div>
 <div class="exp"><div class="when">Sep 2022 — Jul 2025</div><div>
 <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
-<p class="oneline">TGI, Transformers and Optimum.</p>
-<p class="oneline">New LLMs and VLMs, tuned for production serving.</p></div></div>
+<p class="oneline">TGI, Transformers, Optimum.</p></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
-<p class="oneline">Graph neural networks and a patent.</p>
-<p class="oneline">I wrote the <b>ONNX Runtime execution provider for Qualcomm Cloud AI 100</b> in C++.</p><div class="patent">
+<p class="oneline">GNN patent; ONNX Runtime execution provider for Cloud AI 100, in C++.</p><div class="patent">
 <svg viewBox="0 0 720 150" role="img" aria-label="Diagram: a computational graph goes through a graph neural network to learned embeddings, which recommend toolchain parameters.">
 <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker></defs>
 <g stroke="var(--teal)" stroke-width="1.6" fill="none"><path d="M52 42 L104 30 L150 66 L104 108 L52 96 Z M52 42 L150 66 M104 30 L104 108"/></g>
@@ -595,35 +572,31 @@ section#adobe{padding-top:52px}
 </svg>
 </div>
 <p class="patent-cap"><a href="https://patents.google.com/patent/WO2024253740A1">“Pre-processing for deep neural network compilation using graph neural networks” <span class="ext" aria-hidden="true">↗︎</span></a></p>
-<p class="patent-cap">WO2024253740A1 · Qualcomm · published 12 Dec 2024 · co-inventor.</p>
-<p class="patent-cap">A GNN embeds a model's computational graph. It recommends compiler hyperparameters instead of brute-force tuning.</p>
+<p class="patent-cap">WO2024253740A1 · Qualcomm · Dec 2024 · co-inventor</p>
 </div></div>
 <div class="exp"><div class="when">2019–2021</div><div>
 <h3>Research Engineer <span>· Siemens</span></h3>
-<p class="oneline">Production computer vision.</p>
-<p class="oneline">ADAS, surveillance and smart factories.</p></div></div>
+<p class="oneline">Production computer vision — ADAS, surveillance, smart factories.</p></div></div>
 <div class="exp"><div class="when">2015–2019</div><div>
 <h3>B.Tech CSE <span>· IIT Mandi</span></h3>
-<p class="oneline">Gait-recognition thesis. Teaching assistant.</p>
-<p class="oneline">KVPY Scholar.</p></div></div>
+<p class="oneline">Gait-recognition thesis · TA · KVPY Scholar</p></div></div>
 <p class="resume-cta"><a class="pill primary" href="resume.html">Full resume <span class="ext" aria-hidden="true">→︎</span></a></p>
 </section>
 
 <section id="principles">
 <div class="sec"><span class="no">05</span><h2>What I think</h2></div>
 <div class="think">
-<div><b>Measure, then optimize</b><div><p>Intuition picks the wrong bottleneck half the time.</p><p>A profile rarely does.</p></div></div>
-<div><b>Structure is understanding</b><div><p>Embeddings find similar things. A graph says what things are.</p><p>Trusted answers need the second.</p></div></div>
-<div><b>Open by default</b><div><p>Models become accessible when the fast path is public code.</p><p>Not a private trick.</p></div></div>
-<div><b>Speed is a feature</b><div><p>Latency is user experience, cost and carbon.</p><p>All in one number.</p></div></div>
+<div><b>Measure, then optimize</b><div><p>Intuition picks the wrong bottleneck. A profile rarely does.</p></div></div>
+<div><b>Structure is understanding</b><div><p>Embeddings find similar things. A graph says what things are.</p></div></div>
+<div><b>Open by default</b><div><p>The fast path should be public code.</p></div></div>
+<div><b>Speed is a feature</b><div><p>Latency is user experience, cost and carbon in one number.</p></div></div>
 </div>
 </section>
 
 <section id="ask">
 <div class="sec"><span class="no">06</span><h2>Ask Mohit</h2></div>
 <div class="askbox">
-<p>An AI assistant that knows my work. Ask it about my career.</p>
-<p>Try asking:</p>
+<p>An AI assistant that answers questions about my work.</p>
 <ul class="askqs">
 <li><a href="ask.html">What does Mohit do at Adobe?</a></li>
 <li><a href="ask.html">What did he do at Hugging Face?</a></li>
