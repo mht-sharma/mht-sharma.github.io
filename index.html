@@ -182,6 +182,55 @@ footer .big em{color:var(--accent)}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* graphics / diagrams */
+.diagram{margin:34px 0 8px;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:26px 26px 18px}
+.diagram h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 4px}
+.diagram .sub{color:var(--muted);font-size:14.5px;margin:0 0 18px;max-width:66ch}
+.diagram .cap{font-family:var(--mono);font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:16px;min-height:1.4em}
+.diagram .cap b{color:var(--accent);font-weight:600}
+.kg{width:100%;height:auto;display:block}
+.kg .edge{stroke:var(--line);stroke-width:1.6;transition:stroke .2s,opacity .2s}
+.kg .edge.main{stroke-width:2.4}
+.kg .node{cursor:pointer;outline:none}
+.kg .node circle{fill:var(--paper2);stroke:var(--muted);stroke-width:1.6;transition:fill .2s,stroke .2s}
+.kg .node text{fill:var(--ink);font-family:var(--mono);text-anchor:middle;pointer-events:none}
+.kg .node .t{font-size:17px;font-weight:700}
+.kg .node .s{font-size:12.5px;fill:var(--muted)}
+.kg .lvl2 circle{fill:var(--card)}
+.kg .lvl2 text{font-size:12.5px}
+.kg .lvl2 circle{r:38px}
+.kg .center .t{font-size:19px}
+.kg .center circle{fill:var(--ink);stroke:var(--ink)}
+.kg .center text{fill:var(--paper)}
+.kg .center .s{fill:var(--accent2)}
+.kg .org-adobe circle{stroke:var(--accent);stroke-width:2.6}
+.kg .org-hf circle{stroke:var(--accent2);stroke-width:2.6}
+.kg .org-qualcomm circle{stroke:var(--teal);stroke-width:2.6}
+.kg .org-siemens circle{stroke:#7a86c9;stroke-width:2.6}
+.kg .org-iit circle{stroke:var(--muted);stroke-width:2.6}
+.kg.focused .node,.kg.focused .edge{opacity:.22}
+.kg.focused .node.active,.kg.focused .edge.active{opacity:1}
+.kg .node.active circle{fill:var(--accent2);stroke:var(--accent);stroke-width:3}
+.kg .center.active circle{fill:var(--accent)}
+.kg .edge.active{stroke:var(--accent);stroke-width:3}
+.kg .node:focus-visible circle{stroke:var(--accent);stroke-width:3.5}
+@media(max-width:640px){.diagram{padding:20px 14px 14px}.kg .lvl2 text{display:none}.kg .node .s{display:none}.kg .node .t{font-size:21px}}
+.flow{display:flex;align-items:stretch;gap:0;flex-wrap:nowrap}
+.flow .stage{flex:1;border:1.6px solid var(--line);border-radius:14px;padding:16px 14px;background:var(--paper);text-align:center;min-width:0}
+.flow .stage.hot{border-color:var(--accent)}
+.flow .stage.teal{border-color:var(--teal)}
+.flow .stage .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:6px}
+.flow .stage.hot .k{color:var(--accent)}
+.flow .stage b{font-family:var(--serif);font-weight:500;font-size:18px;display:block;line-height:1.25}
+.flow .stage p{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.45}
+.flow .stage .metric{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 10px}
+.flow .arrow{align-self:center;flex:0 0 34px;text-align:center;color:var(--accent);font-family:var(--mono);font-size:18px;position:relative}
+.flow .arrow::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;background:var(--accent2);transform:translate(-50%,-50%);animation:flowdot 1.8s ease-in-out infinite}
+@keyframes flowdot{0%{transform:translate(-16px,-50%);opacity:0}25%{opacity:1}75%{opacity:1}100%{transform:translate(10px,-50%);opacity:0}}
+@media(max-width:820px){.flow{flex-direction:column}.flow .arrow{flex-basis:30px;transform:rotate(90deg)}}
+@media(prefers-reduced-motion:reduce){.flow .arrow::after{animation:none;opacity:0}.kg .edge,.kg .node circle{transition:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -239,6 +288,61 @@ footer .big em{color:var(--accent)}
  <p>TGI, Transformers, Optimum and ONNX Runtime contributions, 55 public models,
  and writing that makes the fast path public.</p></div>
  </div>
+
+<div class="diagram" id="career-graph">
+ <h3>A career, drawn as a knowledge graph</h3>
+ <p class="sub">The thing I build at Adobe, applied to the path that got me here.
+ Hover or tap a node — every edge is a real chapter.</p>
+ <svg class="kg" id="kgSvg" viewBox="0 0 1020 570" role="img"
+   aria-label="Knowledge graph of Mohit Sharma's career: Adobe search and knowledge graphs, Hugging Face LLM inference, Qualcomm graph ML and runtimes, Siemens computer vision, IIT Mandi.">
+ <line class="edge main" data-a="mohit" data-b="adobe" x1="500" y1="285" x2="500" y2="92"/>
+<line class="edge main" data-a="mohit" data-b="hf" x1="500" y1="285" x2="835" y2="185"/>
+<line class="edge main" data-a="mohit" data-b="qualcomm" x1="500" y1="285" x2="825" y2="415"/>
+<line class="edge main" data-a="mohit" data-b="siemens" x1="500" y1="285" x2="175" y2="415"/>
+<line class="edge main" data-a="mohit" data-b="iit" x1="500" y1="285" x2="175" y2="175"/>
+<line class="edge" data-a="adobe" data-b="search" x1="500" y1="92" x2="365" y2="52"/>
+<line class="edge" data-a="adobe" data-b="kgraph" x1="500" y1="92" x2="635" y2="52"/>
+<line class="edge" data-a="adobe" data-b="content" x1="500" y1="92" x2="500" y2="205"/>
+<line class="edge" data-a="hf" data-b="tgi" x1="835" y1="185" x2="955" y2="95"/>
+<line class="edge" data-a="hf" data-b="quant" x1="835" y1="185" x2="960" y2="285"/>
+<line class="edge" data-a="hf" data-b="oss" x1="835" y1="185" x2="700" y2="300"/>
+<line class="edge" data-a="qualcomm" data-b="gnn" x1="825" y1="415" x2="960" y2="500"/>
+<line class="edge" data-a="qualcomm" data-b="ort" x1="825" y1="415" x2="660" y2="505"/>
+<line class="edge" data-a="siemens" data-b="cv" x1="175" y1="415" x2="60" y2="505"/>
+<line class="edge" data-a="siemens" data-b="tensorrt" x1="175" y1="415" x2="330" y2="505"/>
+<line class="edge" data-a="iit" data-b="gait" x1="175" y1="175" x2="60" y2="80"/>
+<line class="edge" data-a="iit" data-b="ta" x1="175" y1="175" x2="330" y2="80"/>
+<line class="edge" data-a="kgraph" data-b="gnn" x1="635" y1="52" x2="960" y2="500"/>
+<line class="edge" data-a="oss" data-b="ort" x1="700" y1="300" x2="660" y2="505"/>
+<line class="edge" data-a="content" data-b="search" x1="500" y1="205" x2="365" y2="52"/>
+<g class="node center" data-id="mohit" data-caption="Mohit Sharma — search & knowledge graphs at Adobe, LLM inference in the open before that." tabindex="0" role="button" aria-label="Mohit Sharma. Mohit Sharma — search & knowledge graphs at Adobe, LLM inference in the open before that."><circle cx="500" cy="285" r="62"/><text class="t" x="500" y="290">Mohit Sharma</text><text class="s" x="500" y="303">ML Engineer</text></g>
+<g class="node org org-adobe" data-id="adobe" data-caption="Adobe (now) — search, knowledge graph and content systems at production scale." tabindex="0" role="button" aria-label="Adobe. Adobe (now) — search, knowledge graph and content systems at production scale."><circle cx="500" cy="92" r="54"/><text class="t" x="500" y="97">Adobe</text><text class="s" x="500" y="110">Now</text></g>
+<g class="node org org-hf" data-id="hf" data-caption="Hugging Face 🤗 — TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 brought up and sped up 3×." tabindex="0" role="button" aria-label="Hugging Face 🤗. Hugging Face 🤗 — TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 brought up and sped up 3×."><circle cx="835" cy="185" r="58"/><text class="t" x="835" y="190">Hugging Face 🤗</text><text class="s" x="835" y="203">from Sep 2022</text></g>
+<g class="node org org-qualcomm" data-id="qualcomm" data-caption="Qualcomm, Bangalore — GNN research with a filed patent; ONNX Runtime execution provider in C++, 2.5× speedup." tabindex="0" role="button" aria-label="Qualcomm. Qualcomm, Bangalore — GNN research with a filed patent; ONNX Runtime execution provider in C++, 2.5× speedup."><circle cx="825" cy="415" r="52"/><text class="t" x="825" y="420">Qualcomm</text><text class="s" x="825" y="433">2021–2022</text></g>
+<g class="node org org-siemens" data-id="siemens" data-caption="Siemens — production computer vision for ADAS, surveillance and smart factories; >90% mIoU segmentation." tabindex="0" role="button" aria-label="Siemens. Siemens — production computer vision for ADAS, surveillance and smart factories; >90% mIoU segmentation."><circle cx="175" cy="415" r="52"/><text class="t" x="175" y="420">Siemens</text><text class="s" x="175" y="433">2019–2021</text></g>
+<g class="node org org-iit" data-id="iit" data-caption="IIT Mandi, B.Tech CSE 2015–2019 — Siamese gait-recognition thesis; TA for DSA and Deep Learning." tabindex="0" role="button" aria-label="IIT Mandi. IIT Mandi, B.Tech CSE 2015–2019 — Siamese gait-recognition thesis; TA for DSA and Deep Learning."><circle cx="175" cy="175" r="52"/><text class="t" x="175" y="180">IIT Mandi</text><text class="s" x="175" y="193">CSE ’19</text></g>
+<g class="node lvl2" data-id="search" data-caption="Search — finding the right content, not just relevant content." tabindex="0" role="button" aria-label="Search. Search — finding the right content, not just relevant content."><circle cx="365" cy="52" r="30"/><text class="t" x="365" y="57">Search</text></g>
+<g class="node lvl2" data-id="kgraph" data-caption="Knowledge graph — what content means and how it connects." tabindex="0" role="button" aria-label="Knowledge graph. Knowledge graph — what content means and how it connects."><circle cx="635" cy="52" r="30"/><text x="635" y="50">Knowledge</text><text x="635" y="67">graph</text></g>
+<g class="node lvl2" data-id="content" data-caption="Content systems — structuring content so it can be understood and reused." tabindex="0" role="button" aria-label="Content systems. Content systems — structuring content so it can be understood and reused."><circle cx="500" cy="205" r="28"/><text x="500" y="203">Content</text><text x="500" y="220">systems</text></g>
+<g class="node lvl2" data-id="tgi" data-caption="Text Generation Inference — high-performance LLM/VLM serving in the open." tabindex="0" role="button" aria-label="TGI. Text Generation Inference — high-performance LLM/VLM serving in the open."><circle cx="955" cy="95" r="30"/><text class="t" x="955" y="100">TGI</text></g>
+<g class="node lvl2" data-id="quant" data-caption="FP8, SmoothQuant, INT8 — 2–3× faster inference, minimal accuracy loss." tabindex="0" role="button" aria-label="FP8 / Quantization. FP8, SmoothQuant, INT8 — 2–3× faster inference, minimal accuracy loss."><circle cx="960" cy="285" r="30"/><text x="960" y="283">FP8 /</text><text x="960" y="300">Quantization</text></g>
+<g class="node lvl2" data-id="oss" data-caption="Open source — Transformers, Optimum, ONNX; 55 public models and AMD articles." tabindex="0" role="button" aria-label="Open source. Open source — Transformers, Optimum, ONNX; 55 public models and AMD articles."><circle cx="700" cy="300" r="28"/><text class="t" x="700" y="305">Open source</text></g>
+<g class="node lvl2" data-id="gnn" data-caption="GNNs over computational graphs — filed patent on toolchain parameter recommendation." tabindex="0" role="button" aria-label="GNNs + patent. GNNs over computational graphs — filed patent on toolchain parameter recommendation."><circle cx="960" cy="500" r="30"/><text class="t" x="960" y="505">GNNs + patent</text></g>
+<g class="node lvl2" data-id="ort" data-caption="Custom ONNX Runtime execution provider in C++ — 2.5× speedup, ~40% lower latency." tabindex="0" role="button" aria-label="ONNX Runtime C++. Custom ONNX Runtime execution provider in C++ — 2.5× speedup, ~40% lower latency."><circle cx="660" cy="505" r="30"/><text x="660" y="503">ONNX Runtime</text><text x="660" y="520">C++</text></g>
+<g class="node lvl2" data-id="cv" data-caption="ADAS, surveillance, smart factories — UNet, YOLO, anomaly detection." tabindex="0" role="button" aria-label="ADAS / CV. ADAS, surveillance, smart factories — UNet, YOLO, anomaly detection."><circle cx="60" cy="505" r="30"/><text class="t" x="60" y="510">ADAS / CV</text></g>
+<g class="node lvl2" data-id="tensorrt" data-caption="DeepStream + TensorRT pipelines; 4× real-time on Jetson TX2." tabindex="0" role="button" aria-label="TensorRT / Jetson. DeepStream + TensorRT pipelines; 4× real-time on Jetson TX2."><circle cx="330" cy="505" r="30"/><text x="330" y="503">TensorRT /</text><text x="330" y="520">Jetson</text></g>
+<g class="node lvl2" data-id="gait" data-caption="Siamese gait recognition with triplet loss — IIT Mandi thesis." tabindex="0" role="button" aria-label="Gait recognition. Siamese gait recognition with triplet loss — IIT Mandi thesis."><circle cx="60" cy="80" r="30"/><text x="60" y="78">Gait</text><text x="60" y="95">recognition</text></g>
+<g class="node lvl2" data-id="ta" data-caption="Teaching assistant — Data Structures & Algorithms, Deep Learning." tabindex="0" role="button" aria-label="Teaching. Teaching assistant — Data Structures & Algorithms, Deep Learning."><circle cx="330" cy="80" r="28"/><text class="t" x="330" y="85">Teaching</text></g>
+</svg>
+ <p class="cap" id="kgCap" aria-live="polite"><b>Mohit Sharma</b> — search &amp; knowledge graphs at Adobe, LLM inference in the open before that.</p>
+ <ul class="sr-only">
+ <li>Adobe, now: search, knowledge graph and content systems.</li>
+ <li>Hugging Face, from September 2022: TGI, LLM/VLM inference, FP8 quantization, open source, 55 public models.</li>
+ <li>Qualcomm, 2021 to 2022: graph neural networks, filed patent, ONNX Runtime execution provider in C++.</li>
+ <li>Siemens, 2019 to 2021: computer vision, ADAS, TensorRT on Jetson.</li>
+ <li>IIT Mandi, B.Tech CSE 2019: gait recognition thesis, teaching assistant.</li>
+ </ul>
+</div>
 </header>
 
 <section id="now" class="reveal">
@@ -262,6 +366,30 @@ footer .big em{color:var(--accent)}
  </ul>
  </div>
  </div>
+
+<div class="diagram">
+ <h3>How search understands content</h3>
+ <p class="sub">The system I work on at Adobe, in one picture: content becomes
+ structure, structure becomes a graph, and the graph is what makes search answer
+ with the right thing.</p>
+ <div class="flow" role="img" aria-label="Diagram: content flows into entity and type understanding, into a knowledge graph, into search and retrieval, and out as an answer.">
+ <div class="stage"><span class="k">Input</span><b>Content</b>
+ <p>Documents, assets, metadata — messy, duplicated, half-labelled.</p></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage teal"><span class="k">Understand</span><b>Entities &amp; types</b>
+ <p>What is this, what kind of thing is it, what does it mention?</p></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage hot"><span class="k">Structure</span><b>Knowledge graph</b>
+ <p>Nodes and edges you can inspect, trust and reuse — not just embeddings.</p></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage teal"><span class="k">Retrieve</span><b>Search</b>
+ <p>Ranking grounded in the graph: quality, latency and cost together.</p></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage"><span class="k">Output</span><b>The right answer</b>
+ <p>Found, understood and reusable — at production scale.</p></div>
+ </div>
+ <p class="cap"><b>Adobe, now</b> — search, knowledge graph and content systems.</p>
+</div>
 </section>
 
 <section id="work" class="reveal">
@@ -308,6 +436,30 @@ footer .big em{color:var(--accent)}
  <div class="metric"><a href="https://github.com/mht-sharma">github.com/mht-sharma ↗</a></div>
  </article>
  </div>
+
+<div class="diagram">
+ <h3>Anatomy of a fast token</h3>
+ <p class="sub">The inference stack I worked on at Hugging Face 🤗, stage by stage —
+ with the numbers each stage earned.</p>
+ <div class="flow" role="img" aria-label="Diagram: a prompt is prefilled in chunks, attention reads a paged KV cache, FP8 quantized weights decode tokens fast, producing streamed output.">
+ <div class="stage"><span class="k">Prefill</span><b>Chunked prefill</b>
+ <p>Long prompts and images fed in pieces, so memory never spikes.</p>
+ <span class="metric">8K+ multimodal context</span></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage teal"><span class="k">Attention</span><b>Paged KV cache</b>
+ <p>Flash + Paged Attention: the cache is paged like virtual memory.</p>
+ <span class="metric">TGI · tensor parallel</span></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage hot"><span class="k">Decode</span><b>FP8 weights</b>
+ <p>Quantized with FP8 / SmoothQuant / INT8 — smaller, faster, near-lossless.</p>
+ <span class="metric">2–3× faster</span></div>
+ <div class="arrow" aria-hidden="true">→</div>
+ <div class="stage"><span class="k">Serve</span><b>Tokens, streamed</b>
+ <p>DeepSeek-V3/R1, Gemma 3, LLaMA 4 — in the open, for everyone.</p>
+ <span class="metric">3× inference speedup</span></div>
+ </div>
+ <p class="cap"><b>Hugging Face 🤗</b> — also: ONNX Runtime EP 2.5× at Qualcomm · ~40% lower latency · 4× real-time on Jetson TX2 at Siemens · &gt;90% mIoU segmentation · 55 public models.</p>
+</div>
 </section>
 
 <section id="writing" class="reveal">
@@ -504,6 +656,41 @@ function draw(){
  if(!reduced)requestAnimationFrame(draw);
 }
 draw();
+
+// career knowledge graph: hover / tap / focus highlights a node and its edges
+(function(){
+ var svg=document.getElementById('kgSvg'), cap=document.getElementById('kgCap');
+ if(!svg||!cap) return;
+ var nodes=[].slice.call(svg.querySelectorAll('.node'));
+ var edges=[].slice.call(svg.querySelectorAll('.edge'));
+ var def=cap.innerHTML;
+ function activate(id){
+ svg.classList.add('focused');
+ var keep={}; keep[id]=true;
+ edges.forEach(function(e){
+ var on=(e.dataset.a===id||e.dataset.b===id);
+ e.classList.toggle('active',on);
+ if(on){keep[e.dataset.a]=true;keep[e.dataset.b]=true;}
+ });
+ nodes.forEach(function(n){
+ n.classList.toggle('active',!!keep[n.dataset.id]);
+ if(n.dataset.id===id) cap.textContent=n.dataset.caption;
+ });
+ }
+ function clear(){
+ svg.classList.remove('focused');
+ nodes.forEach(function(n){n.classList.remove('active');});
+ edges.forEach(function(e){e.classList.remove('active');});
+ cap.innerHTML=def;
+ }
+ nodes.forEach(function(n){
+ n.addEventListener('mouseenter',function(){activate(n.dataset.id);});
+ n.addEventListener('focus',function(){activate(n.dataset.id);});
+ n.addEventListener('click',function(){activate(n.dataset.id);});
+ n.addEventListener('mouseleave',clear);
+ n.addEventListener('blur',clear);
+ });
+})();
 </script>
 </body>
 </html>
