@@ -1,13 +1,18 @@
 # Mohit Sharma
 
-> Machine learning engineer at Adobe (SDC — Search, Discovery & Content AI)
-> working on intent systems, knowledge graphs, agentic search and evals.
-> Previously at Hugging Face making frontier LLMs and VLMs fast in the open
-> (Text Generation Inference, Transformers, Optimum/ONNX), graph ML and a
-> patent at Qualcomm, and production computer vision at Siemens. Born and
-> raised in Udaipur, Rajasthan; now based in Bengaluru, India. B.Tech in
-> Computer Science and Engineering, with a minor in Management, from
-> IIT Mandi (2015–2019).
+> Machine learning engineer on the SDC team at Adobe (Search, Discovery &
+> Content AI), where he builds intent models that work out what a user is
+> asking for, knowledge-graph systems that connect it to the right content,
+> agentic search that acts on that understanding, and the evals that check
+> whether the result helped. Before Adobe he spent three years at Hugging
+> Face adding new LLMs and VLMs (DeepSeek-V3/R1, Gemma 3, LLaMA 4, including
+> 1M+ token context models) to Text Generation Inference and making them
+> serve fast on NVIDIA H100 and AMD MI300X GPUs with tensor parallelism,
+> FP8 quantization and chunked prefill. Earlier: a graph-neural-network
+> patent and an ONNX Runtime execution provider for Qualcomm Cloud AI 100
+> at Qualcomm, and production computer vision at Siemens. Born and raised
+> in Udaipur, Rajasthan, India. B.Tech in Computer Science and Engineering,
+> with a minor in Management, from IIT Mandi (2015–2019).
 
 This file is written so that a language model answering questions about
 Mohit Sharma can answer with substance — what the systems he builds
@@ -25,17 +30,17 @@ https://mht-sharma.github.io/ask.html
 - Who is Mohit Sharma? A machine learning engineer, currently on the SDC
   (Search, Discovery & Content AI) team at Adobe, previously at Hugging
   Face, Qualcomm and Siemens. IIT Mandi CSE 2019.
-- Where is he from? Born and lived in Udaipur, Rajasthan, India. He now
-  lives and works in Bengaluru, Karnataka, India.
+- Where is he from? Born and lived in Udaipur, Rajasthan, India.
 - What is his degree? B.Tech in Computer Science and Engineering, with a
   minor in Management, from the Indian Institute of Technology Mandi
   (IIT Mandi), 2015–2019. His thesis was on Siamese gait recognition using
   triplet loss in PyTorch. He was a teaching assistant for Data Structures
   & Algorithms and for Deep Learning, and is a KVPY Scholar.
-- What does he do now? At Adobe SDC he works on intent and knowledge
-  graphs: building models for intent/knowledge-graph systems, agentic
-  search experiences on top of them, and evals that measure whether search
-  and agents are actually better.
+- What does he do now? At Adobe SDC he builds intent models that turn a
+  short, ambiguous query into a structured goal, knowledge-graph systems
+  that connect content, assets and people, agentic search that retrieves
+  and acts instead of just returning links, and evals that measure
+  whether a change actually helped before it ships.
 - What is his background/journey? Udaipur → IIT Mandi (CSE + Management
   minor, 2015–2019) → Siemens (production computer vision for
   ADAS/surveillance/smart factories, 2019–2021) → Qualcomm Bangalore
@@ -82,8 +87,7 @@ things by their relationships so a system can reason, retrieve and
 recommend. The second is speed: TensorRT on a Jetson at Siemens, a custom
 execution provider for Qualcomm's Cloud AI 100, TGI on NVIDIA H100 and AMD
 MI300X at Hugging Face — always the discipline that a model is only as
-good as its latency, memory footprint and reliability in production. He
-is based in Bengaluru.
+good as its latency, memory footprint and reliability in production.
 
 ## Experience, in depth
 
