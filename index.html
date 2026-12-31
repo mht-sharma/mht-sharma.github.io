@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mohit Sharma — ML Engineer, Adobe SDC · ex-Hugging Face 🤗</title>
+<title>Mohit Sharma — ML Engineer, Adobe SDC · ex-Hugging Face</title>
 <meta name="description" content="Mohit Sharma is a machine learning engineer on Adobe's SDC (Search, Discovery & Content AI) team, working on intent and knowledge graphs, agentic search and evals. Previously LLM/VLM inference at Hugging Face, graph ML at Qualcomm, computer vision at Siemens. IIT Mandi.">
 <meta property="og:title" content="Mohit Sharma — ML Engineer">
 <meta property="og:description" content="Intent and knowledge graphs at Adobe SDC; frontier LLM inference at Hugging Face before that.">
@@ -29,13 +29,13 @@ h1 em{color:var(--accent)}
 .pill:hover{border-color:var(--accent);text-decoration:none}
 .pill.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .expertise{font-family:var(--mono);font-size:13px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin:44px 0 0;line-height:2}
-section{padding-top:56px}
+section{padding-top:104px}
 .sec{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
 .sec .no{font-family:var(--mono);color:var(--accent);font-size:13px}
 .sec h2{font-family:var(--serif);font-size:30px;margin:0;font-weight:600}
 .now p{font-size:18px;max-width:700px}
 .now ul{padding-left:20px;color:var(--muted);max-width:680px}.now li{margin:8px 0}.now b{color:var(--ink)}
-figure{margin:36px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px 14px}
+figure{margin:44px -28px 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px 14px}
 figcaption{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-align:center;padding-top:8px}
 .kg{width:100%;height:auto;display:block}
 .kg .edge{stroke:var(--line);stroke-width:1.6;transition:opacity .2s}
@@ -69,7 +69,7 @@ footer .big{font-family:var(--serif);font-size:26px;color:var(--ink);margin:0 0 
 @media(prefers-reduced-motion:reduce){.kg .edge{transition:none}}
 
 /* --- visual rebuild --- */
-header{padding:64px 0 0;position:relative}
+header{padding:88px 0 0;position:relative}
 header:before{content:"";position:absolute;inset:-10px -60px auto;height:420px;background:radial-gradient(420px 220px at 18% 0%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 70%),radial-gradient(460px 240px at 88% 10%,color-mix(in srgb,var(--teal) 20%,transparent),transparent 70%);pointer-events:none;z-index:-1}
 h1.display{font-size:clamp(42px,7.4vw,72px);line-height:1.04;letter-spacing:-.01em;max-width:760px}
 h1.display em{font-style:italic}
@@ -82,7 +82,7 @@ h1.display .fast{color:var(--teal)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 0;padding:0;list-style:none}
 .chips li{font-family:var(--mono);font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:color-mix(in srgb,var(--card) 70%,transparent)}
 /* hero flow visual */
-.flowviz{margin:44px 0 0;background:linear-gradient(160deg,var(--card),var(--paper2));border:1px solid var(--line);border-radius:22px;padding:26px 24px 20px;position:relative;overflow:hidden}
+.flowviz{margin:52px -28px 0;background:linear-gradient(160deg,var(--card),var(--paper2));border:1px solid var(--line);border-radius:22px;padding:26px 24px 20px;position:relative;overflow:hidden}
 .flowviz:before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--muted) 34%,transparent) 1px,transparent 1.4px);background-size:26px 26px;opacity:.35;pointer-events:none}
 .querybar{position:relative;display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:11px 20px;font-family:var(--mono);font-size:14px;max-width:560px;box-shadow:0 8px 24px color-mix(in srgb,var(--ink) 10%,transparent)}
 .querybar .q{color:var(--accent);font-weight:700}
@@ -126,6 +126,8 @@ h1.display .fast{color:var(--teal)}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:700px){
+ .flowviz,figure{margin-left:0;margin-right:0}
+ section{padding-top:72px}
  .flow{grid-template-columns:repeat(2,1fr);gap:22px 10px}
  .flow:before,.pulse{display:none}
  .stage:last-child{grid-column:1/-1}
@@ -138,6 +140,29 @@ h1.display .fast{color:var(--teal)}
  .reveal{opacity:1;transform:none;transition:none}
  .pill:hover,.ncard:hover,.stage:hover .ic{transform:none}
 }
+
+/* live inference visual */
+.live{margin:20px 0 6px;background:#171310;color:#f0e6d6;border-radius:18px;padding:20px 22px 18px;border:1px solid #3a3026;overflow:hidden}
+.live-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#a99a86}
+.live-head .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#5cb3a7;margin-right:8px;animation:blink 1.6s steps(1) infinite}
+.live-head b{color:#f0e6d6}
+.toks{font-family:var(--serif);font-size:21px;line-height:1.55;min-height:66px;margin:14px 0 4px}
+.toks .tk{opacity:0;display:inline-block;transform:translateY(4px);transition:opacity .25s,transform .25s}
+.toks .tk.on{opacity:1;transform:none}
+.toks .cursor{display:inline-block;width:9px;height:20px;background:var(--accent2);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.live-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px}
+.live-grid h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#a99a86;margin:0 0 9px;font-weight:400}
+.kv{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
+.kv i{aspect-ratio:1;border-radius:3px;background:#2c241c;transition:background .3s}
+.kv i.full{background:var(--teal)}.kv i.hot{background:var(--accent2)}.kv i.page{background:#7a86c9}
+.prefill{display:flex;gap:4px}
+.prefill i{flex:1;height:14px;border-radius:3px;background:#2c241c;transition:background .3s}
+.prefill i.on{background:var(--accent)}
+.live-nums{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #3a3026;font-family:var(--mono);font-size:12.5px;color:#a99a86}
+.live-nums b{display:block;font-size:22px;color:#f0e6d6;font-weight:700}
+.live-nums .up{color:#5cb3a7}
+@media(max-width:700px){.live-grid{grid-template-columns:1fr}.toks{font-size:18px;min-height:84px}}
+@media(prefers-reduced-motion:reduce){.live-head .dot,.toks .cursor{animation:none}.toks .tk{transition:none}}
 </style>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head><body>
@@ -155,7 +180,7 @@ IIT Mandi, CSE ’19.</p>
 <a class="pill primary" href="resume.html">Resume →</a>
 <a class="pill" href="ask.html">Ask my AI avatar</a>
 <a class="pill" href="https://github.com/mht-sharma">GitHub ↗</a>
-<a class="pill" href="https://huggingface.co/mohitsha">🤗 Hugging Face ↗</a>
+<a class="pill" href="https://huggingface.co/mohitsha">Hugging Face ↗</a>
 <a class="pill" href="https://linkedin.com/in/mohit21sharmams">LinkedIn ↗</a>
 <a class="pill" href="https://x.com/mohit21sharmams">X ↗</a>
 <a class="pill" href="mailto:mohit21sharma.ms@gmail.com">Email ↗</a>
@@ -218,7 +243,7 @@ IIT Mandi, CSE ’19.</p>
 <line class="edge" data-a="agentic" data-b="evals" x1="680" y1="175" x2="620" y2="235"/>
 <g class="node center" data-id="mohit" data-caption="Mohit Sharma — search, knowledge graphs, intent, agents and evals at Adobe; LLM inference in the open before that." tabindex="0" role="button" aria-label="Mohit Sharma. Mohit Sharma — search, knowledge graphs, intent, agents and evals at Adobe; LLM inference in the open before that."><circle cx="500" cy="285" r="62"/><text class="t" x="500" y="290">Mohit Sharma</text><text class="s" x="500" y="303">ML Engineer</text></g>
 <g class="node org org-adobe" data-id="adobe" data-caption="Adobe SDC (now) — Search, Discovery & Content AI: search, knowledge graph, content and intent systems, agentic applications and evals." tabindex="0" role="button" aria-label="Adobe. Adobe (now) — search, knowledge graph, content and intent systems, agentic applications and evals."><circle cx="500" cy="92" r="54"/><text class="t" x="500" y="97">Adobe</text><text class="s" x="500" y="110">Now</text></g>
-<g class="node org org-hf" data-id="hf" data-caption="Hugging Face 🤗 — TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 brought up and sped up 3×." tabindex="0" role="button" aria-label="Hugging Face 🤗. Hugging Face 🤗 — TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 brought up and sped up 3×."><circle cx="835" cy="185" r="58"/><text class="t" x="835" y="182">Hugging</text><text class="t" x="835" y="199">Face 🤗</text><text class="s" x="835" y="214">from Sep 2022</text></g>
+<g class="node org org-hf" data-id="hf" data-caption="Hugging Face — TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 brought up and sped up 3×." tabindex="0" role="button" aria-label="Hugging Face. Hugging Face — TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 brought up and sped up 3×."><circle cx="835" cy="185" r="58"/><text class="t" x="835" y="182">Hugging</text><text class="t" x="835" y="199">Face</text><text class="s" x="835" y="214">from Sep 2022</text></g>
 <g class="node org org-qualcomm" data-id="qualcomm" data-caption="Qualcomm, Bangalore — GNN research with a filed patent; ONNX Runtime execution provider in C++, 2.5× speedup." tabindex="0" role="button" aria-label="Qualcomm. Qualcomm, Bangalore — GNN research with a filed patent; ONNX Runtime execution provider in C++, 2.5× speedup."><circle cx="825" cy="415" r="52"/><text class="t" x="825" y="420">Qualcomm</text><text class="s" x="825" y="433">2021–2022</text></g>
 <g class="node org org-siemens" data-id="siemens" data-caption="Siemens — production computer vision for ADAS, surveillance and smart factories; over 90% mIoU segmentation." tabindex="0" role="button" aria-label="Siemens. Siemens — production computer vision for ADAS, surveillance and smart factories; over 90% mIoU segmentation."><circle cx="175" cy="415" r="52"/><text class="t" x="175" y="420">Siemens</text><text class="s" x="175" y="433">2019–2021</text></g>
 <g class="node org org-iit" data-id="iit" data-caption="IIT Mandi, B.Tech CSE 2015–2019 — Siamese gait-recognition thesis; TA for DSA and Deep Learning." tabindex="0" role="button" aria-label="IIT Mandi. IIT Mandi, B.Tech CSE 2015–2019 — Siamese gait-recognition thesis; TA for DSA and Deep Learning."><circle cx="175" cy="175" r="52"/><text class="t" x="175" y="180">IIT Mandi</text><text class="s" x="175" y="193">CSE ’19</text></g>
@@ -244,14 +269,21 @@ IIT Mandi, CSE ’19.</p>
 
 <section id="work">
 <div class="sec"><span class="no">02</span><h2>Selected work</h2></div>
-<div class="row"><div class="tag">Hugging Face 🤗</div><div>
+<div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Text Generation Inference</h3>
 <p>Contributor to TGI, the inference engine behind open and enterprise LLM deployments. Brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 — tensor parallelism, FP8 quantization, Flash/Paged Attention, prefill chunking for long multimodal contexts.</p>
-<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub ↗</a></p><div class="strip" aria-label="Inference pipeline: chunked prefill, paged KV cache, FP8 weights, streamed tokens">
-<div class="step"><b>Chunked prefill</b><span>8K+ context</span></div><div class="arrow">→</div>
-<div class="step"><b>Paged KV cache</b><span>Flash + Paged Attn</span></div><div class="arrow">→</div>
-<div class="step"><b>FP8 weights</b><span>2–3× faster</span></div><div class="arrow">→</div>
-<div class="step"><b>Tokens streamed</b><span>3× speedup</span></div></div></div></div>
+<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub ↗</a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill, 3 times speedup, 8K plus context, FP8">
+<div class="live-head"><span><span class="dot"></span><b>TGI</b> · DeepSeek-V3/R1 · FP8 · tensor parallel</span><span><b id="tps">0</b> tok/s</span></div>
+<p class="toks" id="toks"></p>
+<div class="live-grid">
+<div><h4>Paged KV cache — blocks, not one big buffer</h4><div class="kv" id="kv"></div></div>
+<div><h4>Chunked prefill — 8K+ multimodal context, in pieces</h4><div class="prefill" id="prefill"></div>
+<div class="live-nums" style="border:none;padding:0;margin-top:20px">
+<div><b>3×</b><span class="up">inference speedup</span></div>
+<div><b>2–3×</b>FP8 / SmoothQuant</div>
+<div><b>8K+</b>token contexts</div>
+</div></div>
+</div></div></div></div>
 <div class="row"><div class="tag">Qualcomm · Patent</div><div>
 <h3>Graph neural networks that read compilers</h3>
 <p>Led R&amp;D on GNNs over computational graphs — contrastive and BERT-style pretraining, FAISS retrieval — resulting in a filed patent on toolchain parameter recommendation from learned graph embeddings.</p>
@@ -276,7 +308,7 @@ IIT Mandi, CSE ’19.</p>
 <p>CPU inference is not dead; it is just badly measured. Notes from bringing models up on EPYC and Ryzen AI.</p></div></div>
 <div class="row"><div class="tag">Code</div><div>
 <h3><a href="https://github.com/huggingface/text-generation-inference">Text Generation Inference on GitHub ↗</a></h3>
-<p>The serving stack I worked on at Hugging Face 🤗 — contributions in the open.</p></div></div>
+<p>The serving stack I worked on at Hugging Face — contributions in the open.</p></div></div>
 </section>
 
 <section id="experience">
@@ -285,7 +317,7 @@ IIT Mandi, CSE ’19.</p>
 <h3>Machine Learning Engineer <span>· Adobe SDC</span></h3>
 <p>Search, Discovery &amp; Content AI — intent and knowledge-graph models, agentic search experiences, evals.</p></div></div>
 <div class="exp"><div class="when">From Sep 2022</div><div>
-<h3>Machine Learning Engineer <span>· Hugging Face 🤗</span></h3>
+<h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
 <p>TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 bring-up; FP8/SmoothQuant quantization (2–3× faster); PEFT/LoRA + TRL fine-tuning; ONNX/Optimum.</p></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
@@ -333,5 +365,33 @@ var els=document.querySelectorAll('section,figure,.row,.exp,.ncard');
 els.forEach(function(e){e.classList.add('reveal')});
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
 els.forEach(function(e){io.observe(e)});})();
+
+(function(){
+var box=document.getElementById('liveViz');if(!box)return;
+var toksEl=document.getElementById('toks'),kvEl=document.getElementById('kv'),
+    pfEl=document.getElementById('prefill'),tpsEl=document.getElementById('tps');
+var words="The model answers token by token — paged attention keeps the KV cache in blocks, FP8 weights keep it fast, and prefill chunking lets long multimodal prompts fit in memory.".split(' ');
+var i;
+for(i=0;i<48;i++){var b=document.createElement('i');kvEl.appendChild(b)}
+for(i=0;i<8;i++){var c=document.createElement('i');pfEl.appendChild(c)}
+var kv=kvEl.children,pf=pfEl.children;
+function render(n){
+ toksEl.innerHTML=words.slice(0,n).map(function(w){return '<span class="tk on">'+w+'</span>'}).join(' ')
+   +(n<words.length?' <span class="cursor"></span>':'');
+ var filled=Math.round(n/words.length*44);
+ for(var j=0;j<48;j++){kv[j].className=j<filled?(j%9===8?'page':(j>filled-4?'hot':'full')):''}
+ var chunks=Math.min(8,Math.ceil(n/words.length*8));
+ for(var k=0;k<8;k++)pf[k].className=k<chunks?'on':'';
+ tpsEl.textContent=n===0?'0':String(1180+((n*137)%420));
+}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){render(words.length);return}
+var n=0,timer=null,visible=false;
+function step(){n++;if(n>words.length){n=0}render(n)}
+function start(){if(!timer&&visible)timer=setInterval(step,240)}
+function stop(){clearInterval(timer);timer=null}
+render(0);
+new IntersectionObserver(function(en){visible=en[0].isIntersecting;visible?start():stop()},{threshold:.25}).observe(box);
+document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});
+})();
 </script>
 </body></html>
