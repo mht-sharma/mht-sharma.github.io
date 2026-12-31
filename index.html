@@ -163,18 +163,45 @@ h1.display .fast{color:var(--teal)}
 .live-nums .up{color:#5cb3a7}
 @media(max-width:700px){.live-grid{grid-template-columns:1fr}.toks{font-size:18px;min-height:84px}}
 @media(prefers-reduced-motion:reduce){.live-head .dot,.toks .cursor{animation:none}.toks .tk{transition:none}}
+
+/* greeting, clarity, principles, footer */
+.greeting{font-family:var(--serif);font-size:clamp(22px,3vw,28px);margin:0 0 18px;color:var(--muted)}
+.greeting b{color:var(--ink);font-weight:600}
+.stage h3{font-size:14px}
+.stage p{font-size:14.5px;line-height:1.5}
+.flowcap{font-size:13.5px;max-width:640px;margin:26px auto 4px;line-height:1.6}
+.flowcap b{color:var(--ink)}
+.miniflow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0 4px}
+.miniflow div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.miniflow b{font-family:var(--mono);font-size:12px;color:var(--accent);display:block;margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.miniflow p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
+.exp ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.exp li{margin:5px 0;line-height:1.55}
+.exp{padding:24px 0}
+.principles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.principle{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.principle .no{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.principle h3{font-family:var(--serif);font-size:21px;margin:8px 0 6px}
+.principle p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+footer{margin-top:110px;padding:64px 0 10px}
+footer .big{font-size:clamp(36px,6vw,56px);line-height:1.12;max-width:680px;margin:0 0 26px;font-weight:600}
+footer .big em{color:var(--accent)}
+footer .cta{display:inline-block;background:var(--accent);color:#fff;font-weight:600;border-radius:999px;padding:14px 28px;font-size:16px}
+footer .cta:hover{text-decoration:none;transform:translateY(-2px)}
+footer .sub{margin-top:22px}
+@media(max-width:700px){.miniflow{grid-template-columns:1fr 1fr}.principles{grid-template-columns:1fr}}
 </style>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head><body>
 <nav><div class="navin"><a class="logo" href="#top">mohit.sharma</a>
-<a href="#now">Now</a><a href="#work">Work</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="ask.html">Ask Mohit</a><a href="resume.html"><b>Resume</b></a>
+<a href="#now">Now</a><a href="#opensource">Open source</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#principles">What I think</a><a href="ask.html">Ask Mohit</a><a href="resume.html"><b>Resume</b></a>
 <button id="themeBtn" aria-label="Toggle dark mode">◐</button></div></nav>
 <div class="wrap" id="top">
 <header>
-<p class="name-line"><b>Mohit Sharma</b> · Bengaluru · Machine Learning Engineer</p>
+<p class="greeting">Hello — I’m <b>Mohit Sharma</b>, a machine learning engineer in Bengaluru.</p>
 <h1 class="display">Search that understands <em>intent</em>.<br>Models that answer <span class="fast">fast</span>.</h1>
 <p class="intro">Now on the <b>SDC team at Adobe</b> — intent, knowledge graphs, agentic search, evals.
-Before that, <b>Hugging Face 🤗</b> — frontier LLMs and VLMs, made fast in the open.
+Before that, <b>Hugging Face</b> — frontier LLMs and VLMs, made fast in the open.
 IIT Mandi, CSE ’19.</p>
 <div class="pills">
 <a class="pill primary" href="resume.html">Resume →</a>
@@ -190,13 +217,13 @@ IIT Mandi, CSE ’19.</p>
 <div class="querybar"><span class="q">›</span><span>“make a deck from the launch brief”</span><span class="caret"></span></div>
 <div class="flow">
 <span class="pulse"></span><span class="pulse p2"></span><span class="pulse p3"></span>
-<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Query</h3><p>words a user actually types</p></div>
-<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div><h3>Intent</h3><p>what they really want: create</p></div>
-<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="8" r="2.6"/><circle cx="10" cy="18" r="2.6"/><path d="M8.3 7l7 .7M7.4 8.3l1.7 7M16.6 10.2l-4.4 5.4"/></svg></div><h3>Knowledge graph</h3><p>content, connected &amp; understood</p></div>
-<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="19" cy="19" r="2.4"/><path d="M7.2 10.8L16.8 6.2M7.2 13.2l9.6 4.6"/></svg></div><h3>Agentic search</h3><p>plan · retrieve · do the work</p></div>
-<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.5-4.5"/><path d="M3 18h18"/></svg></div><h3>Evals</h3><p>measurably right, not demo-right</p></div>
+<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Query</h3><p>You type what you need, in plain words.</p></div>
+<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div><h3>Intent</h3><p>The system works out the goal: create a deck.</p></div>
+<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="8" r="2.6"/><circle cx="10" cy="18" r="2.6"/><path d="M8.3 7l7 .7M7.4 8.3l1.7 7M16.6 10.2l-4.4 5.4"/></svg></div><h3>Knowledge graph</h3><p>It finds the brief, assets and people connected to it.</p></div>
+<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="19" cy="19" r="2.4"/><path d="M7.2 10.8L16.8 6.2M7.2 13.2l9.6 4.6"/></svg></div><h3>Agentic search</h3><p>An agent plans the steps and does the work.</p></div>
+<div class="stage"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.5-4.5"/><path d="M3 18h18"/></svg></div><h3>Evals</h3><p>Evals check the result is actually good.</p></div>
 </div>
-<p class="flowcap">one query, through the systems I build at Adobe SDC</p>
+<p class="flowcap"><b>How search works at Adobe SDC:</b> understand the intent, connect the content in a knowledge graph, let an agent act — then measure whether it helped.</p>
 </div>
 
 <ul class="chips"><li>search &amp; intent</li><li>knowledge graphs</li><li>agentic search</li><li>evals</li><li>LLM/VLM inference</li><li>quantization</li><li>graph ML</li><li>computer vision</li><li>open source</li></ul>
@@ -211,7 +238,12 @@ IIT Mandi, CSE ’19.</p>
 <div class="ncard"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="19" cy="19" r="2.4"/><path d="M7.2 10.8L16.8 6.2M7.2 13.2l9.6 4.6"/></svg><h3>Agentic search</h3><p>Experiences on top of them — search that plans, retrieves and completes multi-step work.</p></div>
 <div class="ncard"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.5-4.5"/><path d="M3 18h18"/></svg><h3>Evals</h3><p>Measuring whether any of it is actually better — not just demo-better.</p></div>
 </div>
-<p>These are the big topics in ML right now; this is where I spend my days.</p>
+<div class="miniflow" aria-label="How intent and knowledge graphs work at Adobe SDC">
+<div><b>1 · Intent</b><p>What is the user really trying to do?</p></div>
+<div><b>2 · Knowledge graph</b><p>Which content, people and assets connect to it?</p></div>
+<div><b>3 · Agentic search</b><p>Plan, retrieve and complete the multi-step work.</p></div>
+<div><b>4 · Evals</b><p>Prove the answer got better, with measurements.</p></div>
+</div>
 </div>
 <figure aria-label="Career knowledge graph">
 <svg class="kg" id="kgSvg" viewBox="-15 -18 1050 606" role="img"
@@ -267,39 +299,31 @@ IIT Mandi, CSE ’19.</p>
 </figure>
 </section>
 
-<section id="work">
-<div class="sec"><span class="no">02</span><h2>Selected work</h2></div>
+<section id="opensource">
+<div class="sec"><span class="no">02</span><h2>Open source contributions</h2></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
-<h3>Text Generation Inference</h3>
-<p>Contributor to TGI, the inference engine behind open and enterprise LLM deployments. Brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 — tensor parallelism, FP8 quantization, Flash/Paged Attention, prefill chunking for long multimodal contexts.</p>
-<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub ↗</a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill, 3 times speedup, 8K plus context, FP8">
+<h3>Text Generation Inference (TGI)</h3>
+<p>Hugging Face’s open-source engine for serving LLMs in production — the main alternative to vLLM. I contributed to TGI and brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 on it: models with <b>128K to 1M-token contexts</b>, using tensor parallelism, FP8 quantization, Flash/Paged Attention and prefill chunking for long multimodal prompts.</p>
+<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub ↗</a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill, 3 times speedup, 128K to 1M context, FP8">
 <div class="live-head"><span><span class="dot"></span><b>TGI</b> · DeepSeek-V3/R1 · FP8 · tensor parallel</span><span><b id="tps">0</b> tok/s</span></div>
 <p class="toks" id="toks"></p>
 <div class="live-grid">
 <div><h4>Paged KV cache — blocks, not one big buffer</h4><div class="kv" id="kv"></div></div>
-<div><h4>Chunked prefill — 8K+ multimodal context, in pieces</h4><div class="prefill" id="prefill"></div>
+<div><h4>Chunked prefill — long prompts, in pieces</h4><div class="prefill" id="prefill"></div>
 <div class="live-nums" style="border:none;padding:0;margin-top:20px">
 <div><b>3×</b><span class="up">inference speedup</span></div>
 <div><b>2–3×</b>FP8 / SmoothQuant</div>
-<div><b>8K+</b>token contexts</div>
+<div><b>128K–1M</b>context models</div>
 </div></div>
 </div></div></div></div>
-<div class="row"><div class="tag">Qualcomm · Patent</div><div>
-<h3>Graph neural networks that read compilers</h3>
-<p>Led R&amp;D on GNNs over computational graphs — contrastive and BERT-style pretraining, FAISS retrieval — resulting in a filed patent on toolchain parameter recommendation from learned graph embeddings.</p>
-<p class="num">1 patent filed</p></div></div>
-<div class="row"><div class="tag">Public models</div><div>
-<h3>55 models, kept in public</h3>
-<p>Gemma function-calling fine-tunes, SmolLM2 DPO, Brevitas-quantized Llama-2, ONNX-quantized ResNets for Ryzen — experiments published, not just run.</p>
-<p class="num"><a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha ↗</a></p></div></div>
 <div class="row"><div class="tag">Open source</div><div>
 <h3>ONNX, Optimum &amp; Transformers</h3>
-<p>Model export and runtime work across the Hugging Face stack, including AMD hardware enablement. At Qualcomm, a custom ONNX Runtime execution provider in C++.</p>
+<p>Model export and runtime work across the Hugging Face stack, including AMD hardware enablement — plus 55 public models (fine-tunes and quantized releases) on my Hugging Face profile. At Qualcomm, a custom ONNX Runtime execution provider in C++.</p>
 <p class="num">2.5× speedup · ~40% lower latency · <a href="https://github.com/mht-sharma">github.com/mht-sharma ↗</a></p></div></div>
 </section>
 
 <section id="writing">
-<div class="sec"><span class="no">03</span><h2>Writing &amp; open source</h2></div>
+<div class="sec"><span class="no">03</span><h2>Writing</h2></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/mohitsha">Hugging Face on AMD Instinct MI300 GPU ↗</a></h3>
 <p>Running the open ML stack well on AMD hardware — ROCm kernels, FP8 attention, where the speed actually comes from.</p></div></div>
@@ -315,25 +339,41 @@ IIT Mandi, CSE ’19.</p>
 <div class="sec"><span class="no">04</span><h2>Experience</h2></div>
 <div class="exp"><div class="when">Now</div><div>
 <h3>Machine Learning Engineer <span>· Adobe SDC</span></h3>
-<p>Search, Discovery &amp; Content AI — intent and knowledge-graph models, agentic search experiences, evals.</p></div></div>
+<ul><li>Intent and knowledge-graph models for Search, Discovery &amp; Content AI.</li>
+<li>Agentic search experiences, and the evals that measure them.</li></ul></div></div>
 <div class="exp"><div class="when">From Sep 2022</div><div>
 <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
-<p>TGI contributor; DeepSeek-V3/R1, Gemma 3, LLaMA 4 bring-up; FP8/SmoothQuant quantization (2–3× faster); PEFT/LoRA + TRL fine-tuning; ONNX/Optimum.</p></div></div>
+<ul><li>TGI contributor; DeepSeek-V3/R1, Gemma 3 and LLaMA 4 bring-up (128K–1M context models).</li>
+<li>FP8/SmoothQuant quantization, 2–3× faster; PEFT/LoRA + TRL fine-tuning; ONNX/Optimum.</li></ul></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
-<p>GNN research over computational graphs, filed patent; ONNX Runtime execution provider in C++ (2.5×, ~40% lower latency).</p></div></div>
+<ul><li>GNN research over computational graphs; filed patent on toolchain parameter recommendation.</li>
+<li>Custom ONNX Runtime execution provider in C++ — 2.5× speedup, ~40% lower latency.</li></ul></div></div>
 <div class="exp"><div class="when">2019–2021</div><div>
 <h3>Research Engineer <span>· Siemens</span></h3>
-<p>Production computer vision — ADAS, surveillance, smart factories; segmentation over 90% mIoU; TensorRT on Jetson (4× real-time). Siemens Innovathon 2nd place; NVIDIA SAMHAR award; KVPY Scholar.</p></div></div>
+<ul><li>Production computer vision: ADAS, surveillance, smart factories; segmentation over 90% mIoU.</li>
+<li>TensorRT on Jetson, 4× real-time. Innovathon 2nd place; NVIDIA SAMHAR award; KVPY Scholar.</li></ul></div></div>
 <div class="exp"><div class="when">2015–2019</div><div>
 <h3>B.Tech CSE <span>· IIT Mandi</span></h3>
-<p>Siamese gait-recognition thesis; teaching assistant, Data Structures &amp; Algorithms and Deep Learning.</p></div></div>
+<ul><li>Siamese gait-recognition thesis.</li>
+<li>Teaching assistant: Data Structures &amp; Algorithms, Deep Learning.</li></ul></div></div>
 <p style="margin-top:20px"><a href="resume.html">Full resume →</a></p>
 </section>
 
+<section id="principles">
+<div class="sec"><span class="no">05</span><h2>What I think</h2></div>
+<div class="principles">
+<div class="principle"><span class="no">/ 01</span><h3>Measure, then optimize</h3><p>Intuition picks the wrong bottleneck half the time. Profiles and evals don’t.</p></div>
+<div class="principle"><span class="no">/ 02</span><h3>Structure is understanding</h3><p>A graph of what things are and how they relate beats a pile of embeddings when answers must be trusted.</p></div>
+<div class="principle"><span class="no">/ 03</span><h3>Open by default</h3><p>The fastest way to make models accessible is to make the fast path public.</p></div>
+<div class="principle"><span class="no">/ 04</span><h3>Speed is a feature</h3><p>Latency is user experience, cost and carbon, all wearing one disguise.</p></div>
+</div>
+</section>
+
 <footer id="contact">
-<p class="big">Building search, agents or fast inference?</p>
-<p><a href="mailto:mohit21sharma.ms@gmail.com">mohit21sharma.ms@gmail.com</a> · <a href="ask.html">Ask my AI avatar</a> · <a href="llms.txt">llms.txt</a></p>
+<p class="big">Building <em>search</em>, agents or <em>fast inference</em>?</p>
+<a class="cta" href="mailto:mohit21sharma.ms@gmail.com">mohit21sharma.ms@gmail.com</a>
+<p class="sub"><a href="ask.html">Ask my AI avatar</a> · <a href="resume.html">Resume</a> · <a href="llms.txt">llms.txt</a></p>
 <p>© <span id="yr"></span> Mohit Sharma · Bengaluru</p>
 </footer>
 </div>
