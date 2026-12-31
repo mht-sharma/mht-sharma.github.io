@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" id="themeColor" content="#f5f1ea">
+<meta name="theme-color" id="themeColor" content="#FAF8F3">
 <title>Mohit Sharma — ML Engineer, Adobe SDC · ex-Hugging Face</title>
 <meta name="description" content="Mohit Sharma is a machine learning engineer on Adobe's SDC (Search, Discovery & Content AI) team, working on intent and knowledge graphs, agentic search and evals. Previously LLM/VLM inference at Hugging Face, graph ML at Qualcomm, computer vision at Siemens. IIT Mandi.">
 <meta property="og:title" content="Mohit Sharma — ML Engineer">
 <meta property="og:description" content="Intent and knowledge graphs at Adobe SDC; production LLM inference at Hugging Face before that.">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <style>
-:root{--paper:#f5f1ea;--paper2:#ede6da;--card:#fbf8f2;--ink:#111111;--muted:#5c554e;--line:#d8d0c2;--accent:#c4005f;--accent2:#ec407a;--teal:#862e4a;--on-accent:#f5f1ea;--serif:Georgia,'Iowan Old Style','Times New Roman',serif;--sans:-apple-system,'Segoe UI',Inter,Roboto,'Helvetica Neue',sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
-html[data-theme=dark]{--paper:#111111;--paper2:#242424;--card:#1c1c1c;--ink:#f5f1ea;--muted:#c9c2b8;--line:#3a3632;--accent:#ff2e88;--accent2:#ff7ab8;--teal:#e8e0d4;--on-accent:#111111}
+:root{--paper:#FAF8F3;--paper2:#F1EDE3;--card:#FFFDF9;--ink:#1C1C1C;--muted:#5F5A52;--line:#DED8CC;--accent:#C2410C;--accent2:#EA580C;--teal:#8A6D3B;--on-accent:#FAF8F3;--serif:Georgia,'Iowan Old Style','Times New Roman',serif;--sans:-apple-system,'Segoe UI',Inter,Roboto,'Helvetica Neue',sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+html[data-theme=dark]{--paper:#1E1B18;--paper2:#2A2621;--card:#26221E;--ink:#F3EFE6;--muted:#C7BFB2;--line:#403A33;--accent:#F97316;--accent2:#FDBA74;--teal:#D6C7A8;--on-accent:#1C1C1C}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:820px;margin:0 auto;padding:0 24px 80px}
@@ -56,8 +56,8 @@ figcaption{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-alig
 .kg.focused .node{opacity:.45}.kg.focused .edge{opacity:.35}
 .kg.focused .node.active,.kg.focused .edge.active{opacity:1}
 .kg .node.active circle{fill:var(--accent2);stroke:var(--accent);stroke-width:3}
-.kg .node.active text,.kg .node.active .s{fill:#111111}
-html[data-theme=dark] .kg .center .s{fill:#c4005f}
+.kg .node.active text,.kg .node.active .s{fill:#1C1C1C}
+html[data-theme=dark] .kg .center .s{fill:#C2410C}
 .kg .edge.active{stroke:var(--accent);stroke-width:3}
 .row{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
 .row .tag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);padding-top:5px}
@@ -146,31 +146,31 @@ h1.display .fast{color:var(--teal)}
 }
 
 /* live inference visual */
-.live{margin:20px 0 6px;background:#161616;color:#f5f1ea;border-radius:18px;padding:20px 22px 18px;border:1px solid #3a3632;overflow:hidden}
-.live-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#c9c2b8}
-.live-head .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff2e88;margin-right:8px;animation:blink 1.6s steps(1) infinite}
-.live-head b{color:#f5f1ea}
+.live{margin:20px 0 6px;background:#211D19;color:#F3EFE6;border-radius:18px;padding:20px 22px 18px;border:1px solid #403A33;overflow:hidden}
+.live-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C7BFB2}
+.live-head .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#F97316;margin-right:8px;animation:blink 1.6s steps(1) infinite}
+.live-head b{color:#F3EFE6}
 .toks{font-family:var(--serif);font-size:21px;line-height:1.55;min-height:66px;margin:14px 0 4px}
 .toks .tk{opacity:0;display:inline-block;transform:translateY(4px);transition:opacity .25s,transform .25s}
 .toks .tk.on{opacity:1;transform:none}
-.toks .cursor{display:inline-block;width:9px;height:20px;background:#ff7ab8;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.toks .cursor{display:inline-block;width:9px;height:20px;background:#FDBA74;vertical-align:-3px;animation:blink 1s steps(1) infinite}
 .live-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px}
-.live-grid h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#c9c2b8;margin:0 0 9px;font-weight:400}
+.live-grid h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#C7BFB2;margin:0 0 9px;font-weight:400}
 .kv{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
-.kv i{aspect-ratio:1;border-radius:3px;background:#2a2a2a;transition:background .3s}
-.kv i.full{background:#c4005f}.kv i.hot{background:#ff7ab8}.kv i.page{background:#8a7f72}
+.kv i{aspect-ratio:1;border-radius:3px;background:#332E28;transition:background .3s}
+.kv i.full{background:#C2410C}.kv i.hot{background:#FDBA74}.kv i.page{background:#8a7f72}
 .prefill{display:flex;gap:4px}
-.prefill i{flex:1;height:14px;border-radius:3px;background:#2a2a2a;transition:background .3s}
-.prefill i.on{background:#ff2e88}
-.live-nums{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #3a3632;font-family:var(--mono);font-size:12.5px;color:#c9c2b8}
-.live-nums b{display:block;font-size:22px;color:#f5f1ea;font-weight:700}
-.live-nums .up{color:#ff2e88}
+.prefill i{flex:1;height:14px;border-radius:3px;background:#332E28;transition:background .3s}
+.prefill i.on{background:#F97316}
+.live-nums{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #403A33;font-family:var(--mono);font-size:12.5px;color:#C7BFB2}
+.live-nums b{display:block;font-size:22px;color:#F3EFE6;font-weight:700}
+.live-nums .up{color:#F97316}
 .worklist{margin:14px 0 4px;padding-left:18px;color:var(--muted);max-width:680px}
 .worklist li{margin:7px 0;line-height:1.55}
 .worklist b{color:var(--ink)}
-.live-mech{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid #3a3632}
-.live-mech span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#e8e0d4;border:1px solid #3a3632;border-radius:999px;padding:5px 10px}
-.live-cap{margin:12px 0 0;font-size:13px;line-height:1.55;color:#c9c2b8}
+.live-mech{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid #403A33}
+.live-mech span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#D6C7A8;border:1px solid #403A33;border-radius:999px;padding:5px 10px}
+.live-cap{margin:12px 0 0;font-size:13px;line-height:1.55;color:#C7BFB2}
 @media(max-width:700px){.live-grid{grid-template-columns:1fr}.toks{font-size:18px;min-height:84px}}
 @media(prefers-reduced-motion:reduce){.live-head .dot,.toks .cursor{animation:none}.toks .tk{transition:none}}
 
@@ -379,7 +379,7 @@ section#adobe{padding-top:52px}
 }
 @media(max-width:700px){.mlviz{height:158px;margin-top:32px}section#adobe{padding-top:40px}}
 </style>
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';var m=document.getElementById('themeColor');if(m)m.content=document.documentElement.dataset.theme==='dark'?'#111111':'#f5f1ea'}catch(e){}</script>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';var m=document.getElementById('themeColor');if(m)m.content=document.documentElement.dataset.theme==='dark'?'#1E1B18':'#FAF8F3'}catch(e){}</script>
 </head><body>
 <nav><div class="navin"><a class="logo" href="#top">mohit.sharma</a>
 <a href="#adobe">Adobe</a><a href="#opensource">Open source</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#principles">What I think</a><a href="#ask">Ask Mohit</a><a href="resume.html"><b>Resume</b></a>
@@ -636,7 +636,7 @@ section#adobe{padding-top:52px}
 </div>
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
-document.getElementById('themeBtn').onclick=function(){var d=document.documentElement;var n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;var m=document.getElementById('themeColor');if(m)m.content=n==='dark'?'#111111':'#f5f1ea';try{localStorage.setItem('theme',n)}catch(e){}};
+document.getElementById('themeBtn').onclick=function(){var d=document.documentElement;var n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;var m=document.getElementById('themeColor');if(m)m.content=n==='dark'?'#1E1B18':'#FAF8F3';try{localStorage.setItem('theme',n)}catch(e){}};
 
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var els=document.querySelectorAll('section,figure,.row,.exp,.ncard');
@@ -707,11 +707,11 @@ var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var W=0,H=0,layers=[],edges=[],parts=[],raf=null,visible=false,last=0,spawnAcc=0;
 var cols={};
 function readCols(){var cs=getComputedStyle(document.documentElement);
- cols={accent:cs.getPropertyValue('--accent').trim()||'#c4005f',
-       teal:cs.getPropertyValue('--teal').trim()||'#862e4a',
-       accent2:cs.getPropertyValue('--accent2').trim()||'#ec407a',
-       muted:cs.getPropertyValue('--muted').trim()||'#5c554e',
-       line:cs.getPropertyValue('--line').trim()||'#d8d0c2'};}
+ cols={accent:cs.getPropertyValue('--accent').trim()||'#C2410C',
+       teal:cs.getPropertyValue('--teal').trim()||'#8A6D3B',
+       accent2:cs.getPropertyValue('--accent2').trim()||'#EA580C',
+       muted:cs.getPropertyValue('--muted').trim()||'#5F5A52',
+       line:cs.getPropertyValue('--line').trim()||'#DED8CC'};}
 function build(){
  var counts=W<520?[4,6,6,4,3]:[5,7,7,5,3];
  layers=[];edges=[];
