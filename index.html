@@ -229,6 +229,40 @@ footer .sub{margin-top:22px}
 #kgCap{font-size:13.5px;line-height:1.6;padding:12px 10px 4px}
 #kgCap b{color:var(--ink)}
 @media(max-width:640px){.kg .lvl2 text{display:block}.kg .node .s{display:block}.kg .node .t{font-size:17px}}
+
+/* mobile layout fixes */
+html,body{overflow-x:clip;max-width:100%}
+body{width:100%}
+.wrap{width:100%;max-width:820px}
+.navin{width:100%;max-width:820px}
+figure,.flowviz,.live,.patent,.careerfig{max-width:100%}
+.row>div,.exp>div,.live-grid>div,.think>div{min-width:0}
+.exp,.row{min-width:0}
+.careerfig{overflow:hidden}
+.kg-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;scrollbar-width:thin}
+.kg-scroll svg{min-width:720px;width:720px;max-width:none;height:auto}
+.patent{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.patent svg{max-width:none}
+.ext{font-family:inherit;color:inherit;font-style:normal}
+@media(max-width:700px){
+ .wrap{padding:0 18px 64px}
+ figure{margin-left:0;margin-right:0;padding:16px 12px 10px}
+ .navin{flex-wrap:nowrap;overflow:hidden;gap:10px;padding:12px 14px}
+ .navin a[href="#now"],.navin a[href="#opensource"],.navin a[href="#experience"]{display:none}
+ .logo{margin-right:auto;font-size:15px}
+ .navin a{font-size:13px;white-space:nowrap;flex:0 0 auto}
+ #themeBtn{flex:0 0 28px}
+ .live{padding:16px 14px 14px}
+ .toks{min-height:52px;font-size:17px}
+ .live-grid{gap:14px;margin-top:10px}
+ .patent{padding:12px}
+ .proof{gap:16px 22px}
+ h1.display{font-size:38px}
+}
+@media(max-width:400px){
+ .navin a[href="ask.html"]{display:none}
+ .wrap{padding:0 16px 56px}
+}
 </style>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head><body>
@@ -243,13 +277,13 @@ footer .sub{margin-top:22px}
 Before that, <b>Hugging Face</b> — frontier LLMs and VLMs, made fast in the open.
 IIT Mandi, CSE ’19.</p>
 <div class="pills">
-<a class="pill primary" href="resume.html">Resume →</a>
+<a class="pill primary" href="resume.html">Resume <span class="ext" aria-hidden="true">→︎</span></a>
 <a class="pill" href="ask.html">Ask my AI avatar</a>
-<a class="pill" href="https://github.com/mht-sharma">GitHub ↗</a>
-<a class="pill" href="https://huggingface.co/mohitsha">Hugging Face ↗</a>
-<a class="pill" href="https://linkedin.com/in/mohit21sharmams">LinkedIn ↗</a>
-<a class="pill" href="https://x.com/mohit21sharmams">X ↗</a>
-<a class="pill" href="mailto:mohit21sharma.ms@gmail.com">Email ↗</a>
+<a class="pill" href="https://github.com/mht-sharma">GitHub <span class="ext" aria-hidden="true">↗︎</span></a>
+<a class="pill" href="https://huggingface.co/mohitsha">Hugging Face <span class="ext" aria-hidden="true">↗︎</span></a>
+<a class="pill" href="https://linkedin.com/in/mohit21sharmams">LinkedIn <span class="ext" aria-hidden="true">↗︎</span></a>
+<a class="pill" href="https://x.com/mohit21sharmams">X <span class="ext" aria-hidden="true">↗︎</span></a>
+<a class="pill" href="mailto:mohit21sharma.ms@gmail.com">Email <span class="ext" aria-hidden="true">↗︎</span></a>
 </div>
 <div class="proof">
 <div><b>3×</b>inference speedup</div>
@@ -284,7 +318,7 @@ IIT Mandi, CSE ’19.</p>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Text Generation Inference (TGI)</h3>
 <p>Hugging Face’s open-source engine for serving LLMs in production — the main alternative to vLLM. I contributed to TGI and brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 on it: models with <b>1M+ token contexts</b>, using tensor parallelism, FP8 quantization, Flash/Paged Attention and prefill chunking for long multimodal prompts.</p>
-<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub ↗</a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill, 3 times speedup, 1M+ context, FP8">
+<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill, 3 times speedup, 1M+ context, FP8">
 <div class="live-head"><span><span class="dot"></span><b>TGI</b> · DeepSeek-V3/R1 · FP8 · tensor parallel</span><span><b id="tps">0</b> tok/s</span></div>
 <p class="toks" id="toks"></p>
 <div class="live-grid">
@@ -299,25 +333,25 @@ IIT Mandi, CSE ’19.</p>
 <div class="row"><div class="tag">Open source</div><div>
 <h3>ONNX, Optimum &amp; Transformers</h3>
 <p>Model export and runtime work across the Hugging Face stack, including AMD hardware enablement — plus 55 public models (fine-tunes and quantized releases) on my Hugging Face profile. At Qualcomm, a custom ONNX Runtime execution provider in C++.</p>
-<p class="num">2.5× speedup · ~40% lower latency · <a href="https://github.com/mht-sharma">github.com/mht-sharma ↗</a></p></div></div>
+<p class="num">2.5× speedup · ~40% lower latency · <a href="https://github.com/mht-sharma">github.com/mht-sharma <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
 </section>
 
 <section id="writing">
 <div class="sec"><span class="no">03</span><h2>Writing</h2></div>
 <div class="row"><div class="tag">Article</div><div>
-<h3><a href="https://huggingface.co/mohitsha">Hugging Face on AMD Instinct MI300 GPU ↗</a></h3>
+<h3><a href="https://huggingface.co/mohitsha">Hugging Face on AMD Instinct MI300 GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>Running the open ML stack well on AMD hardware — ROCm kernels, FP8 attention, where the speed actually comes from.</p></div></div>
 <div class="row"><div class="tag">Article</div><div>
-<h3><a href="https://huggingface.co/mohitsha">Introducing the AMD 5th Gen EPYC™ CPU ↗</a></h3>
+<h3><a href="https://huggingface.co/mohitsha">Introducing the AMD 5th Gen EPYC™ CPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>CPU inference is not dead; it is just badly measured. Notes from bringing models up on EPYC and Ryzen AI.</p></div></div>
 <div class="row"><div class="tag">Code</div><div>
-<h3><a href="https://github.com/huggingface/text-generation-inference">Text Generation Inference on GitHub ↗</a></h3>
+<h3><a href="https://github.com/huggingface/text-generation-inference">Text Generation Inference on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>The serving stack I worked on at Hugging Face — contributions in the open.</p></div></div>
 </section>
 
 <section id="experience">
 <div class="sec"><span class="no">04</span><h2>Experience</h2></div>
-<figure class="careerfig">
+<figure class="careerfig"><div class="kg-scroll" tabindex="0" aria-label="Scrollable career knowledge graph">
 <svg class="kg" id="kgSvg" viewBox="0 0 1000 590" role="group" aria-label="Interactive knowledge graph of Mohit Sharma's career: Adobe SDC, Hugging Face, Qualcomm, Siemens and IIT Mandi, with skills connected to each. Tap a node for detail.">
 <line class="edge main" data-a="mohit" data-b="adobe" x1="500" y1="322" x2="500" y2="112"/>
 <line class="edge main" data-a="mohit" data-b="hf" x1="500" y1="322" x2="208" y2="198"/>
@@ -354,8 +388,8 @@ IIT Mandi, CSE ’19.</p>
 <g class="node org org-siemens" data-id="siemens" data-caption="Siemens — production computer vision: ADAS, surveillance, smart factories." tabindex="0" role="button" aria-label="Siemens. Siemens — production computer vision: ADAS, surveillance, smart factories."><circle cx="272" cy="452" r="52"/><text class="t" x="272" y="450">Siemens</text><text class="s" x="272" y="478">2019–2021</text></g>
 <g class="node org" data-id="iit" data-caption="IIT Mandi — B.Tech CSE, gait-recognition thesis, teaching assistant." tabindex="0" role="button" aria-label="IIT Mandi. IIT Mandi — B.Tech CSE, gait-recognition thesis, teaching assistant."><circle cx="728" cy="452" r="52"/><text class="t" x="728" y="450">IIT Mandi</text><text class="s" x="728" y="478">CSE ’19</text></g>
 <g class="node center" data-id="mohit" data-caption="Mohit Sharma — search and intent at Adobe SDC now; LLM inference in the open before that." tabindex="0" role="button" aria-label="Mohit Sharma"><circle cx="500" cy="322" r="60"/><text class="t" x="500" y="318">Mohit</text><text class="t" x="500" y="338">Sharma</text><text class="s" x="500" y="356">ML Engineer</text></g>
-</svg>
-<figcaption id="kgCap" aria-live="polite"><b>My career, drawn as a knowledge graph.</b> Tap a node — dashed lines are the through-lines.</figcaption>
+</svg></div>
+<figcaption id="kgCap" aria-live="polite"><b>My career, drawn as a knowledge graph.</b> Scroll sideways, tap a node — dashed lines are the through-lines.</figcaption>
 </figure>
 <div class="exp"><div class="when">Now</div><div>
 <h3>Machine Learning Engineer <span>· Adobe SDC</span></h3>
@@ -394,7 +428,7 @@ IIT Mandi, CSE ’19.</p>
 <h3>B.Tech CSE <span>· IIT Mandi</span></h3>
 <ul><li>Siamese gait-recognition thesis.</li>
 <li>Teaching assistant: Data Structures &amp; Algorithms, Deep Learning.</li></ul></div></div>
-<p style="margin-top:20px"><a href="resume.html">Full resume →</a></p>
+<p style="margin-top:20px"><a href="resume.html">Full resume <span class="ext" aria-hidden="true">→︎</span></a></p>
 </section>
 
 <section id="principles">
