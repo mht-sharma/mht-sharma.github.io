@@ -335,7 +335,8 @@ IIT Mandi, CSE ’19.</p>
 <li><b>Production inference optimisation</b> — tensor parallelism to shard large models across GPUs, and Flash/Paged Attention for efficient KV-cache handling.</li>
 <li><b>FP8 quantization</b> — lower-precision weights and activations so models fit and run faster on the same hardware.</li>
 <li><b>Chunked prefill for VLMs</b> — long multimodal prompts processed in pieces, so image-heavy requests don't stall generation.</li>
-<li><b>Specialised kernel integration</b> — wiring in fast attention and GEMM kernels for both NVIDIA and AMD GPUs.</li>
+<li><b>Specialised kernel integration</b> — wiring in fast attention and GEMM kernels for NVIDIA and AMD GPUs.</li>
+<li><b>Hardware</b> — NVIDIA H100; AMD Instinct MI300X and MI250; AMD EPYC CPUs.</li>
 </ul>
 <p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill for a long multimodal prompt, tensor parallelism, FP8 quantization and specialised NVIDIA and AMD kernels">
 <div class="live-head"><span><span class="dot"></span><b>TGI</b> · new LLM/VLM support · production inference</span><span><b id="tps">0</b> tok/s</span></div>
@@ -348,14 +349,21 @@ IIT Mandi, CSE ’19.</p>
 <div class="live-mech" aria-hidden="true"><span>Tensor parallelism</span><span>FP8 quantization</span><span>Chunked prefill · VLMs</span><span>NVIDIA kernels</span><span>AMD kernels</span></div>
 <p class="live-cap">How a request is served: the prompt is prefilled in chunks, the KV cache is paged in blocks, and the model is sharded across GPUs — with FP8 and specialised kernels doing the heavy lifting on NVIDIA and AMD hardware.</p>
 </div></div></div>
-<div class="row"><div class="tag">Open source</div><div>
-<h3>ONNX, Optimum &amp; Transformers</h3>
-<p>Model export and runtime work across the Hugging Face stack, including AMD hardware enablement — plus 55 public models (fine-tunes and quantized releases) on my Hugging Face profile. At Qualcomm, a custom ONNX Runtime execution provider in C++.</p>
-<p class="num">2.5× speedup · ~40% lower latency · <a href="https://github.com/mht-sharma">github.com/mht-sharma <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
+<div class="row"><div class="tag">Hugging Face</div><div>
+<h3>Transformers</h3>
+<p>The library most of the world uses to load, run and fine-tune open models — the front door to the Hugging Face ecosystem. I contributed to Transformers, the model definitions and inference paths that new LLMs and VLMs land in first, before they reach serving stacks like TGI.</p>
+<p class="num"><a href="https://github.com/huggingface/transformers">Transformers on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
+<div class="row"><div class="tag">Hugging Face</div><div>
+<h3>Optimum — with ONNX</h3>
+<p>Optimum is Hugging Face's library for making models run fast on real hardware: exporting, quantizing and optimising them for a target device. Inside it sits ONNX — an open format and runtime for running a model efficiently across different chips, instead of tying it to one framework. My work here: model export and runtime optimisation, including AMD hardware enablement, plus 55 public models (fine-tunes and quantized releases) on my profile.</p>
+<p class="num"><a href="https://github.com/huggingface/optimum">Optimum on GitHub <span class="ext" aria-hidden="true">↗︎</span></a> · <a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha <span class="ext" aria-hidden="true">↗︎</span></a></p></div></div>
 </section>
 
 <section id="writing">
 <div class="sec"><span class="no">03</span><h2>Writing</h2></div>
+<div class="row"><div class="tag">Articles</div><div>
+<h3><a href="https://huggingface.co/mohitsha/articles">My articles on Hugging Face <span class="ext" aria-hidden="true">↗︎</span></a></h3>
+<p>All my Hugging Face writing in one place — inference on AMD hardware, CPUs, and making open models fast.</p></div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/mohitsha">Hugging Face on AMD Instinct MI300 GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>Running the open ML stack well on AMD hardware — ROCm kernels, FP8 attention, where the speed actually comes from.</p></div></div>
@@ -395,7 +403,7 @@ IIT Mandi, CSE ’19.</p>
 <g class="node lvl2" data-id="tgi" data-caption="Text Generation Inference — Hugging Face's serving engine, the vLLM alternative." tabindex="0" role="button" aria-label="TGI. Text Generation Inference — Hugging Face's serving engine, the vLLM alternative."><rect x="64" y="85" width="64" height="38" rx="19"/><text x="96" y="109">TGI</text></g>
 <g class="node lvl2" data-id="quant" data-caption="FP8 quantization — lower-precision inference for LLMs and VLMs." tabindex="0" role="button" aria-label="Quantization. FP8 quantization for production inference."><rect x="35" y="281" width="138" height="38" rx="19"/><text x="104" y="305">Quantization</text></g>
 <g class="node lvl2" data-id="gnn" data-caption="GNNs over computational graphs — one patent filed." tabindex="0" role="button" aria-label="GNNs + patent. GNNs over computational graphs — one patent filed."><rect x="817" y="85" width="158" height="38" rx="19"/><text x="896" y="109">GNNs + patent</text></g>
-<g class="node lvl2" data-id="onnx" data-caption="Custom ONNX Runtime execution provider in C++ — 2.5× speedup." tabindex="0" role="button" aria-label="ONNX Runtime. Custom ONNX Runtime execution provider in C++ — 2.5× speedup."><rect x="821" y="281" width="150" height="38" rx="19"/><text x="896" y="305">ONNX Runtime</text></g>
+<g class="node lvl2" data-id="onnx" data-caption="Created an ONNX Runtime execution provider for Qualcomm Cloud AI 100 in C++ — 2.5× speedup." tabindex="0" role="button" aria-label="ONNX Runtime. Created an execution provider for Qualcomm Cloud AI 100 in C++ — 2.5× speedup."><rect x="821" y="281" width="150" height="38" rx="19"/><text x="896" y="305">ONNX Runtime</text></g>
 <g class="node lvl2" data-id="cv" data-caption="Segmentation over 90% mIoU, detection, anomaly detection." tabindex="0" role="button" aria-label="Computer vision. Segmentation over 90% mIoU, detection, anomaly detection."><rect x="69" y="529" width="162" height="38" rx="19"/><text x="150" y="553">Computer vision</text></g>
 <g class="node lvl2" data-id="tensorrt" data-caption="TensorRT on Jetson — 4× real-time." tabindex="0" role="button" aria-label="TensorRT. TensorRT on Jetson — 4× real-time."><rect x="333" y="529" width="118" height="38" rx="19"/><text x="392" y="553">TensorRT</text></g>
 <g class="node lvl2" data-id="gait" data-caption="Siamese gait-recognition thesis at IIT Mandi." tabindex="0" role="button" aria-label="Gait recognition. Siamese gait-recognition thesis at IIT Mandi."><rect x="527" y="529" width="162" height="38" rx="19"/><text x="608" y="553">Gait recognition</text></g>
@@ -416,11 +424,11 @@ IIT Mandi, CSE ’19.</p>
 <div class="exp"><div class="when">From Sep 2022</div><div>
 <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
 <ul><li>TGI contributor — model support for new LLMs and VLMs (DeepSeek-V3/R1, Gemma 3, LLaMA 4), including long-context models (1M+ tokens) in production serving.</li>
-<li>Production inference: tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised NVIDIA/AMD kernel integration; PEFT/LoRA + TRL; ONNX/Optimum.</li></ul></div></div>
+<li>Production inference: tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised kernel integration on NVIDIA H100 and AMD MI300X/MI250; Transformers and Optimum (ONNX) contributions; PEFT/LoRA + TRL.</li></ul></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
 <ul><li>GNN research over computational graphs; filed patent on toolchain parameter recommendation.</li>
-<li>Custom ONNX Runtime execution provider in C++ — 2.5× speedup, ~40% lower latency.</li></ul><div class="patent" role="img" aria-label="Diagram: a computational graph goes through a graph neural network to learned embeddings, which recommend toolchain parameters. One patent filed.">
+<li>Created an <b>ONNX Runtime execution provider for Qualcomm Cloud AI 100</b> in C++ — the backend that lets ONNX models run on Qualcomm's AI accelerator — 2.5× speedup, ~40% lower latency.</li></ul><div class="patent" role="img" aria-label="Diagram: a computational graph goes through a graph neural network to learned embeddings, which recommend toolchain parameters. One patent filed.">
 <svg viewBox="0 0 720 150">
 <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker></defs>
 <g stroke="var(--teal)" stroke-width="1.6" fill="none"><path d="M52 42 L104 30 L150 66 L104 108 L52 96 Z M52 42 L150 66 M104 30 L104 108"/></g>
