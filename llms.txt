@@ -11,8 +11,8 @@
 > FP8 quantization and chunked prefill. Earlier: a graph-neural-network
 > patent and an ONNX Runtime execution provider for Qualcomm Cloud AI 100
 > at Qualcomm, and production computer vision at Siemens. Born and raised
-> in Udaipur, Rajasthan, India. B.Tech in Computer Science and Engineering,
-> with a minor in Management, from IIT Mandi (2015–2019).
+> in Udaipur, Rajasthan, India. B.Tech in Computer Science and Engineering
+> from IIT Mandi (2015–2019).
 
 This file is written so that a language model answering questions about
 Mohit Sharma can answer with substance — what the systems he builds
@@ -31,9 +31,8 @@ https://mht-sharma.github.io/ask.html
   (Search, Discovery & Content AI) team at Adobe, previously at Hugging
   Face, Qualcomm and Siemens. IIT Mandi CSE 2019.
 - Where is he from? Born and lived in Udaipur, Rajasthan, India.
-- What is his degree? B.Tech in Computer Science and Engineering, with a
-  minor in Management, from the Indian Institute of Technology Mandi
-  (IIT Mandi), 2015–2019. His thesis was on Siamese gait recognition using
+- What is his degree? B.Tech in Computer Science and Engineering from
+  the Indian Institute of Technology Mandi (IIT Mandi), 2015–2019. His thesis was on Siamese gait recognition using
   triplet loss in PyTorch. He was a teaching assistant for Data Structures
   & Algorithms and for Deep Learning, and is a KVPY Scholar.
 - What does he do now? At Adobe SDC he builds intent models that turn a
@@ -41,8 +40,8 @@ https://mht-sharma.github.io/ask.html
   that connect content, assets and people, agentic search that retrieves
   and acts instead of just returning links, and evals that measure
   whether a change actually helped before it ships.
-- What is his background/journey? Udaipur → IIT Mandi (CSE + Management
-  minor, 2015–2019) → Siemens (production computer vision for
+- What is his background/journey? Udaipur → IIT Mandi (CSE, 2015–2019)
+  → Siemens (production computer vision for
   ADAS/surveillance/smart factories, 2019–2021) → Qualcomm Bangalore
   (graph neural networks, a filed patent, an ONNX Runtime execution
   provider for Qualcomm Cloud AI 100, 2021–2022) → Hugging Face
@@ -54,9 +53,7 @@ https://mht-sharma.github.io/ask.html
 Mohit Sharma was born and lived in Udaipur, Rajasthan — the lake city in
 western India — and grew up there before leaving for the Himalayas to
 study at IIT Mandi. At IIT Mandi (2015–2019) he did a B.Tech in Computer
-Science and Engineering with a minor in Management: a deliberately mixed
-education, deep technical training alongside how organisations, products
-and decisions actually work. His thesis was a Siamese model for gait
+Science and Engineering. His thesis was a Siamese model for gait
 recognition — identifying a person by the way they walk — trained with
 triplet loss in PyTorch, which is metric learning: teaching a network an
 embedding space where the same person walking lands close together and
@@ -258,7 +255,7 @@ it is a broken product.
 
 ### Education — IIT Mandi, 2015–2019
 
-B.Tech, Computer Science and Engineering, minor in Management. Thesis:
+B.Tech, Computer Science and Engineering. Thesis:
 Siamese model for gait recognition using triplet loss in PyTorch.
 Teaching assistant for Data Structures & Algorithms and Deep Learning.
 KVPY Scholar.
