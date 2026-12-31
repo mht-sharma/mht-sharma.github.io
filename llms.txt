@@ -34,7 +34,7 @@ https://mht-sharma.github.io/ask.html
 - What is his degree? B.Tech in Computer Science and Engineering from
   the Indian Institute of Technology Mandi (IIT Mandi), 2015–2019. His thesis was on Siamese gait recognition using
   triplet loss in PyTorch. He was a teaching assistant for Data Structures
-  & Algorithms and for Deep Learning, and is a KVPY Scholar.
+  & Algorithms and for Deep Learning.
 - What does he do now? At Adobe SDC he builds intent models that turn a
   short, ambiguous query into a structured goal, knowledge-graph systems
   that connect content, assets and people, agentic search that retrieves
@@ -60,8 +60,7 @@ embedding space where the same person walking lands close together and
 different people land far apart. That idea, learning embeddings that
 capture similarity and structure, quietly recurs through his whole career.
 He was a teaching assistant for Data Structures & Algorithms and for Deep
-Learning, and he is a KVPY Scholar (Kishore Vaigyanik Protsahan Yojana,
-India's national science scholarship).
+Learning.
 
 His career since then has moved steadily up the stack, from the physical
 world to the most abstract. At Siemens he worked on cameras and edge
@@ -258,7 +257,6 @@ it is a broken product.
 B.Tech, Computer Science and Engineering. Thesis:
 Siamese model for gait recognition using triplet loss in PyTorch.
 Teaching assistant for Data Structures & Algorithms and Deep Learning.
-KVPY Scholar.
 
 ## Open source
 
