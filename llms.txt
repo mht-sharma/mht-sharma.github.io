@@ -1,20 +1,23 @@
 # Mohit Sharma
 
-> Machine learning engineer at Adobe working on search, knowledge graphs and
-> content systems. Previously LLM/VLM inference and model optimization at
+> Machine learning engineer at Adobe working on search, knowledge graphs,
+> content and intent systems, agentic applications and evals. Previously LLM/VLM inference and model optimization at
 > Hugging Face, graph ML at Qualcomm, and computer vision at Siemens.
 > IIT Mandi, B.Tech Computer Science, 2019. Based in India.
 
 Mohit Sharma works across both halves of production AI: systems that
-understand and structure content (search, knowledge graphs, content
-systems) and the model-serving layer that answers fast (LLM/VLM inference,
+understand and structure content and user intent (search, knowledge graphs,
+content and intent systems, agentic applications, evals) and the model-serving layer that answers fast (LLM/VLM inference,
 quantization, runtimes). His portfolio is at https://mht-sharma.github.io/
 and his resume at https://mht-sharma.github.io/resume.html
 
 ## Current role
 
-- Machine Learning Engineer, Adobe (present) — search, knowledge graph and
-  content systems at production scale.
+- Machine Learning Engineer, Adobe SDC — Search, Discovery & Content AI (present) — search, knowledge graph,
+  content and intent systems at production scale; agentic applications built
+  on search/content systems, and evals measuring search and agent quality.
+  Intent systems focus on understanding what the user actually wants, not
+  just the words they typed.
 
 ## Previous roles
 
@@ -47,12 +50,13 @@ and his resume at https://mht-sharma.github.io/resume.html
 
 ## Expertise
 
-- Search and knowledge graphs; content systems
+- Search and knowledge graphs; content systems; intent systems
+- Agentic applications and evals (measuring search/agent quality)
 - LLM/VLM inference and optimization (quantization, tensor parallelism,
   Flash/Paged Attention, prefill chunking)
 - Graph machine learning (GNNs, graph embeddings)
 - Computer vision (segmentation, detection, anomaly detection, edge deployment)
-- Fine-tuning (PEFT/LoRA, TRL), retrieval (RAG) and agents
+- Fine-tuning (PEFT/LoRA, TRL) and retrieval (RAG)
 - Open source ML (TGI, Transformers, Optimum, ONNX Runtime)
 
 ## Selected public work
