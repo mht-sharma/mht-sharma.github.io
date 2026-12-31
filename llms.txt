@@ -1,87 +1,162 @@
 # Mohit Sharma
 
-> Machine learning engineer at Adobe working on search, knowledge graphs,
-> content and intent systems, agentic applications and evals. Previously LLM/VLM inference and model optimization at
-> Hugging Face, graph ML at Qualcomm, and computer vision at Siemens.
-> IIT Mandi, B.Tech Computer Science, 2019. Based in India.
+> Machine learning engineer at Adobe (SDC — Search, Discovery & Content AI)
+> working on intent systems, knowledge graphs, agentic search and evals.
+> Previously at Hugging Face making frontier LLMs and VLMs fast in the open
+> (Text Generation Inference, Transformers, Optimum/ONNX), graph ML and a
+> patent at Qualcomm, and production computer vision at Siemens. Born and
+> raised in Udaipur, Rajasthan; now based in Bengaluru, India. B.Tech in
+> Computer Science and Engineering from IIT Mandi (2015–2019).
 
-Mohit Sharma works across both halves of production AI: systems that
-understand and structure content and user intent (search, knowledge graphs,
-content and intent systems, agentic applications, evals) and the model-serving layer that answers fast (LLM/VLM inference,
-quantization, runtimes). His portfolio is at https://mht-sharma.github.io/
-and his resume at https://mht-sharma.github.io/resume.html
+Mohit Sharma's career runs through both halves of production AI: systems
+that understand what a user actually wants and structure content so it can
+be acted on (intent, knowledge graphs, search, agentic experiences, evals),
+and the model-serving layer underneath that has to answer fast (LLM/VLM
+inference, quantization, kernels, runtimes). The through-line is structure:
+graph embeddings over computational graphs at Qualcomm, knowledge graphs at
+Adobe; and speed: TensorRT on Jetson at Siemens, TGI on H100/MI300X at
+Hugging Face.
 
-## Current role
+Portfolio: https://mht-sharma.github.io/
+Resume: https://mht-sharma.github.io/resume.html
+AI assistant (answers questions about Mohit, runs in the browser):
+https://mht-sharma.github.io/ask.html
 
-- Machine Learning Engineer, Adobe SDC — Search, Discovery & Content AI (present) — search, knowledge graph,
-  content and intent systems at production scale; agentic applications built
-  on search/content systems, and evals measuring search and agent quality.
-  Intent systems focus on understanding what the user actually wants, not
-  just the words they typed.
+## Quick answers
 
-## Previous roles
+- Who is Mohit Sharma? A machine learning engineer, currently on the SDC
+  (Search, Discovery & Content AI) team at Adobe, previously at Hugging
+  Face, Qualcomm and Siemens. IIT Mandi CSE 2019.
+- Where is he from? Born and lived in Udaipur, Rajasthan, India. He now
+  lives and works in Bengaluru, Karnataka, India.
+- What is his degree? B.Tech in Computer Science and Engineering from the
+  Indian Institute of Technology Mandi (IIT Mandi), 2015–2019. His thesis
+  was on Siamese gait recognition using triplet loss in PyTorch. He was a
+  teaching assistant for Data Structures & Algorithms and for Deep Learning,
+  and is a KVPY Scholar.
+- What does he do now? At Adobe SDC he works on intent and knowledge
+  graphs: building models for intent/knowledge-graph systems, agentic
+  search experiences on top of them, and evals that measure whether search
+  and agents are actually better.
+- What is his background/journey? Udaipur → IIT Mandi (CSE, 2015–2019) →
+  Siemens (production computer vision for ADAS/surveillance/smart factories,
+  2019–2021) → Qualcomm Bangalore (graph neural networks, a filed patent,
+  an ONNX Runtime execution provider for Qualcomm Cloud AI 100, 2021–2022)
+  → Hugging Face (TGI/Transformers/Optimum, frontier LLM/VLM inference,
+  Sep 2022–Jul 2025) → Adobe SDC (intent, knowledge graphs, agentic search,
+  evals, present).
 
-- Machine Learning Engineer, Hugging Face (September 2022 - July 2025) — contributor
-  to Text Generation Inference (TGI); model support for newer LLMs and VLMs,
-  including DeepSeek-V3/R1, Gemma 3 and LLaMA 4 and long-context 1M+ token
-  models; optimizing them for production inference with tensor parallelism,
-  FP8 quantization, Flash/Paged Attention and chunked prefill in VLMs;
-  specialized kernel integration for NVIDIA and AMD GPUs; PEFT/LoRA and TRL
-  fine-tuning with Accelerate/FSDP; ONNX exports and ONNX Runtime pipelines.
-  Personal projects: RAG-based agentic retrieval using LangChain and open
-  LLMs over Hugging Face documentation.
-- Machine Learning Engineer, Qualcomm, Bangalore (September 2021 -
-  September 2022) — led R&D on graph neural networks over computational
-  graphs; filed a patent on toolchain parameter recommendation from learned
-  graph embeddings; contrastive learning and BERT-style masked-language-model
-  pretraining with FAISS retrieval; custom ONNX Runtime execution provider
-  in C++ (up to 2.5x speedup, ~40% lower latency).
-- Research Engineer, Siemens (July 2019 - August 2021) — production computer
-  vision for ADAS, surveillance and smart-factory automation; UNet semantic
-  segmentation above 90% mIoU, YOLOv3 detection, autoencoder anomaly
-  detection; DeepStream/TensorRT pipelines on Jetson TX2 and GPU servers.
-  Awards: 2nd place, Siemens Innovathon ML Hackathon; Excellent
-  Implementable Idea, NVIDIA SAMHAR Hackathon.
+## Background
 
-## Education
+Mohit was born and lived in Udaipur, Rajasthan — the lake city in western
+India — before moving to the Himalayas for his B.Tech at IIT Mandi
+(2015–2019), where he studied computer science, wrote a thesis on Siamese
+gait recognition (identifying people by how they walk, using triplet loss),
+and taught as a TA for Data Structures & Algorithms and Deep Learning. He
+is a KVPY Scholar. Since then his work has moved steadily up the stack:
+cameras and edge devices at Siemens, compiler graphs at Qualcomm,
+frontier-model serving at Hugging Face, and now search/intent systems at
+Adobe. He is based in Bengaluru.
 
-- B.Tech, Computer Science and Engineering, IIT Mandi (2015-2019). Thesis on
-  Siamese gait recognition with triplet loss. Teaching assistant for Data
-  Structures & Algorithms and Deep Learning.
+## Experience
 
-## Expertise
+### Adobe — SDC (Search, Discovery & Content AI), present
+Machine learning engineer working on intent and knowledge graphs:
+understanding what a user actually wants, structuring content in a
+knowledge graph so systems can act on it, building the models for those
+systems, the agentic search experiences on top, and the evals that prove
+they help.
 
-- Search and knowledge graphs; content systems; intent systems
-- Agentic applications and evals (measuring search/agent quality)
-- LLM/VLM model support and production inference optimization (tensor
-  parallelism, FP8 quantization, Flash/Paged Attention, chunked prefill in
-  VLMs, specialized kernel integration for NVIDIA and AMD GPUs, long-context
-  1M+ token models)
-- Graph machine learning (GNNs, graph embeddings)
-- Computer vision (segmentation, detection, anomaly detection, edge deployment)
-- Fine-tuning (PEFT/LoRA, TRL) and retrieval (RAG)
-- LLM serving stack (TGI, vLLM)
-- Open source ML (TGI, Transformers, Optimum, ONNX Runtime)
+### Hugging Face — Machine Learning Engineer, Sep 2022 – Jul 2025
+Contributor to Text Generation Inference (TGI), Hugging Face's open-source
+engine for serving LLMs in production (the main alternative to vLLM).
+Model support for newer LLMs and VLMs — DeepSeek-V3/R1, Gemma 3, LLaMA 4,
+including long-context models with 1M+ token contexts — and optimizing
+them for production inference: tensor parallelism, FP8 quantization,
+Flash/Paged Attention, chunked prefill for vision-language models, and
+specialized kernel integration for NVIDIA and AMD GPUs. Hardware: NVIDIA
+H100; AMD Instinct MI300X and MI250; AMD EPYC CPUs. Also contributed to
+Transformers and to Optimum (ONNX export/runtime), fine-tuned with
+PEFT/LoRA and TRL using Accelerate/FSDP, and published 55 public models.
 
-## Selected public work
+### Qualcomm, Bangalore — Machine Learning Engineer, Sep 2021 – Sep 2022
+Led R&D on graph neural networks over computational graphs. Co-inventor on
+the Qualcomm patent "Pre-processing for deep neural network compilation
+using graph neural networks" (WO2024253740A1, published 12 Dec 2024):
+https://patents.google.com/patent/WO2024253740A1 — a GNN embeds a model's
+computational graph to recommend compiler hyperparameters instead of
+brute-force tuning. Built a modular GNN library from scratch, trained with
+contrastive learning and BERT-style masked-language-model pretraining,
+integrated FAISS for retrieval, and created an ONNX Runtime execution
+provider in C++ for Qualcomm Cloud AI 100 (2.5x speedup, ~40% lower
+latency).
 
-- Text Generation Inference (TGI) contributions, Hugging Face:
+### Siemens — Research Engineer, Jul 2019 – Aug 2021 (intern Dec 2017 – Feb 2018)
+Production computer vision for ADAS, surveillance and smart-factory
+automation: UNet semantic segmentation above 90% mIoU, YOLOv3 detection
+(vehicles, pedestrians, PPE), autoencoder anomaly detection, reusable ML
+libraries adopted across teams, and high-throughput DeepStream/TensorRT
+inference pipelines on Jetson TX2 and GPU servers (4x real-time as an
+intern). Awards: 2nd place, Siemens Innovathon; Excellent Implementable
+Idea, NVIDIA SAMHAR Hackathon.
+
+### Education — IIT Mandi, 2015–2019
+B.Tech, Computer Science and Engineering. Thesis: Siamese model for gait
+recognition using triplet loss in PyTorch. Teaching assistant for Data
+Structures & Algorithms and Deep Learning. KVPY Scholar.
+
+## Open source
+
+- Text Generation Inference (TGI) — contributor; new LLM/VLM support and
+  production inference optimization:
   https://github.com/huggingface/text-generation-inference
+- Transformers — contributions to the library the world uses to load, run
+  and fine-tune open models: https://github.com/huggingface/transformers
+- Optimum (with ONNX) — exporting, quantizing and optimizing models for
+  target hardware; ONNX is the open format/runtime for running models
+  efficiently across chips: https://github.com/huggingface/optimum
 - 55 public models (function-calling fine-tunes, DPO, quantized models):
   https://huggingface.co/mohitsha
-- Article: "Hugging Face on AMD Instinct MI300 GPU" (via
-  https://huggingface.co/mohitsha)
-- Article: "Introducing the AMD 5th Gen EPYC CPU" (via
-  https://huggingface.co/mohitsha)
-- Patent filed (Qualcomm): toolchain parameter recommendation from learned
-  graph embeddings.
 
-## Links
+## Writing
 
+- "Hugging Face on AMD Instinct MI300 GPU":
+  https://huggingface.co/blog/huggingface-amd-mi300
+- "Introducing the AMD 5th Gen EPYC CPU":
+  https://huggingface.co/blog/huggingface-amd-turin
+- "AMD + Hugging Face: Large Language Models Out-of-the-Box Acceleration
+  with AMD GPU": https://huggingface.co/blog/huggingface-and-optimum-amd
+- Talk: "Deploying Generative AI Models" — Hugging Face × Inferless ×
+  Peak XV meetup, Bengaluru, June 2023 (Optimum technical deep dive,
+  400+ attendees):
+  https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup
+
+## Skills
+
+- Search, intent systems, knowledge graphs, content systems
+- Agentic search/applications and evals
+- LLM/VLM model support and production inference (tensor parallelism, FP8
+  quantization, Flash/Paged Attention, chunked prefill, specialized
+  NVIDIA/AMD kernel integration, long-context 1M+ token models)
+- Serving stack: TGI, vLLM; frameworks: PyTorch, Transformers, PEFT, TRL,
+  ONNX Runtime, TensorRT, DeepStream, FAISS, Docker
+- Graph machine learning (GNNs, graph embeddings, metric learning)
+- Computer vision (segmentation, detection, anomaly detection, edge)
+- Languages: Python, C++
+
+## Contact
+
+- Email: mohit21sharma.ms@gmail.com
 - Portfolio: https://mht-sharma.github.io/
 - Resume: https://mht-sharma.github.io/resume.html
 - GitHub: https://github.com/mht-sharma
 - Hugging Face: https://huggingface.co/mohitsha
 - LinkedIn: https://linkedin.com/in/mohit21sharmams
 - X: https://x.com/mohit21sharmams
-- Email: mohit21sharma.ms@gmail.com
+
+## Optional
+
+- Ask Mohit (in-browser AI assistant answering questions about Mohit and
+  his journey): https://mht-sharma.github.io/ask.html
+- Patent WO2024253740A1:
+  https://patents.google.com/patent/WO2024253740A1
