@@ -24,6 +24,7 @@ h1{font-family:var(--serif);font-size:clamp(44px,8vw,68px);line-height:1.05;marg
 h1 em{color:var(--accent)}
 .lede{font-family:var(--serif);font-size:clamp(21px,3.4vw,27px);line-height:1.4;margin:18px 0}
 .intro{color:var(--muted);max-width:680px}.intro b{color:var(--ink)}
+.intro-lines{list-style:none;margin:0;padding:0}.intro-lines li{margin:0 0 8px}.intro-lines li:last-child{margin-bottom:0}
 .meta{font-family:var(--mono);font-size:13px;color:var(--muted);margin:22px 0}
 .pills{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 8px}
 .pill{border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:14.5px;color:var(--ink);background:var(--card)}
@@ -36,7 +37,7 @@ section{padding-top:96px}
 .sec h2{font-family:var(--serif);font-size:30px;margin:0;font-weight:600}
 .now p{font-size:18px;max-width:700px}
 .now ul{padding-left:20px;color:var(--muted);max-width:680px}.now li{margin:8px 0}.now b{color:var(--ink)}
-figure{margin:44px -28px 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px 14px}
+figure{margin:44px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px 14px}
 figcaption{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-align:center;padding-top:8px}
 .kg{width:100%;height:auto;display:block}
 .kg .edge{stroke:var(--line);stroke-width:1.6;transition:opacity .2s}
@@ -366,11 +367,13 @@ section#adobe{padding-top:52px}
 <button id="themeBtn" aria-label="Toggle dark mode">◐</button></div></nav>
 <div class="wrap" id="top">
 <header>
-<p class="greeting">Hello — I’m <b>Mohit Sharma</b>, a machine learning engineer from Udaipur, India.</p>
+<p class="greeting">Hello — I’m <b>Mohit Sharma</b>, from Udaipur, India.</p>
 <h1 class="display">Search that understands <em>intent</em>.<br>Models that answer <span class="fast">fast</span>.</h1>
-<p class="intro">I’m a machine learning engineer on the <b>SDC team at Adobe</b> (Search, Discovery &amp; Content AI). I build the models that work out what a user is asking for, connect it to the right content in a knowledge graph, and power agentic search that acts on it — plus the evals that check whether the result actually helped.
-Before Adobe, I spent three years at <b>Hugging Face 🤗</b> adding new LLMs and VLMs — DeepSeek-V3/R1, Gemma 3, LLaMA 4, including 1M+ token context models — to Text Generation Inference, and making them serve fast on NVIDIA H100s and AMD MI300Xs with tensor parallelism, FP8 quantization and chunked prefill.
-I studied computer science at IIT Mandi (’19).</p>
+<ul class="intro intro-lines">
+<li><b>Adobe, SDC team</b> — I build intent models, knowledge graphs, agentic search and evals for Search, Discovery &amp; Content AI.</li>
+<li><b>Hugging Face 🤗, before that</b> — added new LLMs and VLMs (1M+ context) to TGI, serving fast on H100s and MI300Xs.</li>
+<li><b>IIT Mandi</b> — computer science, ’19.</li>
+</ul>
 <div class="pills">
 <a class="pill primary" href="resume.html">Resume <span class="ext" aria-hidden="true">→︎</span></a>
 <a class="pill" href="ask.html">Ask my AI avatar</a>
@@ -443,16 +446,13 @@ I studied computer science at IIT Mandi (’19).</p>
 <p>Running the open ML stack well on AMD hardware — ROCm kernels, FP8 attention, where the speed actually comes from.</p></div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-amd-turin">Introducing the AMD 5th Gen EPYC™ CPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>CPU inference is not dead; it is just badly measured. Notes from bringing models up on EPYC and Ryzen AI.</p></div></div>
+<p>Making the Hugging Face stack run well on AMD's 5th Gen EPYC CPUs, and where CPU inference actually makes sense.</p></div></div>
 <div class="row"><div class="tag">Article</div><div>
 <h3><a href="https://huggingface.co/blog/huggingface-and-optimum-amd">AMD + Hugging Face: Large Language Models Out-of-the-Box Acceleration with AMD GPU <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>Transformers and TGI on AMD Instinct GPUs with no code changes — Flash Attention, Paged Attention, ONNX Runtime on ROCm.</p></div></div>
 <div class="row"><div class="tag">Talk</div><div>
 <h3><a href="https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup">Deploying Generative AI Models — Hugging Face × Inferless × Peak XV <span class="ext" aria-hidden="true">↗︎</span></a></h3>
 <p>Technical deep dive on Optimum — harnessing specialised hardware for optimised model training and deployment. Bengaluru, June 2023, 400+ engineers and founders; session recordings on the event page.</p></div></div>
-<div class="row"><div class="tag">Code</div><div>
-<h3><a href="https://github.com/huggingface/text-generation-inference">Text Generation Inference on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></h3>
-<p>The serving stack I worked on at Hugging Face — contributions in the open.</p></div></div>
 </section>
 
 <section id="experience">
@@ -535,7 +535,7 @@ I studied computer science at IIT Mandi (’19).</p>
 <figcaption id="kgCap" aria-live="polite"><b>My career, drawn as a knowledge graph.</b> Scroll sideways, tap a node — dashed lines are the through-lines.</figcaption>
 </figure>
 <div class="exp"><div class="when">Now</div><div>
-<h3>Machine Learning Engineer <span>· Adobe SDC</span></h3>
+<h3>Machine Learning Engineer <span>· Adobe</span></h3>
 <p class="oneline">Intent, knowledge graphs, agentic search and evals for Search, Discovery &amp; Content AI.</p></div></div>
 <div class="exp"><div class="when">Sep 2022 — Jul 2025</div><div>
 <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>

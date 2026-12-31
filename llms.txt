@@ -45,7 +45,7 @@ https://mht-sharma.github.io/ask.html
   ADAS/surveillance/smart factories, 2019–2021) → Qualcomm Bangalore
   (graph neural networks, a filed patent, an ONNX Runtime execution
   provider for Qualcomm Cloud AI 100, 2021–2022) → Hugging Face
-  (TGI/Transformers/Optimum, frontier LLM/VLM inference, Sep 2022–Jul 2025)
+  (TGI/Transformers/Optimum, LLM/VLM inference, Sep 2022–Jul 2025)
   → Adobe SDC (intent, knowledge graphs, agentic search, evals, present).
 
 ## Background and journey
@@ -70,7 +70,7 @@ feeds and react in real time on small hardware. At Qualcomm the "graphs"
 became computational graphs — the internal structure of neural networks
 themselves — and he learned embeddings over those graphs to automate
 compiler decisions, work that became a patent. At Hugging Face he moved
-to the serving layer for the largest open models in the world, making
+to the serving layer for large open models, making
 frontier LLMs and vision-language models run fast and reliably in
 production, in the open, where anyone could read the code. Now at Adobe
 he works on the layer above the models: understanding what a user
@@ -148,7 +148,7 @@ back as they are generated, and squeezes the hardware so that latency
 stays low while throughput stays high.
 
 His work had two halves. The first was model support: when a new
-frontier model is released — DeepSeek-V3/R1, Gemma 3, LLaMA 4 during his
+model is released — DeepSeek-V3/R1, Gemma 3, LLaMA 4 during his
 time — someone has to make it actually run in the serving stack:
 implementing its architecture correctly, its attention variant, its
 tokenizer and chat format, its vision encoder if it is a
@@ -352,7 +352,6 @@ https://www.inferless.com/huggingface-inferless-peakxv-generativeaimeetup
 - GitHub: https://github.com/mht-sharma
 - Hugging Face: https://huggingface.co/mohitsha
 - LinkedIn: https://linkedin.com/in/mohit21sharmams
-- X: https://x.com/mohit21sharmams
 
 ## Optional
 
