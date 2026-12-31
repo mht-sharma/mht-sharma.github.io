@@ -116,13 +116,14 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;
  <ul>
  <li>Contributor to <b>Text Generation Inference (TGI)</b>, the high-performance
  inference engine behind open and enterprise deployments.</li>
- <li>Brought up <b>DeepSeek-V3/R1, Gemma 3 and LLaMA 4</b> — tensor parallelism,
- FP8 quantization, Flash Attention and Paged Attention, with up to
- <b>3× inference speedups</b>.</li>
- <li>Added <b>prefill chunking</b> for vision-language models, enabling
- 8K+ token multimodal contexts.</li>
- <li>Quantization with <b>SmoothQuant, FP8 and INT8</b> for Whisper and LLMs —
- 2–3× faster inference with minimal accuracy loss.</li>
+ <li><b>Model support for newer LLMs and VLMs</b> in TGI, including
+ <b>DeepSeek-V3/R1, Gemma 3 and LLaMA 4</b> and long-context
+ <b>1M+ token</b> models.</li>
+ <li>Optimizing those models for <b>production inference</b> — tensor
+ parallelism, <b>FP8 quantization</b>, Flash Attention and Paged Attention, and
+ <b>chunked prefill in VLMs</b>.</li>
+ <li>Integrating <b>specialized kernels for NVIDIA and AMD GPUs</b> to make
+ inference fast on both.</li>
  <li>Fine-tuning with <b>PEFT/LoRA and TRL</b>, distributed training with
  Accelerate + FSDP; ONNX exports and ONNX Runtime pipelines.</li>
  <li>Published Hugging Face articles on <b>AMD Instinct MI300 GPU</b> and the
@@ -167,7 +168,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;
  <h2><span class="no">03</span>Skills</h2>
  <div class="skills">
  <p><b>Systems &amp; domains:</b> search, knowledge graphs, content systems,
- intent systems, agentic applications, evals, LLM/VLM inference, quantization,
+ intent systems, agentic applications, evals, LLM/VLM model support and production inference, FP8 quantization, GPU kernels (NVIDIA/AMD),
  graph ML, computer vision, RAG &amp; retrieval</p>
  <p><b>ML stack:</b> PyTorch, Hugging Face Transformers, TGI, vLLM, PEFT, TRL,
  Accelerate/FSDP, Flash Attention</p>

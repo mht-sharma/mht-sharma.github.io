@@ -22,13 +22,12 @@ and his resume at https://mht-sharma.github.io/resume.html
 ## Previous roles
 
 - Machine Learning Engineer, Hugging Face (from September 2022) — contributor
-  to Text Generation Inference (TGI); brought up DeepSeek-V3/R1, Gemma 3 and
-  LLaMA 4 with tensor parallelism, FP8 quantization and Flash/Paged
-  Attention, up to 3x inference speedups; prefill chunking for
-  vision-language models enabling 8K+ token multimodal contexts;
-  SmoothQuant/FP8/INT8 quantization of Whisper and LLMs (2-3x faster);
-  PEFT/LoRA and TRL fine-tuning with Accelerate/FSDP; ONNX exports and
-  ONNX Runtime pipelines.
+  to Text Generation Inference (TGI); model support for newer LLMs and VLMs,
+  including DeepSeek-V3/R1, Gemma 3 and LLaMA 4 and long-context 1M+ token
+  models; optimizing them for production inference with tensor parallelism,
+  FP8 quantization, Flash/Paged Attention and chunked prefill in VLMs;
+  specialized kernel integration for NVIDIA and AMD GPUs; PEFT/LoRA and TRL
+  fine-tuning with Accelerate/FSDP; ONNX exports and ONNX Runtime pipelines.
 - Machine Learning Engineer, Qualcomm, Bangalore (September 2021 -
   September 2022) — led R&D on graph neural networks over computational
   graphs; filed a patent on toolchain parameter recommendation from learned
@@ -52,8 +51,10 @@ and his resume at https://mht-sharma.github.io/resume.html
 
 - Search and knowledge graphs; content systems; intent systems
 - Agentic applications and evals (measuring search/agent quality)
-- LLM/VLM inference and optimization (quantization, tensor parallelism,
-  Flash/Paged Attention, prefill chunking)
+- LLM/VLM model support and production inference optimization (tensor
+  parallelism, FP8 quantization, Flash/Paged Attention, chunked prefill in
+  VLMs, specialized kernel integration for NVIDIA and AMD GPUs, long-context
+  1M+ token models)
 - Graph machine learning (GNNs, graph embeddings)
 - Computer vision (segmentation, detection, anomaly detection, edge deployment)
 - Fine-tuning (PEFT/LoRA, TRL) and retrieval (RAG)

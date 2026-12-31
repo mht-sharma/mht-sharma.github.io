@@ -161,6 +161,12 @@ h1.display .fast{color:var(--teal)}
 .live-nums{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid #3a3026;font-family:var(--mono);font-size:12.5px;color:#a99a86}
 .live-nums b{display:block;font-size:22px;color:#f0e6d6;font-weight:700}
 .live-nums .up{color:#5cb3a7}
+.worklist{margin:14px 0 4px;padding-left:18px;color:var(--muted);max-width:680px}
+.worklist li{margin:7px 0;line-height:1.55}
+.worklist b{color:var(--ink)}
+.live-mech{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid #3a3026}
+.live-mech span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#cfc2ae;border:1px solid #3a3026;border-radius:999px;padding:5px 10px}
+.live-cap{margin:12px 0 0;font-size:13px;line-height:1.55;color:#a99a86}
 @media(max-width:700px){.live-grid{grid-template-columns:1fr}.toks{font-size:18px;min-height:84px}}
 @media(prefers-reduced-motion:reduce){.live-head .dot,.toks .cursor{animation:none}.toks .tk{transition:none}}
 
@@ -323,19 +329,25 @@ IIT Mandi, CSE ’19.</p>
 <div class="sec"><span class="no">02</span><h2>Open source contributions</h2></div>
 <div class="row"><div class="tag">Hugging Face</div><div>
 <h3>Text Generation Inference (TGI)</h3>
-<p>Hugging Face’s open-source engine for serving LLMs in production — the main alternative to vLLM. I contributed to TGI and brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4 on it: models with <b>1M+ token contexts</b>, using tensor parallelism, FP8 quantization, Flash/Paged Attention and prefill chunking for long multimodal prompts.</p>
-<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill, 3 times speedup, 1M+ context, FP8">
-<div class="live-head"><span><span class="dot"></span><b>TGI</b> · DeepSeek-V3/R1 · FP8 · tensor parallel</span><span><b id="tps">0</b> tok/s</span></div>
+<p>Hugging Face’s open-source engine for serving LLMs in production — the main alternative to vLLM. I contributed to TGI, adding support for new models and making them fast enough for production serving.</p>
+<ul class="worklist">
+<li><b>Model support for new LLMs and VLMs</b> — brought up DeepSeek-V3/R1, Gemma 3 and LLaMA 4, including long-context models (1M+ tokens), for production serving.</li>
+<li><b>Production inference optimisation</b> — tensor parallelism to shard large models across GPUs, and Flash/Paged Attention for efficient KV-cache handling.</li>
+<li><b>FP8 quantization</b> — lower-precision weights and activations so models fit and run faster on the same hardware.</li>
+<li><b>Chunked prefill for VLMs</b> — long multimodal prompts processed in pieces, so image-heavy requests don't stall generation.</li>
+<li><b>Specialised kernel integration</b> — wiring in fast attention and GEMM kernels for both NVIDIA and AMD GPUs.</li>
+</ul>
+<p class="num"><a href="https://github.com/huggingface/text-generation-inference">TGI on GitHub <span class="ext" aria-hidden="true">↗︎</span></a></p><div class="live" id="liveViz" role="img" aria-label="Live-style inference visual: tokens streaming from a model served by TGI, paged KV cache blocks filling, chunked prefill for a long multimodal prompt, tensor parallelism, FP8 quantization and specialised NVIDIA and AMD kernels">
+<div class="live-head"><span><span class="dot"></span><b>TGI</b> · new LLM/VLM support · production inference</span><span><b id="tps">0</b> tok/s</span></div>
 <p class="toks" id="toks"></p>
 <div class="live-grid">
-<div><h4>Paged KV cache — blocks, not one big buffer</h4><div class="kv" id="kv"></div></div>
-<div><h4>Chunked prefill — long prompts, in pieces</h4><div class="prefill" id="prefill"></div>
-<div class="live-nums" style="border:none;padding:0;margin-top:20px">
-<div><b>3×</b><span class="up">inference speedup</span></div>
-<div><b>2–3×</b>FP8 / SmoothQuant</div>
-<div><b>1M+</b>context models</div>
-</div></div>
-</div></div></div></div>
+<div><h4>Paged KV cache — memory in blocks, not one big buffer</h4><div class="kv" id="kv"></div></div>
+<div><h4>Chunked prefill — long VLM prompts, in pieces</h4><div class="prefill" id="prefill"></div>
+</div>
+</div>
+<div class="live-mech" aria-hidden="true"><span>Tensor parallelism</span><span>FP8 quantization</span><span>Chunked prefill · VLMs</span><span>NVIDIA kernels</span><span>AMD kernels</span></div>
+<p class="live-cap">How a request is served: the prompt is prefilled in chunks, the KV cache is paged in blocks, and the model is sharded across GPUs — with FP8 and specialised kernels doing the heavy lifting on NVIDIA and AMD hardware.</p>
+</div></div></div>
 <div class="row"><div class="tag">Open source</div><div>
 <h3>ONNX, Optimum &amp; Transformers</h3>
 <p>Model export and runtime work across the Hugging Face stack, including AMD hardware enablement — plus 55 public models (fine-tunes and quantized releases) on my Hugging Face profile. At Qualcomm, a custom ONNX Runtime execution provider in C++.</p>
@@ -381,7 +393,7 @@ IIT Mandi, CSE ’19.</p>
 <g class="node lvl2" data-id="kgraph" data-caption="Knowledge graphs — structuring content so systems can act on it." tabindex="0" role="button" aria-label="Knowledge graphs. Knowledge graphs — structuring content so systems can act on it."><rect x="548" y="25" width="168" height="38" rx="19"/><text x="632" y="49">Knowledge graphs</text></g>
 <g class="node lvl2" data-id="agents" data-caption="Agentic search and the evals that prove it helps." tabindex="0" role="button" aria-label="Agentic search · evals. Agentic search and the evals that prove it helps."><rect x="402" y="177" width="196" height="38" rx="19"/><text x="500" y="201">Agentic search · evals</text></g>
 <g class="node lvl2" data-id="tgi" data-caption="Text Generation Inference — Hugging Face's serving engine, the vLLM alternative." tabindex="0" role="button" aria-label="TGI. Text Generation Inference — Hugging Face's serving engine, the vLLM alternative."><rect x="64" y="85" width="64" height="38" rx="19"/><text x="96" y="109">TGI</text></g>
-<g class="node lvl2" data-id="quant" data-caption="FP8 and SmoothQuant quantization — 2–3× faster inference." tabindex="0" role="button" aria-label="Quantization. FP8 and SmoothQuant quantization — 2–3× faster inference."><rect x="35" y="281" width="138" height="38" rx="19"/><text x="104" y="305">Quantization</text></g>
+<g class="node lvl2" data-id="quant" data-caption="FP8 quantization — lower-precision inference for LLMs and VLMs." tabindex="0" role="button" aria-label="Quantization. FP8 quantization for production inference."><rect x="35" y="281" width="138" height="38" rx="19"/><text x="104" y="305">Quantization</text></g>
 <g class="node lvl2" data-id="gnn" data-caption="GNNs over computational graphs — one patent filed." tabindex="0" role="button" aria-label="GNNs + patent. GNNs over computational graphs — one patent filed."><rect x="817" y="85" width="158" height="38" rx="19"/><text x="896" y="109">GNNs + patent</text></g>
 <g class="node lvl2" data-id="onnx" data-caption="Custom ONNX Runtime execution provider in C++ — 2.5× speedup." tabindex="0" role="button" aria-label="ONNX Runtime. Custom ONNX Runtime execution provider in C++ — 2.5× speedup."><rect x="821" y="281" width="150" height="38" rx="19"/><text x="896" y="305">ONNX Runtime</text></g>
 <g class="node lvl2" data-id="cv" data-caption="Segmentation over 90% mIoU, detection, anomaly detection." tabindex="0" role="button" aria-label="Computer vision. Segmentation over 90% mIoU, detection, anomaly detection."><rect x="69" y="529" width="162" height="38" rx="19"/><text x="150" y="553">Computer vision</text></g>
@@ -403,8 +415,8 @@ IIT Mandi, CSE ’19.</p>
 <li>Agentic search experiences, and the evals that measure them.</li></ul></div></div>
 <div class="exp"><div class="when">From Sep 2022</div><div>
 <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
-<ul><li>TGI contributor; DeepSeek-V3/R1, Gemma 3 and LLaMA 4 bring-up (1M+ context models).</li>
-<li>FP8/SmoothQuant quantization, 2–3× faster; PEFT/LoRA + TRL fine-tuning; ONNX/Optimum.</li></ul></div></div>
+<ul><li>TGI contributor — model support for new LLMs and VLMs (DeepSeek-V3/R1, Gemma 3, LLaMA 4), including long-context models (1M+ tokens) in production serving.</li>
+<li>Production inference: tensor parallelism, FP8 quantization, chunked prefill for VLMs, specialised NVIDIA/AMD kernel integration; PEFT/LoRA + TRL; ONNX/Optimum.</li></ul></div></div>
 <div class="exp"><div class="when">2021–2022</div><div>
 <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
 <ul><li>GNN research over computational graphs; filed patent on toolchain parameter recommendation.</li>
