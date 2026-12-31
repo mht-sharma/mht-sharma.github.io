@@ -21,13 +21,15 @@ and his resume at https://mht-sharma.github.io/resume.html
 
 ## Previous roles
 
-- Machine Learning Engineer, Hugging Face (from September 2022) — contributor
+- Machine Learning Engineer, Hugging Face (September 2022 - July 2025) — contributor
   to Text Generation Inference (TGI); model support for newer LLMs and VLMs,
   including DeepSeek-V3/R1, Gemma 3 and LLaMA 4 and long-context 1M+ token
   models; optimizing them for production inference with tensor parallelism,
   FP8 quantization, Flash/Paged Attention and chunked prefill in VLMs;
   specialized kernel integration for NVIDIA and AMD GPUs; PEFT/LoRA and TRL
   fine-tuning with Accelerate/FSDP; ONNX exports and ONNX Runtime pipelines.
+  Personal projects: RAG-based agentic retrieval using LangChain and open
+  LLMs over Hugging Face documentation.
 - Machine Learning Engineer, Qualcomm, Bangalore (September 2021 -
   September 2022) — led R&D on graph neural networks over computational
   graphs; filed a patent on toolchain parameter recommendation from learned
@@ -58,6 +60,7 @@ and his resume at https://mht-sharma.github.io/resume.html
 - Graph machine learning (GNNs, graph embeddings)
 - Computer vision (segmentation, detection, anomaly detection, edge deployment)
 - Fine-tuning (PEFT/LoRA, TRL) and retrieval (RAG)
+- LLM serving stack (TGI, vLLM)
 - Open source ML (TGI, Transformers, Optimum, ONNX Runtime)
 
 ## Selected public work
