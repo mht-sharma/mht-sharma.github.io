@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohit Sharma — Resume</title>
+<meta name="description" content="Resume of Mohit Sharma, machine learning engineer at Adobe (search, knowledge graphs, content systems), previously Hugging Face, Qualcomm and Siemens.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23141412'/%3E%3Crect x='18' y='58' width='14' height='24' fill='%23e8b33d'/%3E%3Crect x='38' y='42' width='14' height='40' fill='%23f4f1e8'/%3E%3Crect x='58' y='26' width='14' height='56' fill='%23c8552e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#f6f3ec; --ink:#171713; --muted:#6b675c; --line:#d9d2c0;
+  --accent:#c8552e; --teal:#1f6f5c; --card:#fffdf6;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:#e8b33d;color:#171713}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:40px 24px 72px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;
+  font-family:var(--mono);font-size:13px;margin-bottom:44px}
+.topbar a{text-decoration:none;color:var(--muted)}
+.topbar a:hover{color:var(--accent)}
+.topbar button{font-family:var(--mono);font-size:13px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}
+.topbar button:hover{border-color:var(--accent)}
+.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(42px,7vw,64px);
+  line-height:1;letter-spacing:-.02em;margin:12px 0 10px}
+h1 em{font-style:italic;color:var(--accent)}
+.summary{font-size:18px;max-width:62ch;margin:0}
+.contact{font-family:var(--mono);font-size:13px;color:var(--muted);
+  margin-top:18px;line-height:2}
+.contact a{color:var(--ink)}
+h2{font-family:var(--serif);font-weight:500;font-size:28px;margin:52px 0 6px;
+  padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2 .no{font-family:var(--mono);font-size:13px;color:var(--accent);margin-right:12px}
+.role{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:22px 0;
+  border-bottom:1px solid var(--line)}
+.role:last-child{border-bottom:0}
+.when{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:4px}
+.role h3{margin:0;font-size:18px;font-weight:650}
+.role h3 span{color:var(--accent)}
+.role ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15.5px}
+.role li+li{margin-top:5px}
+.role li b{color:var(--ink);font-weight:600}
+@media(max-width:640px){.role{grid-template-columns:1fr;gap:6px}}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px;margin-top:18px}
+@media(max-width:640px){.skills{grid-template-columns:1fr}}
+.skills p{margin:0;font-size:15.5px;color:var(--muted)}
+.skills b{color:var(--ink);font-weight:650}
+.plain{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:15.5px}
+.plain li+li{margin-top:5px}
+.plain b{color:var(--ink);font-weight:600}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;
+  font-family:var(--mono);font-size:12.5px;color:var(--muted);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media print{
+  body{background:#fff;font-size:13.5px}
+  .wrap{max-width:none;padding:0}
+  .topbar{display:none}
+  h1{font-size:36px}
+  h2{font-size:21px;margin-top:30px}
+  .summary{font-size:15px}
+  a{text-decoration:none;color:inherit}
+  .role{break-inside:avoid}
+  footer{margin-top:32px}
+}
+@page{margin:18mm 16mm}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="index.html">← mht-sharma.github.io</a>
+    <button onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <div class="kicker">Machine Learning Engineer · India</div>
+  <h1>Mohit Sharma<em>.</em></h1>
+  <p class="summary">Machine learning engineer working across both halves of production AI:
+  <b>search, knowledge-graph and content systems</b> at Adobe today, and previously
+  <b>LLM/VLM inference and model optimization</b> in the open at Hugging Face.
+  Earlier: graph ML research at Qualcomm (patent filed) and production computer vision
+  at Siemens. IIT Mandi, CSE ’19.</p>
+  <p class="contact">
+    <a href="mailto:mohit21sharma.ms@gmail.com">mohit21sharma.ms@gmail.com</a> ·
+    <a href="https://mht-sharma.github.io/">mht-sharma.github.io</a><br>
+    <a href="https://github.com/mht-sharma">github.com/mht-sharma</a> ·
+    <a href="https://huggingface.co/mohitsha">huggingface.co/mohitsha</a> ·
+    <a href="https://linkedin.com/in/mohit21sharmams">linkedin.com/in/mohit21sharmams</a> ·
+    <a href="https://x.com/mohit21sharmams">x.com/mohit21sharmams</a>
+  </p>
+
+  <h2><span class="no">01</span>Experience</h2>
+
+  <div class="role"><div class="when">Present</div><div>
+    <h3>Machine Learning Engineer <span>· Adobe</span></h3>
+    <ul>
+      <li>Search, <b>knowledge graph</b> and <b>content systems</b> at production scale.</li>
+      <li>Structuring and understanding content so search can find the right thing —
+      model quality, latency and cost winning at the same time.</li>
+    </ul></div></div>
+
+  <div class="role"><div class="when">From Sep 2022</div><div>
+    <h3>Machine Learning Engineer <span>· Hugging Face</span></h3>
+    <ul>
+      <li>Contributor to <b>Text Generation Inference (TGI)</b>, the high-performance
+      inference engine behind open and enterprise deployments.</li>
+      <li>Brought up <b>DeepSeek-V3/R1, Gemma 3 and LLaMA 4</b> — tensor parallelism,
+      FP8 quantization, Flash Attention and Paged Attention, with up to
+      <b>3× inference speedups</b>.</li>
+      <li>Added <b>prefill chunking</b> for vision-language models, enabling
+      8K+ token multimodal contexts.</li>
+      <li>Quantization with <b>SmoothQuant, FP8 and INT8</b> for Whisper and LLMs —
+      2–3× faster inference with minimal accuracy loss.</li>
+      <li>Fine-tuning with <b>PEFT/LoRA and TRL</b>, distributed training with
+      Accelerate + FSDP; ONNX exports and ONNX Runtime pipelines.</li>
+      <li>Published Hugging Face articles on <b>AMD Instinct MI300 GPU</b> and the
+      <b>AMD 5th Gen EPYC CPU</b>; 55 public models (function-calling fine-tunes,
+      DPO, quantized models).</li>
+      <li>Personal projects: RAG-based agentic retrieval over technical documentation
+      with LangChain and open-source LLMs.</li>
+    </ul></div></div>
+
+  <div class="role"><div class="when">Sep 2021 — Sep 2022</div><div>
+    <h3>Machine Learning Engineer <span>· Qualcomm, Bangalore</span></h3>
+    <ul>
+      <li>Led R&amp;D on <b>graph neural networks over computational graphs</b>.</li>
+      <li><b>Filed a patent</b> on toolchain parameter recommendation using learned
+      graph embeddings.</li>
+      <li>Contrastive learning and BERT-style masked-language-model pretraining,
+      with FAISS retrieval.</li>
+      <li>Built a custom <b>ONNX Runtime execution provider in C++</b> for Qualcomm AI
+      hardware — up to <b>2.5× speedup</b> and ~40% lower latency.</li>
+    </ul></div></div>
+
+  <div class="role"><div class="when">Jul 2019 — Aug 2021</div><div>
+    <h3>Research Engineer <span>· Siemens</span></h3>
+    <ul>
+      <li>End-to-end computer vision for <b>ADAS, surveillance and smart-factory</b>
+      automation.</li>
+      <li>UNet semantic segmentation at <b>&gt;90% mIoU</b>, YOLOv3 detection,
+      autoencoder anomaly detection.</li>
+      <li>DeepStream + TensorRT pipelines on Jetson TX2 and GPU servers.</li>
+      <li>Research internship, Dec 2017 — Feb 2018: YOLO/TensorRT system at
+      4× real-time on Jetson TX2.</li>
+    </ul></div></div>
+
+  <h2><span class="no">02</span>Education</h2>
+  <div class="role"><div class="when">2015 — 2019</div><div>
+    <h3>B.Tech, Computer Science &amp; Engineering <span>· IIT Mandi</span></h3>
+    <ul>
+      <li>Thesis on Siamese gait recognition with triplet loss in PyTorch.</li>
+      <li>Teaching assistant for Data Structures &amp; Algorithms and Deep Learning.</li>
+    </ul></div></div>
+
+  <h2><span class="no">03</span>Skills</h2>
+  <div class="skills">
+    <p><b>Systems &amp; domains:</b> search, knowledge graphs, content systems,
+    LLM/VLM inference, quantization, graph ML, computer vision, RAG &amp; agents</p>
+    <p><b>ML stack:</b> PyTorch, Hugging Face Transformers, TGI, vLLM, PEFT, TRL,
+    Accelerate/FSDP, Flash Attention</p>
+    <p><b>Runtimes &amp; deployment:</b> ONNX Runtime, TensorRT, DeepStream,
+    Docker, FAISS</p>
+    <p><b>Languages:</b> Python, C++</p>
+  </div>
+
+  <h2><span class="no">04</span>Selected public work &amp; awards</h2>
+  <ul class="plain">
+    <li><b>Open source:</b> Text Generation Inference (TGI), Transformers, Optimum,
+    ONNX Runtime contributions.</li>
+    <li><b>Articles:</b> “Hugging Face on AMD Instinct MI300 GPU” and
+    “Introducing the AMD 5th Gen EPYC™ CPU” (Hugging Face).</li>
+    <li><b>Models:</b> 55 public models at huggingface.co/mohitsha.</li>
+    <li><b>Patent filed:</b> toolchain parameter recommendation from learned graph
+    embeddings (Qualcomm).</li>
+    <li><b>Awards:</b> 2nd place, Siemens Innovathon ML Hackathon; Excellent
+    Implementable Idea, NVIDIA SAMHAR Hackathon.</li>
+  </ul>
+
+  <footer>
+    <span>© Mohit Sharma</span>
+    <span><a href="index.html">mht-sharma.github.io</a></span>
+  </footer>
+</div>
+</body>
+</html>

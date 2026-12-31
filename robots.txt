@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mht-sharma.github.io/sitemap.xml

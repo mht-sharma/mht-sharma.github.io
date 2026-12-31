@@ -1,21 +1,22 @@
 # mht-sharma.github.io
 
-Personal portfolio of Mohit Sharma — ML Engineer (LLM inference, model optimization, computer vision).
+Personal portfolio of Mohit Sharma — ML Engineer (search, knowledge graphs and
+content systems at Adobe; previously LLM/VLM inference at Hugging Face, graph ML
+at Qualcomm, computer vision at Siemens).
 
-Single static `index.html`, no build step, no trackers. Dark/light theme, animated token/KV-cache visual.
+Static site, no build step, no trackers. Dark/light theme, animated token visual.
+
+Files:
+
+- `index.html` — portfolio: expertise, Now (Adobe), selected public work,
+  writing & open source, experience (resume highlights), principles
+- `resume.html` — clean print-friendly resume (no phone number)
+- `llms.txt` — plain-text summary for LLMs
+- `robots.txt`, `sitemap.xml`, `.nojekyll`
 
 ## Deploy (GitHub Pages)
 
-1. Create a public repo named exactly `mht-sharma.github.io` under github.com/mht-sharma
-2. Push `index.html`, `.nojekyll` and this README to the `main` branch
-3. Repo → Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`
-4. Live at https://mht-sharma.github.io/ in ~1 minute
-
-Or connect GitHub in Muse and ask Muse to push it.
-
-## Edit
-
-Everything is in `index.html`: hero, selected work, writing, timeline, principles, contact.
-Search for `2022 —` to update the current-role line.
+Push all files to the `main` branch of `mht-sharma/mht-sharma.github.io`;
+Pages source is *Deploy from a branch* → `main` / `(root)`.
 
 Live: https://mht-sharma.github.io/
